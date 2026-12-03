@@ -1,0 +1,1 @@
+amount 484 | taxable 24.2 | total 508.2

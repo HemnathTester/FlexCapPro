@@ -1,0 +1,30 @@
+https://uat.freightpay-admin.flexcappro.com/login
+
+--- controls
+SELECT | select-one | fpEmail |  | email |  | Select Email
+superadmintest@yopmail.com
+ | 
+INPUT | password |  |  | password | Enter your password |  | 
+BUTTON | submit |  |  |  |  | Login | 
+BUTTON | button |  |  |  |  |  | 
+INPUT | tel | otp_0_uz4ejy3wkpmwymawvn |  |  |  |  | 
+INPUT | tel | otp_1_uz4ejy3wkpmwymawvn |  |  |  |  | 
+INPUT | tel | otp_2_uz4ejy3wkpmwymawvn |  |  |  |  | 
+INPUT | tel | otp_3_uz4ejy3wkpmwymawvn |  |  |  |  | 
+INPUT | tel | otp_4_uz4ejy3wkpmwymawvn |  |  |  |  | 
+INPUT | tel | otp_5_uz4ejy3wkpmwymawvn |  |  |  |  | 
+BUTTON | submit |  |  |  |  | Verify → | disabled
+
+--- aria
+- dialog:
+  - button "Close":
+    - img
+  - heading "Enter the OTP received" [level=3]
+  - textbox
+  - textbox
+  - textbox
+  - textbox
+  - textbox
+  - textbox
+  - button "Verify →" [disabled]
+  - text: Resend OTP in 00:57

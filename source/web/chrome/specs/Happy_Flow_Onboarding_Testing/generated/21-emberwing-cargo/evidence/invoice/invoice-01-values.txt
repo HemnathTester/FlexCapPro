@@ -1,0 +1,12 @@
+{
+  "number": "INV-HF21-MWYXDPQ1",
+  "invoiceDate": "2026-11-27",
+  "dueDate": "2026-12-27",
+  "origin": "Dubai (DXB)",
+  "destination": "Abu Dhabi (AUH)",
+  "item": "Cold chain cargo service",
+  "rate": "106",
+  "qty": "5",
+  "vat": "5",
+  "expectedTotal": "556.50"
+}

@@ -1,0 +1,4 @@
+Invoice Number,Invoice Date,Payment Due Date,Currency,Supplier Email ID,Port Of Origin,Shipper,Bank Account Number,Buyer Name,Buyer Unique ID,Buyer Email ID,Final Destination,Consignee,Item Name,Quantity,Rate Per Unit,Supplier VAT,Amount
+KHAL-INV-2401,24-11-2026,24-12-2026,AED,khaleeja.skies@yopmail.com,DOH,Coastal Pharma Supplies,1007561190056,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,LHR,Lakeside Wholesale,Dangerous Goods Handling,13,350,0,4550
+KHAL-INV-2402,24-11-2026,24-12-2026,AED,khaleeja.skies@yopmail.com,JED,Gulf Star Trading,1007561190056,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,JFK,Granite Industrial Co,Terminal Handling Charges,24,175,0,4200
+KHAL-INV-2403,24-11-2026,24-12-2026,AED,khaleeja.skies@yopmail.com,KHI,Desert Rose Exports,1007561190056,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,SIN,Northwind Imports,Airway Bill Fee,35,500,0,17500

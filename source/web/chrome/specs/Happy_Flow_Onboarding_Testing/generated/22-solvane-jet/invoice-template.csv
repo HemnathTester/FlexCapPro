@@ -1,0 +1,4 @@
+Invoice Number,Invoice Date,Payment Due Date,Currency,Supplier Email ID,Port Of Origin,Shipper,Bank Account Number,Buyer Name,Buyer Unique ID,Buyer Email ID,Final Destination,Consignee,Item Name,Quantity,Rate Per Unit,Supplier VAT,Amount
+SOLV-INV-2201,22-11-2026,22-12-2026,AED,solvane.jet@yopmail.com,FRA,Al Noor Electronics,1007299174218,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,NBO,Bluefield Distribution,Airway Bill Fee,39,500,0,19500
+SOLV-INV-2202,22-11-2026,22-12-2026,AED,solvane.jet@yopmail.com,CDG,Silverline Textiles,1007299174218,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,SYD,Summit Medical Stores,Fuel Surcharge,10,325,0,3250
+SOLV-INV-2203,22-11-2026,22-12-2026,AED,solvane.jet@yopmail.com,HKG,Coastal Pharma Supplies,1007299174218,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,ORD,Evergreen Markets,Cold Chain Storage,21,150,0,3150

@@ -1,0 +1,2 @@
+POST https://uat.freightpay-middleware.flexcappro.com/auth/users/login
+POST https://uat.freightpay-middleware.flexcappro.com/auth/users/verify-otp

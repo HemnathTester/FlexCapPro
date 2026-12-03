@@ -1,0 +1,8 @@
+button type=submit "Log out"
+input #adminName fcn=adminName type=text ph="Admin Name *"
+select fcn=adminMcc type=select-one val="6"
+input #mobileNumberInput fcn=adminContactNumber type=text ph="Mobile Number *"
+input #adminEmailAddress fcn=adminEmailAddress type=email ph="Admin Email ID *" val="qamari.air@yopmail.com" disabled
+input #adminCivilId fcn=adminCivilId type=number ph="Emirates ID Number *"
+input #file-adminDoc type=file accept=.pdf,.jpg,.jpeg,.png,.doc,.docx
+button type=button "Save and Proceed"

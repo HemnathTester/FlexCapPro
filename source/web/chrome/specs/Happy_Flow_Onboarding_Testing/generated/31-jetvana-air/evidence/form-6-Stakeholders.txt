@@ -1,0 +1,11 @@
+button type=submit "Log out"
+input #stakeholderName fcn=name type=text ph="Name *"
+input #stakeholderDob fcn=dateOfBirth type=text ph="Date of Birth *"
+input #stakeholderNationality fcn=nationality type=text ph="Nationality *"
+input #stakeholderResidency fcn=residency type=text ph="Residency *"
+input #stakeholderSharePercentage fcn=sharePercentage type=text ph="Share Percentage *"
+select fcn=idType type=select-one
+input #stakeholderIdNumber fcn=idNumber type=text ph="ID Number *"
+input #idCopyInput type=file accept=.pdf,.jpg,.jpeg,.png
+button type=submit "ADD STAKEHOLDER"
+button type=button "Save and Proceed"

@@ -1,0 +1,2 @@
+uploaded template: invoice-template/pdf/05_Tax_Invoice_Orange_Ruled.pdf
+generated invoice: INV-HF25-MWYXF6I2

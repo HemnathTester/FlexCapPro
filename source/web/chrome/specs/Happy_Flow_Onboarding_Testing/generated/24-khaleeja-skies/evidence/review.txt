@@ -1,0 +1,144 @@
+Log out
+Hi Khaleeja Skies Fze!
+Welcome to AmpliFi! Let's get started.
+
+To help you get started quickly, we've prepared a simple onboarding guide.
+Let’s walk you through the key steps to set up your account and start invoicing
+your buyers
+
+Business Details
+Stakeholder Details
+Authorized Signatory Details
+Bank Account Details
+Account Admin
+Invoice File
+Compliance
+100%
+Review & Submit
+Review & Submit Your Onboarding
+Business Information
+✎ Edit
+BUSINESS LEGAL NAME
+Khaleeja Skies FZE
+COMMERCIAL LICENSE NUMBER
+DXB-CL-752952
+TRN NUMBER
+100348385457544
+ADDRESS LINE 1
+Office 268, Horizon Offices, Dubai Multi Commodities Centre
+ADDRESS LINE 2
+Free Zone Unit 024
+CITY
+Dubai
+ZIP CODE
+019048
+COUNTRY
+United Arab Emirates
+MOBILE NUMBER
++971 544329064
+BUSINESS LOGO
+logo.png
+VAT REGISTRATION
+VAT-AE-6092536
+WEBSITE ADDRESS
+www.khaleejaskies.ae
+ESTABLISHMENT TYPE
+FZE
+YEARS IN BUSINESS
+2
+NATURE OF BUSINESS
+Passenger Charter Services
+ANNUAL VOL
+3240000 AED
+EXPECTED TRANSACTIONS
+268000
+AVERAGE TRANS VOLUME
+36600
+MAX DAILY VOLUME
+61000
+HIGHEST SINGLE TRANS VALUE
+156000
+NUMBER OF OUTLETS
+1
+NUMBER OF EMPLOYEES
+228
+Commercial License
+✎ Edit
+PDF
+Commercial_License_Proof.pdf
+ID: DXB-CL-752952
+Articles of Association
+✎ Edit
+PDF
+Articles_of_Association.pdf
+Articles Document
+Stakeholder Details
+✎ Edit
+NAME	DOB	NATIONALITY	RESIDENCY	SHARE %	ID DOCUMENT	ACTIONS
+Hamdan Al Nuaimi	1992-01-19	Filipino	United Arab Emirates	100%	
+Passport: P4889944
+Emirates_ID.pdf
+	
+Bank Account Details
+✎ Edit
+Khaleeja Skies FZE - 1007561190056
+IBAN: AE190230001007561190056 | COMMERCIAL BANK OF DUBAI (CBDUAEAD)
+Branch: Port Saeed Branch, Dubai
+Currency: AED | Settlement: AED
+PRIMARY
+Bank Letter
+Authorized Signatory
+✎ Edit
+SIGNATORY NAME
+Salma Al Zaabi
+DESIGNATION
+Finance Director
+EMAIL ADDRESS
+khaleeja.sign@yopmail.com
+DATE OF BIRTH
+1973-01-07
+NATIONALITY
+Emirati
+RESIDENCY
+United Arab Emirates
+ID TYPE
+Emirates ID
+ID NUMBER
+784197313135929
+Account Admin
+✎ Edit
+ADMIN NAME
+Elena Al Shamsi
+CONTACT NUMBER
++971 505400584
+EMAIL ADDRESS
+khaleeja.skies@yopmail.com
+EMIRATES ID NUMBER
+784197935325049
+EMIRATES ID COPY
+Emirates_ID.pdf
+Invoice Templates
+✎ Edit
+PDF
+04_Tax_Invoice_Minimal_Slate.pdf
+PDF Invoice Template
+CSV
+invoice-template.csv
+CSV Invoice Template
+Terms & Conditions
+
+Please review our Terms & Conditions and Privacy Policy before submitting.
+
+I confirm that I have read and accept the Terms & Conditions and Privacy Policy
+
+Compliance Declarations
+✎ Edit
+Politically Exposed Person (PEP)?
+No
+Dealings with Sanctioned Country?
+No
+Owned by resident of Sanctioned Country?
+No
+By clicking "Submit Onboarding", you confirm that all provided information is accurate and you agree to our platform's operating procedures.
+Submit Onboarding
+Previous Step

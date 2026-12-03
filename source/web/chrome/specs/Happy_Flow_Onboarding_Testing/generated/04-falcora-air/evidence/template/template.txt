@@ -1,0 +1,2 @@
+uploaded template: invoice-template/pdf/04_Consulting_Tax_Invoice_USD_with_AED_VAT.pdf
+generated invoice: INV-HF04-MWYX6PRJ

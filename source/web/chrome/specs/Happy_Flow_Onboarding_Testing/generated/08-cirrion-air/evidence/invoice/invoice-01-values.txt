@@ -1,0 +1,12 @@
+{
+  "number": "INV-HF08-MWYX8BJD",
+  "invoiceDate": "2026-11-27",
+  "dueDate": "2026-12-27",
+  "origin": "Doha (DOH)",
+  "destination": "Abu Dhabi (AUH)",
+  "item": "Ground handling fee",
+  "rate": "62",
+  "qty": "1",
+  "vat": "5",
+  "expectedTotal": "65.10"
+}

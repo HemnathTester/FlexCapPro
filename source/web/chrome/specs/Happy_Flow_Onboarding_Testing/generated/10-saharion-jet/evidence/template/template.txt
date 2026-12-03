@@ -1,0 +1,2 @@
+uploaded template: invoice-template/pdf/10_FMCG_Wholesale_Bilingual_Tax_Invoice.pdf
+generated invoice: INV-HF10-MWYX926C

@@ -1,0 +1,14 @@
+button type=submit "Log out"
+input #bankIdentifierNumber fcn=bankIdentifierNumber type=text ph="IBAN *"
+input #accountNumber fcn=accountNumber type=text ph="Account Number *"
+input #accountName fcn=accountName type=text ph="Account Name *"
+ng-select fcn=bankName
+input type=text
+input #bicCode fcn=bicCode type=text ph="Swift/BIC Code" readonly
+select fcn=accountCurrency type=select-one
+select fcn=settlementCurrency type=select-one
+input fcn=bankBranch type=text ph="Bank Branch *"
+input fcn=bankEmirate type=text ph="Bank Emirate *"
+input type=file accept=.pdf,.doc,.docx
+button type=submit "Add Account"
+button type=button "Save and Proceed"

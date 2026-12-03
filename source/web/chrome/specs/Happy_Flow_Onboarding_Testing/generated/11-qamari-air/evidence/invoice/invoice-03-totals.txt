@@ -1,0 +1,1 @@
+amount 404 | taxable 20.2 | total 424.2

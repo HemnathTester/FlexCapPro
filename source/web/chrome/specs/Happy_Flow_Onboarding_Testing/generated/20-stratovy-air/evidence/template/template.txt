@@ -1,0 +1,2 @@
+uploaded template: invoice-template/pdf/01_Tax_Invoice_Coloured_Flow.pdf
+generated invoice: INV-HF20-MWYXDDB2

@@ -1,0 +1,144 @@
+Log out
+Hi Dunewing Aviation Llc!
+Welcome to AmpliFi! Let's get started.
+
+To help you get started quickly, we've prepared a simple onboarding guide.
+Let’s walk you through the key steps to set up your account and start invoicing
+your buyers
+
+Business Details
+Stakeholder Details
+Authorized Signatory Details
+Bank Account Details
+Account Admin
+Invoice File
+Compliance
+100%
+Review & Submit
+Review & Submit Your Onboarding
+Business Information
+✎ Edit
+BUSINESS LEGAL NAME
+Dunewing Aviation LLC
+COMMERCIAL LICENSE NUMBER
+DXB-CL-728238
+TRN NUMBER
+100348253864386
+ADDRESS LINE 1
+Office 142, Gate Avenue, Bur Dubai
+ADDRESS LINE 2
+Near Dubai International Airport
+CITY
+Dubai
+ZIP CODE
+012262
+COUNTRY
+United Arab Emirates
+MOBILE NUMBER
++971 544432266
+BUSINESS LOGO
+logo.png
+VAT REGISTRATION
+VAT-AE-5648134
+WEBSITE ADDRESS
+www.dunewingaviation.ae
+ESTABLISHMENT TYPE
+LLC
+YEARS IN BUSINESS
+20
+NATURE OF BUSINESS
+Air Freight Forwarding
+ANNUAL VOL
+1710000 AED
+EXPECTED TRANSACTIONS
+142000
+AVERAGE TRANS VOLUME
+20400
+MAX DAILY VOLUME
+34000
+HIGHEST SINGLE TRANS VALUE
+84000
+NUMBER OF OUTLETS
+3
+NUMBER OF EMPLOYEES
+66
+Commercial License
+✎ Edit
+PDF
+Commercial_License_Proof.pdf
+ID: DXB-CL-728238
+Articles of Association
+✎ Edit
+PDF
+Articles_of_Association.pdf
+Articles Document
+Stakeholder Details
+✎ Edit
+NAME	DOB	NATIONALITY	RESIDENCY	SHARE %	ID DOCUMENT	ACTIONS
+Hamdan Menon	1988-07-19	Egyptian	United Arab Emirates	100%	
+Passport: P4829986
+Emirates_ID.pdf
+	
+Bank Account Details
+✎ Edit
+Dunewing Aviation LLC - 1005203047514
+IBAN: AE290230001005203047514 | COMMERCIAL BANK OF DUBAI (CBDUAEAD)
+Branch: Port Saeed Branch, Dubai
+Currency: AED | Settlement: AED
+PRIMARY
+Bank Letter
+Authorized Signatory
+✎ Edit
+SIGNATORY NAME
+Salma Costa
+DESIGNATION
+Managing Director
+EMAIL ADDRESS
+dunewing.sign@yopmail.com
+DATE OF BIRTH
+1967-07-16
+NATIONALITY
+Emirati
+RESIDENCY
+United Arab Emirates
+ID TYPE
+Emirates ID
+ID NUMBER
+784196712283983
+Account Admin
+✎ Edit
+ADMIN NAME
+Aisha Iyer
+CONTACT NUMBER
++971 505475146
+EMAIL ADDRESS
+dunewing.aviation@yopmail.com
+EMIRATES ID NUMBER
+784198134331267
+EMIRATES ID COPY
+Emirates_ID.pdf
+Invoice Templates
+✎ Edit
+PDF
+06_Real_Estate_Brokerage_Commission_Invoice.pdf
+PDF Invoice Template
+CSV
+invoice-template.csv
+CSV Invoice Template
+Terms & Conditions
+
+Please review our Terms & Conditions and Privacy Policy before submitting.
+
+I confirm that I have read and accept the Terms & Conditions and Privacy Policy
+
+Compliance Declarations
+✎ Edit
+Politically Exposed Person (PEP)?
+No
+Dealings with Sanctioned Country?
+No
+Owned by resident of Sanctioned Country?
+No
+By clicking "Submit Onboarding", you confirm that all provided information is accurate and you agree to our platform's operating procedures.
+Submit Onboarding
+Previous Step

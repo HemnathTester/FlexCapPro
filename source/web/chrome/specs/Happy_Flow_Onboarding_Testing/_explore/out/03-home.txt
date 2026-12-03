@@ -1,0 +1,660 @@
+https://uat.freightpay-admin.flexcappro.com/landing
+
+--- controls
+BUTTON | submit |  |  |  |  | Mark all read | 
+BUTTON | submit |  |  |  |  | AMEX | 
+BUTTON | submit |  |  |  |  | DISCOVER | 
+BUTTON | submit |  |  |  |  | VISA | 
+BUTTON | submit |  |  |  |  | MASTER CARD | 
+SELECT | select-one |  |  |  |  | 2026 | 
+BUTTON | submit |  |  |  |  |  | 
+BUTTON | submit |  |  |  |  |  | 
+BUTTON | submit |  |  |  |  | View All | 
+SELECT | select-one |  |  |  |  | Bank Account Update
+Card Update/card Que | 
+BUTTON | submit |  |  |  |  |  | 
+BUTTON | submit |  |  |  |  |  | 
+SELECT | select-one |  |  |  |  | APPLICATION ISSUE
+APPLICATION SLOWNESS | 
+BUTTON | submit |  |  |  |  |  | 
+BUTTON | submit |  |  |  |  |  | 
+BUTTON | submit |  |  |  |  | Supplier | 
+BUTTON | submit |  |  |  |  | Buyer | 
+BUTTON | submit |  |  |  |  | Supplier | 
+BUTTON | submit |  |  |  |  | Buyer | 
+INPUT | text |  |  |  | Type here the filter value |  | 
+INPUT | checkbox | ag-36-input |  |  |  |  | 
+INPUT | checkbox | ag-40-input |  |  |  |  | 
+INPUT | checkbox | ag-44-input |  |  |  |  | 
+INPUT | checkbox | ag-48-input |  |  |  |  | 
+INPUT | checkbox | ag-52-input |  |  |  |  | 
+INPUT | checkbox | ag-56-input |  |  |  |  | 
+INPUT | checkbox | ag-60-input |  |  |  |  | 
+INPUT | checkbox | ag-64-input |  |  |  |  | 
+INPUT | checkbox | ag-68-input |  |  |  |  | 
+INPUT | checkbox | ag-72-input |  |  |  |  | 
+BUTTON | submit |  |  |  |  | Supplier | 
+BUTTON | submit |  |  |  |  | Buyer | 
+INPUT | text |  |  |  | Type here the filter value |  | 
+INPUT | checkbox | ag-112-input |  |  |  |  | 
+INPUT | checkbox | ag-116-input |  |  |  |  | 
+INPUT | checkbox | ag-120-input |  |  |  |  | 
+INPUT | checkbox | ag-124-input |  |  |  |  | 
+
+--- aria
+- img "FlexCapPro"
+- text: Home Onboarding Management Supplier Management Buyer Management Admin management Recon & Settlement Template Mapper
+- img "Profile"
+- text: BO Super Admin super admin 
+- banner:
+  - text: 
+  - img "Notifications"
+- main:
+  - heading "Today’s Activity" [level=5]
+  - img "activity-icon"
+  - heading " Onboarding & Processing" [level=6]
+  - paragraph: New Onboarding
+  - text: Fresh Applications  0
+  - paragraph: KYC Pending
+  - text: KYC Pending  29
+  - paragraph: KYC Resubmission
+  - text: Pending Review  12
+  - paragraph: PSP Pending
+  - text:  61
+  - heading " Ticket Status" [level=6]
+  - paragraph: Open Tickets
+  - text:  38
+  - paragraph: Critical Tickets
+  - text:  0
+  - heading " Compliance & Renewals" [level=6]
+  - paragraph: Document Expiry
+  - text: Need Attention!  36
+  - heading "Finance Statistics statistics-icon" [level=5]:
+    - text: Finance Statistics
+    - img "statistics-icon"
+  - paragraph: Approved
+  - paragraph: Finance Approved
+  - text:  124
+  - paragraph: Below MDR Accepted
+  - text:  17
+  - paragraph: Pending Revaluation
+  - paragraph: Below MDR
+  - text:  1
+  - paragraph: Rejected
+  - paragraph: All Rejections
+  - text:  2
+  - paragraph: Pending Finance Review
+  - paragraph: Awaiting review
+  - text:  9
+  - heading " Approval Summary" [level=6]
+  - paragraph: "Finance Approved : 124"
+  - paragraph: "Below MDR Accept : 17"
+  - separator
+  - paragraph: "Success Rate: 91%"
+  - heading " Pending Actions" [level=6]
+  - paragraph: "Pending Finance Review: 9"
+  - paragraph: "Pending Revaluation: 1"
+  - separator
+  - paragraph: "Total Pending: 10"
+  - heading " Rejection Analysis" [level=6]
+  - paragraph: "Below MDR Reject: 2"
+  - separator
+  - button "amex-icon AMEX":
+    - img "amex-icon"
+    - text: AMEX
+  - button "discover-icon DISCOVER":
+    - img "discover-icon"
+    - text: DISCOVER
+  - button "visa-icon VISA":
+    - img "visa-icon"
+    - text: VISA
+  - button "mastercard-icon MASTER CARD":
+    - img "mastercard-icon"
+    - text: MASTER CARD
+  - heading "Overall Finance Stats overall-finance-icon" [level=6]:
+    - text: Overall Finance Stats
+    - img "overall-finance-icon"
+  - text: Total Suppliers 
+  - heading "62" [level=4]
+  - text: Average MDR 
+  - heading "2.51%" [level=4]
+  - text: Average FCP 
+  - heading "0.01%" [level=4]
+  - text: FCP Below Cutoff 
+  - heading "34" [level=4]
+  - heading "54.8%" [level=4]
+  - heading "MDR Performance Metrics performance-metrics-icon" [level=6]:
+    - text: MDR Performance Metrics
+    - img "performance-metrics-icon"
+  - table:
+    - rowgroup:
+      - row "Metric Supplier Value":
+        - columnheader "Metric"
+        - columnheader "Supplier"
+        - columnheader "Value"
+    - rowgroup:
+      - row "Highest MDR LIVEANN AIRLINES 10.00%":
+        - cell "Highest MDR"
+        - cell "LIVEANN AIRLINES"
+        - cell "10.00%"
+      - row "Lowest MDR EASTERN AIRLINES 1.00%":
+        - cell "Lowest MDR"
+        - cell "EASTERN AIRLINES"
+        - cell "1.00%"
+      - row "Highest FCP Margin LIVEANN AIRLINES 7.50%":
+        - cell "Highest FCP Margin"
+        - cell "LIVEANN AIRLINES"
+        - cell "7.50%"
+      - row "Lowest FCP Margin EASTERN AIRLINES -1.50%":
+        - cell "Lowest FCP Margin"
+        - cell "EASTERN AIRLINES"
+        - cell "-1.50%"
+  - heading "2026 - Finance Status chart-line-up-icon" [level=6]:
+    - text: 2026 - Finance Status
+    - img "chart-line-up-icon"
+  - combobox:
+    - option "2026" [selected]
+  - text: Total Suppliers 
+  - heading "62" [level=4]
+  - text: Average MDR 
+  - heading "2.51%" [level=4]
+  - text: Average FCP 
+  - heading "0.01%" [level=4]
+  - text: FCP Below Cutoff 
+  - heading "34" [level=4]
+  - heading "54.8%" [level=4]
+  - heading "Financial Trends graph-up-icon  " [level=6]:
+    - heading "Financial Trends graph-up-icon" [level=6]:
+      - text: Financial Trends
+      - img "graph-up-icon"
+    - button ""
+    - button ""
+  - table:
+    - rowgroup:
+      - row "MONTH SUPPLIERS AVG MDR(%) AVG FCP(%) FCP BELOW":
+        - columnheader "MONTH"
+        - columnheader "SUPPLIERS"
+        - columnheader "AVG MDR(%)"
+        - columnheader "AVG FCP(%)"
+        - columnheader "FCP BELOW"
+    - rowgroup:
+      - row "MAY-26 15 1.76% -0.74% 14":
+        - cell "MAY-26"
+        - cell "15"
+        - cell "1.76%"
+        - cell "-0.74%"
+        - cell "14"
+      - row "JUN-26 5 1.64% -0.86% 5":
+        - cell "JUN-26"
+        - cell "5"
+        - cell "1.64%"
+        - cell "-0.86%"
+        - cell "5"
+      - row "JUL-26 5 2.17% -0.33% 3":
+        - cell "JUL-26"
+        - cell "5"
+        - cell "2.17%"
+        - cell "-0.33%"
+        - cell "3"
+      - row "AUG-26 6 3.58% 1.08% 3":
+        - cell "AUG-26"
+        - cell "6"
+        - cell "3.58%"
+        - cell "1.08%"
+        - cell "3"
+      - row "SEP-26 17 2.91% 0.41% 6":
+        - cell "SEP-26"
+        - cell "17"
+        - cell "2.91%"
+        - cell "0.41%"
+        - cell "6"
+      - row "OCT-26 12 2.75% 0.25% 2":
+        - cell "OCT-26"
+        - cell "12"
+        - cell "2.75%"
+        - cell "0.25%"
+        - cell "2"
+      - row "NOV-26 2 3.25% 0.75% 1":
+        - cell "NOV-26"
+        - cell "2"
+        - cell "3.25%"
+        - cell "0.75%"
+        - cell "1"
+  - heading "Query/Tickets Statistics question-mark-icon" [level=5]:
+    - text: Query/Tickets Statistics
+    - img "question-mark-icon"
+  - button "View All"
+  - paragraph: Total Tickets
+  - paragraph: "38"
+  - paragraph: Open Tickets
+  - paragraph: "38"
+  - paragraph: In Progress
+  - paragraph: "0"
+  - paragraph: Closed
+  - paragraph: "0"
+  - paragraph: Cancelled
+  - paragraph: "0"
+  - paragraph: Critical Priority
+  - paragraph: "0"
+  - heading "Technical Query Metrics performance-metrics-icon" [level=6]:
+    - text: Technical Query Metrics
+    - img "performance-metrics-icon"
+  - paragraph: Business Query Summary
+  - paragraph: "Total Tickets: 31"
+  - paragraph: "Closed: 0"
+  - paragraph: "In Progress: 0"
+  - paragraph: "Open: 31"
+  - paragraph: "Cancelled: 0"
+  - paragraph: "Low Priority: 31"
+  - paragraph: "Critical Priority: 0"
+  - paragraph: "Medium Priority: 0"
+  - paragraph:
+    - text: "Resolution Rate:"
+    - strong: 0%
+  - paragraph: Business Query - Status Distribution
+  - paragraph: Business Query - Priority Distribution
+  - paragraph: Technical Query Summary
+  - paragraph: "Total Tickets: 7"
+  - paragraph: "Closed: 0"
+  - paragraph: "In Progress: 0"
+  - paragraph: "Open: 7"
+  - paragraph: "Cancelled: 0"
+  - paragraph: "Low Priority: 7"
+  - paragraph: "Critical Priority: 0"
+  - paragraph: "Medium Priority: 0"
+  - paragraph:
+    - text: "Resolution Rate:"
+    - strong: 0%
+  - paragraph: Technical Query - Status Distribution
+  - paragraph: Technical Query - Priority Distribution
+  - paragraph: Status Comparison - Business vs Technical
+  - paragraph: Priority Comparison - Business vs Technical
+  - paragraph: Business Report - Subcategory-Wise 
+  - combobox:
+    - option "Bank Account Update" [selected]
+    - option "Card Update/card Queries"
+    - option "Invoice Related Queries"
+    - option "Others"
+    - option "Payment Related Queries"
+    - option "Transaction Error"
+  - button ""
+  - button ""
+  - text: "Bank Account Update: 4 Card Update/card Queries: 1 Invoice Related Queries: 10 Others: 1 Payment Related Queries: 8 Transaction Error: 7"
+  - paragraph: Status Comparison
+  - paragraph: Priority Comparison
+  - paragraph: Technical Report - Subcategory-Wise 
+  - combobox:
+    - option "APPLICATION ISSUE" [selected]
+    - option "APPLICATION SLOWNESS"
+  - button ""
+  - button ""
+  - text: "Application Issue: 6 Application Slowness: 1"
+  - paragraph: Status Comparison
+  - paragraph: Priority Comparison
+  - heading "Supplier & Buyer Statistics graph-icon" [level=5]:
+    - text: Supplier & Buyer Statistics
+    - img "graph-icon"
+  - button "Supplier"
+  - button "Buyer"
+  - text: Total Suppliers 
+  - heading "169" [level=3]
+  - text: Approved 
+  - heading "133" [level=3]
+  - text: KYC Pending 
+  - heading "20" [level=3]
+  - text: Document Expired 
+  - heading "29" [level=3]
+  - text: PSP Approved 
+  - heading "49" [level=3]
+  - heading "KYC Metrics performance-metrics-icon" [level=6]:
+    - text: KYC Metrics
+    - img "performance-metrics-icon"
+  - paragraph: Onboarding Status Breakdown
+  - text: BO/KYC Approved 133 KYC Approved (Awaiting finance approval) 9 Below Threshold 18 MDR Not Approved
+  - paragraph: Onboarding Status - Summary
+  - heading "Avg. Onboarding Cycle Time" [level=6]
+  - text: Average Days 8 days, 09 hrs, 12 mins Fastest Time 00 hrs, 12 mins, 20 secs
+  - heading "PSP Status Breakdown" [level=6]
+  - text: Not Started 91 In Progress 2 Approved 49 Rejected 0
+  - heading "PSP Status - Summary" [level=6]
+  - heading "Avg. PSP Cycle Time" [level=6]
+  - text: Average Days 1 days, 12 hrs, 29 mins Fastest Time 00 hrs, 02 mins, 53 secs
+  - heading "Issues & Rejections" [level=6]
+  - text: KYC Rejected 5 Finance Rejected 2 Document Expired 29 Resubmissions 12
+  - heading "Issues & Rejections - Summary" [level=6]
+  - heading "KYC Statistics graph-icon" [level=5]:
+    - text: KYC Statistics
+    - img "graph-icon"
+  - button "Supplier"
+  - button "Buyer"
+  - text: 
+  - textbox "Type here the filter value"
+  - text: 1 to 20 of 25. Page 1 of 2
+  - grid:
+    - rowgroup:
+      - row "No Document Expiry Date Supplier Name Status Reminder Count Parent Entity Relationship Manager Days to Freeze Action":
+        - columnheader "No"
+        - columnheader "Document"
+        - columnheader "Expiry Date"
+        - columnheader "Supplier Name"
+        - columnheader "Status"
+        - columnheader "Reminder Count"
+        - columnheader "Parent Entity"
+        - columnheader "Relationship Manager"
+        - columnheader "Days to Freeze"
+        - columnheader "Action"
+    - rowgroup:
+      - row "1 Commercial License Proof 2026-07-31 MALAR AIRLINES DORMANT 0 MALAR AIRLINES Pavan Kumar, kishorew":
+        - gridcell "1"
+        - gridcell "Commercial License Proof"
+        - gridcell "2026-07-31"
+        - gridcell "MALAR AIRLINES"
+        - gridcell "DORMANT"
+        - gridcell "0"
+        - gridcell "MALAR AIRLINES"
+        - gridcell "Pavan Kumar, kishorew"
+      - row "2 Emirates ID 2026-07-31 MALAR AIRLINES DORMANT 0 MALAR AIRLINES Pavan Kumar, kishorew":
+        - gridcell "2"
+        - gridcell "Emirates ID"
+        - gridcell "2026-07-31"
+        - gridcell "MALAR AIRLINES"
+        - gridcell "DORMANT"
+        - gridcell "0"
+        - gridcell "MALAR AIRLINES"
+        - gridcell "Pavan Kumar, kishorew"
+      - row "3 Commercial License Proof 2026-05-19 AFTERWHITE AIRLINES DORMANT 0 AFTERWHITE AIRLINES Pavan Kumar":
+        - gridcell "3"
+        - gridcell "Commercial License Proof"
+        - gridcell "2026-05-19"
+        - gridcell "AFTERWHITE AIRLINES"
+        - gridcell "DORMANT"
+        - gridcell "0"
+        - gridcell "AFTERWHITE AIRLINES"
+        - gridcell "Pavan Kumar"
+      - row "4 Emirates ID 2026-05-19 AFTERWHITE AIRLINES DORMANT 0 AFTERWHITE AIRLINES Pavan Kumar":
+        - gridcell "4"
+        - gridcell "Emirates ID"
+        - gridcell "2026-05-19"
+        - gridcell "AFTERWHITE AIRLINES"
+        - gridcell "DORMANT"
+        - gridcell "0"
+        - gridcell "AFTERWHITE AIRLINES"
+        - gridcell "Pavan Kumar"
+      - row "5 Commercial License Proof 2026-08-14 SPEC AIRLINES DORMANT 14 SPEC AIRLINES kishorew":
+        - gridcell "5"
+        - gridcell "Commercial License Proof"
+        - gridcell "2026-08-14"
+        - gridcell "SPEC AIRLINES"
+        - gridcell "DORMANT"
+        - gridcell "14"
+        - gridcell "SPEC AIRLINES"
+        - gridcell "kishorew"
+      - row "6 Emirates ID SPEC AIRLINES DORMANT 14 SPEC AIRLINES kishorew":
+        - gridcell "6"
+        - gridcell "Emirates ID"
+        - gridcell
+        - gridcell "SPEC AIRLINES"
+        - gridcell "DORMANT"
+        - gridcell "14"
+        - gridcell "SPEC AIRLINES"
+        - gridcell "kishorew"
+      - row "7 Commercial License Proof 2026-10-31 Imapact01 DORMANT 87 Imapact01 Pavan Kumar":
+        - gridcell "7"
+        - gridcell "Commercial License Proof"
+        - gridcell "2026-10-31"
+        - gridcell "Imapact01"
+        - gridcell "DORMANT"
+        - gridcell "87"
+        - gridcell "Imapact01"
+        - gridcell "Pavan Kumar"
+      - row "8 Emirates ID 2026-08-31 Imapact01 DORMANT 87 Imapact01 Pavan Kumar":
+        - gridcell "8"
+        - gridcell "Emirates ID"
+        - gridcell "2026-08-31"
+        - gridcell "Imapact01"
+        - gridcell "DORMANT"
+        - gridcell "87"
+        - gridcell "Imapact01"
+        - gridcell "Pavan Kumar"
+      - row "9 Emirates ID Imapact01 DORMANT 87 Imapact01 Pavan Kumar":
+        - gridcell "9"
+        - gridcell "Emirates ID"
+        - gridcell
+        - gridcell "Imapact01"
+        - gridcell "DORMANT"
+        - gridcell "87"
+        - gridcell "Imapact01"
+        - gridcell "Pavan Kumar"
+      - row "10 Commercial License Proof 2026-11-20 BlueHorizon Air Charter LLC DORMANT 7 BlueHorizon Air Charter LLC Pavan Kumar":
+        - gridcell "10"
+        - gridcell "Commercial License Proof"
+        - gridcell "2026-11-20"
+        - gridcell "BlueHorizon Air Charter LLC"
+        - gridcell "DORMANT"
+        - gridcell "7"
+        - gridcell "BlueHorizon Air Charter LLC"
+        - gridcell "Pavan Kumar"
+      - row "11 Commercial License Proof 2026-11-30 Qantas Airlines DORMANT 89 Qantas Airlines Vigneshwaran, Pavan Kumar":
+        - gridcell "11"
+        - gridcell "Commercial License Proof"
+        - gridcell "2026-11-30"
+        - gridcell "Qantas Airlines"
+        - gridcell "DORMANT"
+        - gridcell "89"
+        - gridcell "Qantas Airlines"
+        - gridcell "Vigneshwaran, Pavan Kumar"
+      - row "12 Emirates ID 2026-09-30 Qantas Airlines DORMANT 89 Qantas Airlines Vigneshwaran, Pavan Kumar":
+        - gridcell "12"
+        - gridcell "Emirates ID"
+        - gridcell "2026-09-30"
+        - gridcell "Qantas Airlines"
+        - gridcell "DORMANT"
+        - gridcell "89"
+        - gridcell "Qantas Airlines"
+        - gridcell "Vigneshwaran, Pavan Kumar"
+      - row "13 Commercial License Proof 2026-08-31 Createpro DORMANT 49 Createpro Pavan Kumar":
+        - gridcell "13"
+        - gridcell "Commercial License Proof"
+        - gridcell "2026-08-31"
+        - gridcell "Createpro"
+        - gridcell "DORMANT"
+        - gridcell "49"
+        - gridcell "Createpro"
+        - gridcell "Pavan Kumar"
+      - row "14 Emirates ID 2026-08-31 Createpro DORMANT 49 Createpro Pavan Kumar":
+        - gridcell "14"
+        - gridcell "Emirates ID"
+        - gridcell "2026-08-31"
+        - gridcell "Createpro"
+        - gridcell "DORMANT"
+        - gridcell "49"
+        - gridcell "Createpro"
+        - gridcell "Pavan Kumar"
+      - row "15 Commercial License Proof 2026-08-13 LOKI SUPPLIER DORMANT 7 LOKI SUPPLIER kishorew":
+        - gridcell "15"
+        - gridcell "Commercial License Proof"
+        - gridcell "2026-08-13"
+        - gridcell "LOKI SUPPLIER"
+        - gridcell "DORMANT"
+        - gridcell "7"
+        - gridcell "LOKI SUPPLIER"
+        - gridcell "kishorew"
+      - row "16 Emirates ID 2026-08-13 LOKI SUPPLIER DORMANT 7 LOKI SUPPLIER kishorew":
+        - gridcell "16"
+        - gridcell "Emirates ID"
+        - gridcell "2026-08-13"
+        - gridcell "LOKI SUPPLIER"
+        - gridcell "DORMANT"
+        - gridcell "7"
+        - gridcell "LOKI SUPPLIER"
+        - gridcell "kishorew"
+      - row "17 Commercial License Proof 2026-08-18 GEEV SUPPLIER DORMANT 0 GEEV SUPPLIER kishorew":
+        - gridcell "17"
+        - gridcell "Commercial License Proof"
+        - gridcell "2026-08-18"
+        - gridcell "GEEV SUPPLIER"
+        - gridcell "DORMANT"
+        - gridcell "0"
+        - gridcell "GEEV SUPPLIER"
+        - gridcell "kishorew"
+      - row "18 Emirates ID GEEV SUPPLIER DORMANT 0 GEEV SUPPLIER kishorew":
+        - gridcell "18"
+        - gridcell "Emirates ID"
+        - gridcell
+        - gridcell "GEEV SUPPLIER"
+        - gridcell "DORMANT"
+        - gridcell "0"
+        - gridcell "GEEV SUPPLIER"
+        - gridcell "kishorew"
+      - row "19 Commercial License Proof 2026-09-30 Optimus Airlines DORMANT 53 Optimus Airlines Vigneshwaran, Pavan Kumar":
+        - gridcell "19"
+        - gridcell "Commercial License Proof"
+        - gridcell "2026-09-30"
+        - gridcell "Optimus Airlines"
+        - gridcell "DORMANT"
+        - gridcell "53"
+        - gridcell "Optimus Airlines"
+        - gridcell "Vigneshwaran, Pavan Kumar"
+      - row "20 Emirates ID 2026-06-30 Optimus Airlines DORMANT 53 Optimus Airlines Vigneshwaran, Pavan Kumar":
+        - gridcell "20"
+        - gridcell "Emirates ID"
+        - gridcell "2026-06-30"
+        - gridcell "Optimus Airlines"
+        - gridcell "DORMANT"
+        - gridcell "53"
+        - gridcell "Optimus Airlines"
+        - gridcell "Vigneshwaran, Pavan Kumar"
+    - rowgroup
+    - rowgroup
+    - rowgroup
+  - combobox "Page Size": "20"
+  - text: Showing 1 to 20 of 25 entries
+  - button "First Page" [disabled]: 
+  - button "Previous Page" [disabled]: 
+  - text: Page 1 of 2
+  - button "Next Page": 
+  - button "Last Page": 
+  - heading "Onboarding PipeLine " [level=5]
+  - button "Supplier"
+  - button "Buyer"
+  - text: 
+  - textbox "Type here the filter value"
+  - text: 1 to 20 of 234. Page 1 of 12
+  - grid:
+    - rowgroup:
+      - row "Supplier Name Ageing Status Last Action At":
+        - columnheader "Supplier Name"
+        - columnheader "Ageing"
+        - columnheader "Status"
+        - columnheader "Last Action At"
+    - rowgroup:
+      - row "DAVID AIRLINES N/A FINANCE APPROVED 5/7/2026, 10:02:04 AM":
+        - gridcell "DAVID AIRLINES"
+        - gridcell "N/A"
+        - gridcell "FINANCE APPROVED"
+        - gridcell "5/7/2026, 10:02:04 AM"
+      - row "BOSH AIRLINES 155 days KYC PENDING 6/24/2026, 10:10:21 AM":
+        - gridcell "BOSH AIRLINES"
+        - gridcell "155 days"
+        - gridcell "KYC PENDING"
+        - gridcell "6/24/2026, 10:10:21 AM"
+      - row "HAABIT AIRLINES 154 days KYC PENDING 6/25/2026, 11:37:43 AM":
+        - gridcell "HAABIT AIRLINES"
+        - gridcell "154 days"
+        - gridcell "KYC PENDING"
+        - gridcell "6/25/2026, 11:37:43 AM"
+      - row "SNO AIRLINES 148 days KYC PENDING 7/1/2026, 12:14:52 PM":
+        - gridcell "SNO AIRLINES"
+        - gridcell "148 days"
+        - gridcell "KYC PENDING"
+        - gridcell "7/1/2026, 12:14:52 PM"
+      - row "JAVIT AIRLINES 143 days KYC PENDING 7/6/2026, 1:27:33 PM":
+        - gridcell "JAVIT AIRLINES"
+        - gridcell "143 days"
+        - gridcell "KYC PENDING"
+        - gridcell "7/6/2026, 1:27:33 PM"
+      - row "KUWAIT AIRLINES 136 days KYC PENDING 7/14/2026, 6:38:43 AM":
+        - gridcell "KUWAIT AIRLINES"
+        - gridcell "136 days"
+        - gridcell "KYC PENDING"
+        - gridcell "7/14/2026, 6:38:43 AM"
+      - row "Gladiators Airline 132 days KYC PENDING 7/17/2026, 12:13:31 PM":
+        - gridcell "Gladiators Airline"
+        - gridcell "132 days"
+        - gridcell "KYC PENDING"
+        - gridcell "7/17/2026, 12:13:31 PM"
+      - row "Growbay 127 days KYC PENDING 7/22/2026, 12:12:22 PM":
+        - gridcell "Growbay"
+        - gridcell "127 days"
+        - gridcell "KYC PENDING"
+        - gridcell "7/22/2026, 12:12:22 PM"
+      - row "Trust Airlines 127 days KYC PENDING 7/23/2026, 6:39:37 AM":
+        - gridcell "Trust Airlines"
+        - gridcell "127 days"
+        - gridcell "KYC PENDING"
+        - gridcell "7/23/2026, 6:39:37 AM"
+      - row "Account25 126 days KYC PENDING 7/23/2026, 11:13:49 AM":
+        - gridcell "Account25"
+        - gridcell "126 days"
+        - gridcell "KYC PENDING"
+        - gridcell "7/23/2026, 11:13:49 AM"
+      - row "GUKU AIRLINES 125 days KYC PENDING 7/24/2026, 10:40:27 AM":
+        - gridcell "GUKU AIRLINES"
+        - gridcell "125 days"
+        - gridcell "KYC PENDING"
+        - gridcell "7/24/2026, 10:40:27 AM"
+      - row "Rehan Airlines 122 days KYC PENDING 7/27/2026, 12:31:40 PM":
+        - gridcell "Rehan Airlines"
+        - gridcell "122 days"
+        - gridcell "KYC PENDING"
+        - gridcell "7/27/2026, 12:31:40 PM"
+      - row "CHINKU AIRLINES 119 days KYC PENDING 7/30/2026, 6:59:32 AM":
+        - gridcell "CHINKU AIRLINES"
+        - gridcell "119 days"
+        - gridcell "KYC PENDING"
+        - gridcell "7/30/2026, 6:59:32 AM"
+      - row "Salman Airlines 115 days KYC PENDING 8/3/2026, 6:50:08 AM":
+        - gridcell "Salman Airlines"
+        - gridcell "115 days"
+        - gridcell "KYC PENDING"
+        - gridcell "8/3/2026, 6:50:08 AM"
+      - row "karizma airlines 115 days KYC PENDING 8/3/2026, 7:36:20 AM":
+        - gridcell "karizma airlines"
+        - gridcell "115 days"
+        - gridcell "KYC PENDING"
+        - gridcell "8/3/2026, 7:36:20 AM"
+      - row "PRODUBAI AIRLINES - Kuwait 107 days KYC PENDING 8/12/2026, 6:14:49 AM":
+        - gridcell "PRODUBAI AIRLINES - Kuwait"
+        - gridcell "107 days"
+        - gridcell "KYC PENDING"
+        - gridcell "8/12/2026, 6:14:49 AM"
+      - row "DC SUPPLIER 106 days KYC PENDING 8/12/2026, 7:00:36 AM":
+        - gridcell "DC SUPPLIER"
+        - gridcell "106 days"
+        - gridcell "KYC PENDING"
+        - gridcell "8/12/2026, 7:00:36 AM"
+      - row "PRODUBAI AIRLINES 106 days KYC PENDING 8/13/2026, 5:54:12 AM":
+        - gridcell "PRODUBAI AIRLINES"
+        - gridcell "106 days"
+        - gridcell "KYC PENDING"
+        - gridcell "8/13/2026, 5:54:12 AM"
+      - row "buildair 105 days KYC PENDING 8/14/2026, 5:03:34 AM":
+        - gridcell "buildair"
+        - gridcell "105 days"
+        - gridcell "KYC PENDING"
+        - gridcell "8/14/2026, 5:03:34 AM"
+      - row "JACK AIRLINES 100 days KYC PENDING 8/18/2026, 10:43:41 AM":
+        - gridcell "JACK AIRLINES"
+        - gridcell "100 days"
+        - gridcell "KYC PENDING"
+        - gridcell "8/18/2026, 10:43:41 AM"
+    - rowgroup
+    - rowgroup
+    - rowgroup
+  - combobox "Page Size": "20"
+  - text: Showing 1 to 20 of 234 entries
+  - button "First Page" [disabled]: 
+  - button "Previous Page" [disabled]: 
+  - text: Page 1 of 12
+  - button "Next Page": 
+  - button "Last Page": 

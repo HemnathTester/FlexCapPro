@@ -1,0 +1,5 @@
+!
+Are you sure?
+The FlexCap margin is 0.35. Do you want to continue?
+Confirm
+Cancel

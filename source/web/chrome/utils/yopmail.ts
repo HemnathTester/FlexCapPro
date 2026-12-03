@@ -3,7 +3,8 @@ import type { Browser } from '@playwright/test';
 // Reads mail from public yopmail inboxes. Inboxes are shared with strangers, so we only ever act on mail
 // that is NEW since a snapshot taken before the action under test, and that matches the expected subject.
 
-export type Mail = { id: string; subject: string; sender: string; text: string; links: string[] };
+export type MailFile = { url: string; status: number; head: string; length: number };
+export type Mail = { id: string; subject: string; sender: string; text: string; links: string[]; files?: MailFile[] };
 
 const BLOCK = /googlesyndication|doubleclick|adtrafficquality|googleadservices|pagead|adsbygoogle|google-analytics|googletagmanager|recaptcha/;
 
@@ -55,7 +56,7 @@ export const yopmail = {
   },
 
   /** Wait for a NEW mail (not in `known`) whose subject matches. Polls the inbox; returns its text and links. */
-  async waitForNew(browser: Browser, inbox: string, opts: { subject: RegExp; known: Set<string>; timeoutMs?: number }): Promise<Mail> {
+  async waitForNew(browser: Browser, inbox: string, opts: { subject: RegExp; known: Set<string>; timeoutMs?: number; attachments?: boolean }): Promise<Mail> {
     const deadline = Date.now() + (opts.timeoutMs ?? 90000);
     let seen: { id: string; sender: string; subject: string }[] = [];
     // One inbox session per wait (refreshing in place): opening a new browser session on every poll made yopmail
@@ -75,7 +76,21 @@ export const yopmail = {
           await page.waitForTimeout(1000);
           const text = (await body.locator('body').innerText()).replace(/\s+/g, ' ').trim();
           const links = await body.locator('a').evaluateAll((as) => as.map((a) => (a as HTMLAnchorElement).href));
-          return { id: hit.id, subject: hit.subject, sender: hit.sender, text, links } as Mail;
+          // Optional: download the attachments inside this same yopmail session (a fresh browser has no session and cannot fetch them).
+          let files: MailFile[] | undefined;
+          if (opts.attachments) {
+            files = [];
+            for (const url of links.filter((l) => /yopmail\.com\/(cid|attach|dl)/i.test(l))) {
+              try {
+                const res = await page.context().request.get(url, { timeout: 30000 });
+                const buf = await res.body();
+                files.push({ url, status: res.status(), head: buf.subarray(0, 400).toString('latin1'), length: buf.length });
+              } catch {
+                files.push({ url, status: 0, head: '', length: 0 });
+              }
+            }
+          }
+          return { id: hit.id, subject: hit.subject, sender: hit.sender, text, links, files } as Mail;
         }
         await page.waitForTimeout(4000);
       }

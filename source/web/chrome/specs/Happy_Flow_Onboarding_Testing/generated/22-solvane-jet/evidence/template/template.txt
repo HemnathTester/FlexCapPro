@@ -1,0 +1,2 @@
+uploaded template: invoice-template/pdf/02_Tax_Invoice_Plain_Grid.pdf
+generated invoice: INV-HF22-MWYXE3IY

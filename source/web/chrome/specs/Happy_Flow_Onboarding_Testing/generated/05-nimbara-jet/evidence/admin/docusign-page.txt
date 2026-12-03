@@ -1,0 +1,163 @@
+Home
+Onboarding Management
+Onboarding Summary
+Supplier Management
+Buyer Management
+Admin management
+Recon & Settlement
+Template Mapper
+BO Super Admin
+super admin
+Home
+Onboarding Management
+Onboarding Summary
+Nimbara Jet FZE
+Supplier Details
+KYC Verification
+Verified
+
+Finance Verification
+Verified
+
+PSP Verification
+Not-started
+
+Supplier Creation
+Not-started
+
+More Details
+Business Details
+BUSINESS NAME
+Nimbara Jet FZE
+CITY
+Dubai
+COMMERCIAL LICENSE NUMBER
+****6865
+COUNTRY
+United Arab Emirates
+TRN NUMBER
+****3655
+MOBILE NUMBER
+****3555
+ADDRESS LINE 1
+Office 135, Falcon Business Centre, Dubai CommerCity
+ADDRESS LINE 2
+Free Zone Unit 005
+ZIP CODE
+011885
+VAT REGISTRATION NUMBER
+****3445
+WEBSITE ADDRESS
+www.nimbarajet.ae
+ESTABLISHMENT TYPE
+FZE
+NATURE OF BUSINESS
+Aviation Fuel Logistics
+YEARS IN BUSINESS
+17
+VOLUME CURRENCY
+N/A
+ANNUAL PROJECTED VOLUME
+1625000
+EXPECTED MONTHLY TRANSACTION VOLUME
+135000
+AVERAGE TRANSACTION VALUE
+19500
+MAXIMUM DAILY VOLUME
+32500
+HIGHEST SINGLE TRANSACTION VALUE
+80000
+NUMBER OF ENTITIES
+2
+NUMBER OF EMPLOYEES
+57
+COMMERCIAL LICENSE EXPIRY DATE
+COMMERCIAL LICENSE STATUS
+APPROVED
+ARTICLES OF ASSOCIATION STATUS
+APPROVED
+BANK LETTER STATUS (AED)
+APPROVED
+THRESHOLD DAYS
+10
+Relationship Manager
+Manager Name
+kishorew
+Department
+Relationship Manager
+Email
+kishore.sg@prodian.co.in
+Uploaded Documents
+Articles of Association
+Commercial License Proof
+Invoice PDF Template
+Invoice CSV Template
+DocuSign Tracker
+Flexcap Pro Agreement
+ Download
+Mail Initiated
+Sent
+Nov 26, 2026 03:19 PM
+Supplier Signed
+Signed
+FCP Signed
+Signed
+Completed
+Completed
+Acquirer Agreement
+ Download
+Mail Initiated
+Sent
+Nov 26, 2026 03:19 PM
+Supplier Signed
+Signed
+Completed
+Completed
+Account Details
+Account Number 	Account Name 	Bank Name 	Swift Code 	IBAN Number 	Account Currency 	Primary Account 	Bank Letter 	Merchant ID 	PSP Status 	Comments 
+****9595	N*** J*** F***	DUBAI ISLAMIC BANK	N/A	AE80****9595	AED	Yes	
+	N/A	NOT_STARTED	N/A
+Add Account
+Stake Holders
+Name	Date of Birth	Nationality	Residency	Share Percentage	ID Type	ID Number	Expiry Date *	ID Copy	Verification Status
+Faisal Petrova	****-**-16	Jordanian	United Arab Emirates	100%	Passport	****6655	
+	
+	
+APPROVED
+Authorized Signatory Details
+Name	Designation	Email	DOB	Nationality	Residency	ID Type	ID Number
+Aisha Al Falasi	Operations Director	n***@yopmail.com	****-**-09	Emirati	United Arab Emirates	9	****6651
+Account Admin Details
+Admin Name	Contact Number	Email Address	Emirates ID Number	Emirates ID Copy	Emirates ID Expiry Date *	Verification Status
+Faisal Bin Sulayem	585445955	nimbara.jet@yopmail.com	****6059	
+	
+	
+N/A
+Commission Details
+Flex Cap Margin (%):
+Interchange Fee (%):
+Scheme Fee (%):
+Acquirer Fee (%):
+PSP Fee (%):
+MDR (%):*
+Remarks
+Compliance
+
+Are any of the beneficial owners Politically Exposed Persons (PEP)?
+
+NO
+Sanctions Declaration
+A.
+
+Is the entity, any of its subsidiaries, any of its directors, or officers, or any of its beneficial owners: (A) a person that is the target or subject of any Sanctions; (B) located, organized, or resident in a country or territory that is the target or subject of any Sanctions?
+
+NO
+B.
+
+Is the entity, any of its subsidiaries, any of its directors or officers, or any of its beneficial owners, involved in any business or activity with any person or in any country or territory that is the target or subject of any Sanctions?
+
+NO
+Please enter remarks (minimum 10 characters) to enable Resubmission/Reject.
+Send to Acquirer
+Resubmission
+Reject

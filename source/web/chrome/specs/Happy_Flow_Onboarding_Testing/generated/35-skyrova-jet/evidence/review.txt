@@ -1,0 +1,144 @@
+Log out
+Hi Skyrova Jet Llc!
+Welcome to AmpliFi! Let's get started.
+
+To help you get started quickly, we've prepared a simple onboarding guide.
+Let’s walk you through the key steps to set up your account and start invoicing
+your buyers
+
+Business Details
+Stakeholder Details
+Authorized Signatory Details
+Bank Account Details
+Account Admin
+Invoice File
+Compliance
+100%
+Review & Submit
+Review & Submit Your Onboarding
+Business Information
+✎ Edit
+BUSINESS LEGAL NAME
+Skyrova Jet LLC
+COMMERCIAL LICENSE NUMBER
+DXB-CL-768055
+TRN NUMBER
+100348465875585
+ADDRESS LINE 1
+Office 345, Cargo Village Block, Al Karama
+ADDRESS LINE 2
+Near Dubai Creek
+CITY
+Dubai
+ZIP CODE
+023195
+COUNTRY
+United Arab Emirates
+MOBILE NUMBER
++971 524754885
+BUSINESS LOGO
+logo.png
+VAT REGISTRATION
+VAT-AE-6364115
+WEBSITE ADDRESS
+www.skyrovajet.ae
+ESTABLISHMENT TYPE
+LLC
+YEARS IN BUSINESS
+11
+NATURE OF BUSINESS
+Ground Handling Services
+ANNUAL VOL
+4175000 AED
+EXPECTED TRANSACTIONS
+345000
+AVERAGE TRANS VOLUME
+46500
+MAX DAILY VOLUME
+77500
+HIGHEST SINGLE TRANS VALUE
+200000
+NUMBER OF OUTLETS
+4
+NUMBER OF EMPLOYEES
+327
+Commercial License
+✎ Edit
+PDF
+Commercial_License_Proof.pdf
+ID: DXB-CL-768055
+Articles of Association
+✎ Edit
+PDF
+Articles_of_Association.pdf
+Articles Document
+Stakeholder Details
+✎ Edit
+NAME	DOB	NATIONALITY	RESIDENCY	SHARE %	ID DOCUMENT	ACTIONS
+Rami Petrova	1975-12-25	Lebanese	United Arab Emirates	100%	
+Passport: P4926585
+Emirates_ID.pdf
+	
+Bank Account Details
+✎ Edit
+Skyrova Jet LLC - 1009002277165
+IBAN: AE310240001009002277165 | DUBAI ISLAMIC BANK (DUIBAEAD)
+Branch: Al Barsha Branch, Dubai
+Currency: AED | Settlement: AED
+PRIMARY
+Bank Letter
+Authorized Signatory
+✎ Edit
+SIGNATORY NAME
+Dana Al Falasi
+DESIGNATION
+Operations Director
+EMAIL ADDRESS
+skyrova.sign@yopmail.com
+DATE OF BIRTH
+1972-08-03
+NATIONALITY
+Emirati
+RESIDENCY
+United Arab Emirates
+ID TYPE
+Emirates ID
+ID NUMBER
+784197213656552
+Account Admin
+✎ Edit
+ADMIN NAME
+Rashid Nair
+CONTACT NUMBER
++971 585721685
+EMAIL ADDRESS
+skyrova.jet@yopmail.com
+EMIRATES ID NUMBER
+784199035932351
+EMIRATES ID COPY
+Emirates_ID.pdf
+Invoice Templates
+✎ Edit
+PDF
+35_Air_Freight_Invoice_Ocean_Minimal.pdf
+PDF Invoice Template
+CSV
+invoice-template.csv
+CSV Invoice Template
+Terms & Conditions
+
+Please review our Terms & Conditions and Privacy Policy before submitting.
+
+I confirm that I have read and accept the Terms & Conditions and Privacy Policy
+
+Compliance Declarations
+✎ Edit
+Politically Exposed Person (PEP)?
+No
+Dealings with Sanctioned Country?
+No
+Owned by resident of Sanctioned Country?
+No
+By clicking "Submit Onboarding", you confirm that all provided information is accurate and you agree to our platform's operating procedures.
+Submit Onboarding
+Previous Step

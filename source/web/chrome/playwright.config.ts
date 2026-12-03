@@ -16,8 +16,8 @@ export default defineConfig({
   testDir: './specs',
   // A failing scenario never stops the run: the next one continues (RULES.md §2).
   fullyParallel: false,
-  retries: 0,
-  workers: 1,
+  retries: Number(process.env.RETRIES ?? 0),
+  workers: Number(process.env.WORKERS ?? 1),
   timeout: 5 * 60 * 1000,
   expect: { timeout: 10000 },
   reporter: [

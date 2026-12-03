@@ -1,0 +1,144 @@
+Log out
+Hi Velorra Wings Fze!
+Welcome to AmpliFi! Let's get started.
+
+To help you get started quickly, we've prepared a simple onboarding guide.
+Let’s walk you through the key steps to set up your account and start invoicing
+your buyers
+
+Business Details
+Stakeholder Details
+Authorized Signatory Details
+Bank Account Details
+Account Admin
+Invoice File
+Compliance
+100%
+Review & Submit
+Review & Submit Your Onboarding
+Business Information
+✎ Edit
+BUSINESS LEGAL NAME
+Velorra Wings FZE
+COMMERCIAL LICENSE NUMBER
+DXB-CL-741968
+TRN NUMBER
+100348326971696
+ADDRESS LINE 1
+Office 212, Horizon Offices, Dubai Silicon Oasis
+ADDRESS LINE 2
+Free Zone Unit 016
+CITY
+Dubai
+ZIP CODE
+016032
+COUNTRY
+United Arab Emirates
+MOBILE NUMBER
++971 504819376
+BUSINESS LOGO
+logo.png
+VAT REGISTRATION
+VAT-AE-5895024
+WEBSITE ADDRESS
+www.velorrawings.ae
+ESTABLISHMENT TYPE
+FZE
+YEARS IN BUSINESS
+2
+NATURE OF BUSINESS
+Passenger Charter Services
+ANNUAL VOL
+2560000 AED
+EXPECTED TRANSACTIONS
+212000
+AVERAGE TRANS VOLUME
+29400
+MAX DAILY VOLUME
+49000
+HIGHEST SINGLE TRANS VALUE
+124000
+NUMBER OF OUTLETS
+1
+NUMBER OF EMPLOYEES
+156
+Commercial License
+✎ Edit
+PDF
+Commercial_License_Proof.pdf
+ID: DXB-CL-741968
+Articles of Association
+✎ Edit
+PDF
+Articles_of_Association.pdf
+Articles Document
+Stakeholder Details
+✎ Edit
+NAME	DOB	NATIONALITY	RESIDENCY	SHARE %	ID DOCUMENT	ACTIONS
+Adel Menon	1993-05-22	Filipino	United Arab Emirates	100%	
+Passport: P4863296
+Emirates_ID.pdf
+	
+Bank Account Details
+✎ Edit
+Velorra Wings FZE - 1006513126704
+IBAN: AE640300001006513126704 | ABU DHABI COMMERCIAL BANK (ADCBAEAA)
+Branch: Business Bay Branch, Dubai
+Currency: AED | Settlement: AED
+PRIMARY
+Bank Letter
+Authorized Signatory
+✎ Edit
+SIGNATORY NAME
+Lina Costa
+DESIGNATION
+Managing Director
+EMAIL ADDRESS
+velorra.sign@yopmail.com
+DATE OF BIRTH
+1989-09-05
+NATIONALITY
+Emirati
+RESIDENCY
+United Arab Emirates
+ID TYPE
+Emirates ID
+ID NUMBER
+784198912757287
+Account Admin
+✎ Edit
+ADMIN NAME
+Shamma Al Suwaidi
+CONTACT NUMBER
++971 565767056
+EMAIL ADDRESS
+velorra.wings@yopmail.com
+EMIRATES ID NUMBER
+784199134883364
+EMIRATES ID COPY
+Emirates_ID.pdf
+Invoice Templates
+✎ Edit
+PDF
+08_Proforma_Invoice.pdf
+PDF Invoice Template
+CSV
+invoice-template.csv
+CSV Invoice Template
+Terms & Conditions
+
+Please review our Terms & Conditions and Privacy Policy before submitting.
+
+I confirm that I have read and accept the Terms & Conditions and Privacy Policy
+
+Compliance Declarations
+✎ Edit
+Politically Exposed Person (PEP)?
+No
+Dealings with Sanctioned Country?
+No
+Owned by resident of Sanctioned Country?
+No
+By clicking "Submit Onboarding", you confirm that all provided information is accurate and you agree to our platform's operating procedures.
+Submit Onboarding
+Previous Step

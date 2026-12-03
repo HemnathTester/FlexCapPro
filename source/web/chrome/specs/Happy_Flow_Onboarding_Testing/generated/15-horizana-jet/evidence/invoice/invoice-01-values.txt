@@ -1,0 +1,12 @@
+{
+  "number": "INV-HF15-MWYXAZZG",
+  "invoiceDate": "2026-11-27",
+  "dueDate": "2026-12-27",
+  "origin": "Mumbai (BOM)",
+  "destination": "London (LHR)",
+  "item": "Charter flight service",
+  "rate": "80",
+  "qty": "1",
+  "vat": "5",
+  "expectedTotal": "84.00"
+}

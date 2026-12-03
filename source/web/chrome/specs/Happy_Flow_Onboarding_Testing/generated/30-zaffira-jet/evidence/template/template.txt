@@ -1,0 +1,2 @@
+uploaded template: invoice-template/pdf/10_Bilingual_Tax_Invoice_Arabic_English.pdf
+generated invoice: INV-HF30-MWYXH0XC

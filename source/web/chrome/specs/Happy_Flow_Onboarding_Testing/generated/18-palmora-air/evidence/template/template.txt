@@ -1,0 +1,2 @@
+uploaded template: invoice-template/pdf/10_Subscription_Invoice_Software.pdf
+generated invoice: INV-HF18-MWYXCNVA

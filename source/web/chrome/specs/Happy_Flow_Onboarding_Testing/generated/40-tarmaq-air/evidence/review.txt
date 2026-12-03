@@ -1,0 +1,144 @@
+Log out
+Hi Tarmaq Air Llc!
+Welcome to AmpliFi! Let's get started.
+
+To help you get started quickly, we've prepared a simple onboarding guide.
+Let’s walk you through the key steps to set up your account and start invoicing
+your buyers
+
+Business Details
+Stakeholder Details
+Authorized Signatory Details
+Bank Account Details
+Account Admin
+Invoice File
+Compliance
+100%
+Review & Submit
+Review & Submit Your Onboarding
+Business Information
+✎ Edit
+BUSINESS LEGAL NAME
+Tarmaq Air LLC
+COMMERCIAL LICENSE NUMBER
+DXB-CL-774920
+TRN NUMBER
+100348502429240
+ADDRESS LINE 1
+Office 380, Horizon Offices, Business Bay
+ADDRESS LINE 2
+Near Dubai Creek
+CITY
+Dubai
+ZIP CODE
+025080
+COUNTRY
+United Arab Emirates
+MOBILE NUMBER
++971 504948440
+BUSINESS LOGO
+logo.png
+VAT REGISTRATION
+VAT-AE-6487560
+WEBSITE ADDRESS
+www.tarmaqair.ae
+ESTABLISHMENT TYPE
+LLC
+YEARS IN BUSINESS
+2
+NATURE OF BUSINESS
+Passenger Charter Services
+ANNUAL VOL
+4600000 AED
+EXPECTED TRANSACTIONS
+380000
+AVERAGE TRANS VOLUME
+51000
+MAX DAILY VOLUME
+85000
+HIGHEST SINGLE TRANS VALUE
+220000
+NUMBER OF OUTLETS
+1
+NUMBER OF EMPLOYEES
+372
+Commercial License
+✎ Edit
+PDF
+Commercial_License_Proof.pdf
+ID: DXB-CL-774920
+Articles of Association
+✎ Edit
+PDF
+Articles_of_Association.pdf
+Articles Document
+Stakeholder Details
+✎ Edit
+NAME	DOB	NATIONALITY	RESIDENCY	SHARE %	ID DOCUMENT	ACTIONS
+Yousef Al Marri	1990-05-13	Filipino	United Arab Emirates	100%	
+Passport: P4943240
+Emirates_ID.pdf
+	
+Bank Account Details
+✎ Edit
+Tarmaq Air LLC - 1009657316760
+IBAN: AE830300001009657316760 | ABU DHABI COMMERCIAL BANK (ADCBAEAA)
+Branch: Business Bay Branch, Dubai
+Currency: AED | Settlement: AED
+PRIMARY
+Bank Letter
+Authorized Signatory
+✎ Edit
+SIGNATORY NAME
+Hessa Khoury
+DESIGNATION
+Operations Director
+EMAIL ADDRESS
+tarmaq.sign@yopmail.com
+DATE OF BIRTH
+1969-09-11
+NATIONALITY
+Emirati
+RESIDENCY
+United Arab Emirates
+ID TYPE
+Emirates ID
+ID NUMBER
+784196913893200
+Account Admin
+✎ Edit
+ADMIN NAME
+Hessa Khoury
+CONTACT NUMBER
++971 565867640
+EMAIL ADDRESS
+tarmaq.air@yopmail.com
+EMIRATES ID NUMBER
+784197536208404
+EMIRATES ID COPY
+Emirates_ID.pdf
+Invoice Templates
+✎ Edit
+PDF
+40_Air_Freight_Invoice_Maroon_Frame.pdf
+PDF Invoice Template
+CSV
+invoice-template.csv
+CSV Invoice Template
+Terms & Conditions
+
+Please review our Terms & Conditions and Privacy Policy before submitting.
+
+I confirm that I have read and accept the Terms & Conditions and Privacy Policy
+
+Compliance Declarations
+✎ Edit
+Politically Exposed Person (PEP)?
+No
+Dealings with Sanctioned Country?
+No
+Owned by resident of Sanctioned Country?
+No
+By clicking "Submit Onboarding", you confirm that all provided information is accurate and you agree to our platform's operating procedures.
+Submit Onboarding
+Previous Step

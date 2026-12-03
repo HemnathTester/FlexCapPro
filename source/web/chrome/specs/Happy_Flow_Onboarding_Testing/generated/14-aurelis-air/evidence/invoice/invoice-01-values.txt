@@ -1,0 +1,12 @@
+{
+  "number": "INV-HF14-MWYXAMJR",
+  "invoiceDate": "2026-11-27",
+  "dueDate": "2026-12-27",
+  "origin": "Hong Kong (HKG)",
+  "destination": "Nairobi (NBO)",
+  "item": "Cold chain cargo service",
+  "rate": "171",
+  "qty": "1",
+  "vat": "5",
+  "expectedTotal": "179.55"
+}

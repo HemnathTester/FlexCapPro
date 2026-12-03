@@ -1,0 +1,2 @@
+uploaded template: invoice-template/pdf/03_Simplified_Tax_Invoice_Retail.pdf
+generated invoice: INV-HF11-MWYX9FNH

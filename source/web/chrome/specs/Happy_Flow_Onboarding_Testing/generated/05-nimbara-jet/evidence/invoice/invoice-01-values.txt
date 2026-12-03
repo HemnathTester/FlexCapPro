@@ -1,0 +1,12 @@
+{
+  "number": "INV-HF05-MWYX72PG",
+  "invoiceDate": "2026-11-27",
+  "dueDate": "2026-12-27",
+  "origin": "Frankfurt (FRA)",
+  "destination": "Dubai (DXB)",
+  "item": "Airway bill charges",
+  "rate": "79",
+  "qty": "3",
+  "vat": "5",
+  "expectedTotal": "248.85"
+}

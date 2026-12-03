@@ -1,0 +1,4 @@
+Invoice Number,Invoice Date,Payment Due Date,Currency,Supplier Email ID,Port Of Origin,Shipper,Bank Account Number,Buyer Name,Buyer Unique ID,Buyer Email ID,Final Destination,Consignee,Item Name,Quantity,Rate Per Unit,Supplier VAT,Amount
+CLOU-INV-3601,12-11-2026,12-12-2026,AED,cloudara.air@yopmail.com,ORD,Creek Side Industries,1009133285084,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,LHR,Lakeside Wholesale,Dangerous Goods Handling,17,450,0,7650
+CLOU-INV-3602,12-11-2026,12-12-2026,AED,cloudara.air@yopmail.com,AMS,Oasis Fresh Foods,1009133285084,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,JFK,Granite Industrial Co,Terminal Handling Charges,28,275,0,7700
+CLOU-INV-3603,12-11-2026,12-12-2026,AED,cloudara.air@yopmail.com,DXB,Al Noor Electronics,1009133285084,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,SIN,Northwind Imports,Airway Bill Fee,39,600,0,23400

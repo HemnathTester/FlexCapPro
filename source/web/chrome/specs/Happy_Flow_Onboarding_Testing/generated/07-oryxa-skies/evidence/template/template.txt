@@ -1,0 +1,2 @@
+uploaded template: invoice-template/pdf/07_Gold_Jewellery_Tax_Invoice_Reverse_Charge.pdf
+generated invoice: INV-HF07-MWYX7XYH

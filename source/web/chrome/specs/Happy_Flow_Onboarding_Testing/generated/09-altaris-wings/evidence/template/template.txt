@@ -1,0 +1,2 @@
+uploaded template: invoice-template/pdf/09_Exhibition_Event_Services_Tax_Invoice.pdf
+generated invoice: INV-HF09-MWYX8OU3

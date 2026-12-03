@@ -1,0 +1,4 @@
+Invoice Number,Invoice Date,Payment Due Date,Currency,Supplier Email ID,Port Of Origin,Shipper,Bank Account Number,Buyer Name,Buyer Unique ID,Buyer Email ID,Final Destination,Consignee,Item Name,Quantity,Rate Per Unit,Supplier VAT,Amount
+SABL-INV-2901,05-11-2026,05-12-2026,AED,sablon.cargo@yopmail.com,LHR,Oasis Fresh Foods,1008216229651,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,AMS,Northwind Imports,Terminal Handling Charges,8,475,0,3800
+SABL-INV-2902,05-11-2026,05-12-2026,AED,sablon.cargo@yopmail.com,JFK,Al Noor Electronics,1008216229651,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,DXB,Harbor Point Retail,Airway Bill Fee,19,300,0,5700
+SABL-INV-2903,05-11-2026,05-12-2026,AED,sablon.cargo@yopmail.com,SIN,Silverline Textiles,1008216229651,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,DWC,Bluefield Distribution,Fuel Surcharge,30,625,0,18750

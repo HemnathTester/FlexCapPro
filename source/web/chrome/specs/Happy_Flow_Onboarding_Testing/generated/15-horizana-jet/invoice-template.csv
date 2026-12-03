@@ -1,0 +1,4 @@
+Invoice Number,Invoice Date,Payment Due Date,Currency,Supplier Email ID,Port Of Origin,Shipper,Bank Account Number,Buyer Name,Buyer Unique ID,Buyer Email ID,Final Destination,Consignee,Item Name,Quantity,Rate Per Unit,Supplier VAT,Amount
+HORI-INV-1501,15-11-2026,15-12-2026,AED,horizana.jet@yopmail.com,DOH,Silverline Textiles,1006382118785,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,JED,Evergreen Markets,Fuel Surcharge,30,525,0,15750
+HORI-INV-1502,15-11-2026,15-12-2026,AED,horizana.jet@yopmail.com,JED,Coastal Pharma Supplies,1006382118785,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,KHI,Crescent Auto Parts,Cold Chain Storage,41,350,0,14350
+HORI-INV-1503,15-11-2026,15-12-2026,AED,horizana.jet@yopmail.com,KHI,Gulf Star Trading,1006382118785,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,CAI,Lakeside Wholesale,Air Freight Charges,12,175,0,2100

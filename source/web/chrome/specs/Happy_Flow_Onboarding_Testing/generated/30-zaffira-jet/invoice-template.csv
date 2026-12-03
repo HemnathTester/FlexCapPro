@@ -1,0 +1,4 @@
+Invoice Number,Invoice Date,Payment Due Date,Currency,Supplier Email ID,Port Of Origin,Shipper,Bank Account Number,Buyer Name,Buyer Unique ID,Buyer Email ID,Final Destination,Consignee,Item Name,Quantity,Rate Per Unit,Supplier VAT,Amount
+ZAFF-INV-3001,06-11-2026,06-12-2026,AED,zaffira.jet@yopmail.com,SIN,Al Noor Electronics,1008347237570,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,LHR,Bluefield Distribution,Aircraft Charter Fee,15,400,0,6000
+ZAFF-INV-3002,06-11-2026,06-12-2026,AED,zaffira.jet@yopmail.com,BOM,Silverline Textiles,1008347237570,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,JFK,Summit Medical Stores,Pallet Build-up Charges,26,225,0,5850
+ZAFF-INV-3003,06-11-2026,06-12-2026,AED,zaffira.jet@yopmail.com,FRA,Coastal Pharma Supplies,1008347237570,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,SIN,Evergreen Markets,Cargo Insurance,37,550,0,20350

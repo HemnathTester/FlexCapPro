@@ -1,0 +1,476 @@
+[
+ {
+  "id": "BE-ADDENT-ADDR-05-WHITESPACE-ONLY-ADDRESS-REJECTED",
+  "tagged": true,
+  "res": "failed",
+  "err": "Error: a \"required\" message is shown for the blank Address | expect(received).toBeGreaterThan(expected) | Expected: > 0"
+ },
+ {
+  "id": "BE-ADDENT-CITY-05-WHITESPACE-ONLY-CITY-REJECTED",
+  "tagged": true,
+  "res": "failed",
+  "err": "Error: a \"required\" message is shown for the blank City | expect(received).toBeGreaterThan(expected) | Expected: > 0"
+ },
+ {
+  "id": "BE-ADDENT-CITY-06-CITY-KEPT-AS-TYPED-IN-WIZARD",
+  "tagged": true,
+  "res": "failed",
+  "err": "Error: the wizard shows the City exactly as it was typed | expect(locator).toHaveValue(expected) failed | Locator:  locator('[formcontrolname=city]').first()"
+ },
+ {
+  "id": "BE-ADDENT-NAME-05-WHITESPACE-ONLY-BUSINESS-NAME-REJECTED",
+  "tagged": true,
+  "res": "failed",
+  "err": "Error: a \"required\" message is shown for the blank Business Name | expect(received).toBeGreaterThan(expected) | Expected: > 0"
+ },
+ {
+  "id": "BE-ADDENT-NAME-07-SHORT-NAME-MESSAGE-EXPLAINS-MINIMUM-LENGTH",
+  "tagged": true,
+  "res": "failed",
+  "err": "Error: the message must not claim the field is empty | expect(received).not.toMatch(expected) | Expected pattern: not /is required/i"
+ },
+ {
+  "id": "BE-ADDENT-NAME-08-NUMBERS-OR-SYMBOLS-ONLY-NAME-REJECTED",
+  "tagged": true,
+  "res": "failed",
+  "err": "Error: \"12345\" is not a business name | expect(received).toBe(expected) // Object.is equality | Expected: true"
+ },
+ {
+  "id": "BE-ADDENT-NAME-09-TRAILING-SPACE-TRIMMED-IN-WIZARD",
+  "tagged": true,
+  "res": "failed",
+  "err": "Error: no trailing space | expect(locator).toHaveValue(expected) failed | Locator:  locator('[formcontrolname=businessLegalName]').first()"
+ },
+ {
+  "id": "BE-ADDENT-SUBMIT-02-DOUBLE-CLICK-SUBMITS-ONCE",
+  "tagged": true,
+  "res": "failed",
+  "err": "Error: the wizard opens, as after a single click | expect(page).toHaveURL(expected) failed | Expected pattern: /onBoarding/i"
+ },
+ {
+  "id": "BE-ADDENT-TYPE-03-BUYER-SUBMIT-STARTS-ONBOARDING",
+  "tagged": true,
+  "res": "failed",
+  "err": "Error: after a Buyer submit the user is taken into onboarding or sees the new entity (url: https://uat.freightpay.flexcappro.com/entity) | expect(received).toBe(expected) // Object.is equality | Expec"
+ },
+ {
+  "id": "BE-ENT-API-01-LIST-FAILURE-SHOWS-ERROR-NOT-EMPTY-STATE",
+  "tagged": true,
+  "res": "failed",
+  "err": "Error: a failure must not look like an account with no entities | expect(received).not.toContain(expected) // indexOf | Expected substring: not \"No Entities found\""
+ },
+ {
+  "id": "BE-ENT-CARD-01-CARD-SHOWS-ALL-SECTIONS",
+  "tagged": false,
+  "res": "failed",
+  "err": "Error: section \"Connected Buyers\" | expect(received).toContain(expected) // indexOf | Expected substring: \"Connected Buyers\""
+ },
+ {
+  "id": "BE-ENT-CARD-03-BASIC-INFO-FIELDS-COMPLETE",
+  "tagged": true,
+  "res": "failed",
+  "err": "Error: empty Basic Information fields on the first card: Customer ID | expect(received).toEqual(expected) // deep equality | - Expected  - 1"
+ },
+ {
+  "id": "BE-ENT-CARD-04-VERIFICATION-STATUS-AND-CONTACTS",
+  "tagged": false,
+  "res": "failed",
+  "err": "Error: expect(received).toBe(expected) // Object.is equality | Expected: \"YES\" | Received: \"1\""
+ },
+ {
+  "id": "BE-ENT-CARD-05-STAKEHOLDERS-FIELDS-AND-SHARES",
+  "tagged": false,
+  "res": "failed",
+  "err": "Error: expect(received).toContain(expected) // indexOf | Expected substring: \"HELVIN PETER SON\" | Received string:    \"Stakeholders"
+ },
+ {
+  "id": "BE-ENT-CARD-06-CONNECTED-BUYERS-COUNT-AND-SEE-ALL",
+  "tagged": false,
+  "res": "failed",
+  "err": "TypeError: Cannot read properties of null (reading '1')"
+ },
+ {
+  "id": "BE-ENT-CARD-08-UPLOADED-DOCUMENTS-LISTED-AND-OPEN",
+  "tagged": false,
+  "res": "failed",
+  "err": "Error: document \"Business Logo\" | expect(received).toContain(expected) // indexOf | Expected substring: \"Business Logo:\""
+ },
+ {
+  "id": "BE-ENT-CARD-09-BROKEN-DOCUMENT-SHOWS-GRACEFUL-ERROR",
+  "tagged": true,
+  "res": "failed",
+  "err": "Error: a clear message such as \"File not found\" is shown | expect(locator).toBeVisible() failed | Locator: locator('.swal2-popup, .p-toast, .toast, [role=alert], .alert').first()"
+ },
+ {
+  "id": "BE-ENT-DEFECT-01-SUBMIT-ADDS-ENTITY-ON-LIST",
+  "tagged": true,
+  "res": "failed",
+  "err": "Error: expect(locator).toHaveCount(expected) failed | Locator:  locator('.entity-container-new') | Expected: 2"
+ },
+ {
+  "id": "BE-ENT-DEFECT-03-STEPPER-SHOWS-ONE-CURRENT-STEP",
+  "tagged": false,
+  "res": "failed",
+  "err": "Error: expect(locator).toHaveCount(expected) failed | Locator:  locator('.timeline-row .title') | Expected: 11"
+ },
+ {
+  "id": "BE-ENT-EYE-02-EVERY-MASKED-VALUE-CAN-BE-REVEALED",
+  "tagged": false,
+  "res": "failed",
+  "err": "Error: expect(received).toBeGreaterThanOrEqual(expected) | Expected: >= 9 | Received:    4"
+ },
+ {
+  "id": "BE-ENT-MASK-01-SENSITIVE-VALUES-MASKED-BY-DEFAULT",
+  "tagged": false,
+  "res": "failed",
+  "err": "Error: masked values on the first card | expect(received).toBeGreaterThanOrEqual(expected) | Expected: >= 9"
+ },
+ {
+  "id": "BE-ENT-MOCK-04-CARD-WITHOUT-BANKS-STAKEHOLDERS-DOCUMENTS-SHOWS-CLEAN-PAGE",
+  "tagged": false,
+  "res": "failed",
+  "err": "Error: expect(received).toContain(expected) // indexOf | Expected substring: \"Bank Account Information\" | Received string:    \"1"
+ },
+ {
+  "id": "BE-ENT-MULTI-01-CARDS-ARE-INDEPENDENT",
+  "tagged": false,
+  "res": "failed",
+  "err": "Error: expect(locator).toHaveCount(expected) failed | Locator:  locator('.entity-container-new') | Expected: 3"
+ },
+ {
+  "id": "BE-ENT-SELECT-03-ADD-NEW-ENTITY-IN-SELECTION-OPENS-POPUP",
+  "tagged": true,
+  "res": "failed",
+  "err": "Error: the Add New Entity pop-up opens | expect(locator).toBeVisible() failed | Locator: locator('[role=dialog]')"
+ },
+ {
+  "id": "BE-ENT-STATS-01-SUMMARY-TILES-MATCH-CARDS",
+  "tagged": true,
+  "res": "failed",
+  "err": "Error: Pending KYC tile = entities that are not PSP verified (1) | expect(received).toBe(expected) // Object.is equality | Expected: 1"
+ },
+ {
+  "id": "BE-ENT-TOGGLE-02-SEVERAL-CARDS-CAN-BE-OPEN-TOGETHER",
+  "tagged": false,
+  "res": "failed",
+  "err": "Error: expect(received).toBeGreaterThanOrEqual(expected) | Expected: >= 2 | Received:    1"
+ },
+ {
+  "id": "BE-WIZ-ADMIN-EIDCOPY-U06-EMIRATES-ID-COPY-CORRUPT-FILE-REJECTED",
+  "tagged": false,
+  "res": "failed",
+  "err": "Error: the corrupted file is not attached | expect(received).toBe(expected) // Object.is equality | Expected: \"\""
+ },
+ {
+  "id": "BE-WIZ-ADMIN-MOBILE-03-INVALID-ADMIN-MOBILE-NUMBER-REJECTED",
+  "tagged": false,
+  "res": "failed",
+  "err": "TimeoutError: locator.click: Timeout 15000ms exceeded. | Call log: |   - waiting for getByRole('button', { name: /Save and Proceed/ })"
+ },
+ {
+  "id": "BE-WIZ-ADMIN-NAME-05-NAME-WITH-ACCENT-APOSTROPHE-HYPHEN-KEPT",
+  "tagged": true,
+  "res": "failed",
+  "err": "Error: \"José Müller\" must stay as typed or be refused with a message (the box now shows \"Jos Mller\") | expect(received).toBe(expected) // Object.is equality | Expected: true"
+ },
+ {
+  "id": "BE-WIZ-AOA-U01-ARTICLES-OF-ASSOCIATION-PROOF-CLEAN-FILE-ACCEPTED",
+  "tagged": false,
+  "res": "failed",
+  "err": "Error: the file name is shown | expect(received).toBe(expected) // Object.is equality | Expected: \"be-clean.pdf\""
+ },
+ {
+  "id": "BE-WIZ-AOA-U03-ARTICLES-OF-ASSOCIATION-PROOF-MALWARE-REJECTED",
+  "tagged": false,
+  "res": "failed",
+  "err": "Error: the infected file is not attached | expect(received).toBe(expected) // Object.is equality | Expected: \"\""
+ },
+ {
+  "id": "BE-WIZ-AOA-U04-ARTICLES-OF-ASSOCIATION-PROOF-UNSUPPORTED-FORMAT-REJECTED",
+  "tagged": false,
+  "res": "failed",
+  "err": "Error: the file is not attached | expect(received).toBe(expected) // Object.is equality | Expected: \"\""
+ },
+ {
+  "id": "BE-WIZ-AOA-U05-ARTICLES-OF-ASSOCIATION-PROOF-OVERSIZE-REJECTED",
+  "tagged": false,
+  "res": "failed",
+  "err": "Error: the oversized file is not attached | expect(received).toBe(expected) // Object.is equality | Expected: \"\""
+ },
+ {
+  "id": "BE-WIZ-AOA-U06-ARTICLES-OF-ASSOCIATION-PROOF-CORRUPT-FILE-REJECTED",
+  "tagged": false,
+  "res": "failed",
+  "err": "Error: the corrupted file is not attached | expect(received).toBe(expected) // Object.is equality | Expected: \"\""
+ },
+ {
+  "id": "BE-WIZ-AS-DOB-05-IMPLAUSIBLE-OLD-DATE-OF-BIRTH-REJECTED",
+  "tagged": true,
+  "res": "failed",
+  "err": "Error: a birth date in 1880 cannot complete the step | expect(received).toBe(expected) // Object.is equality | Expected: false"
+ },
+ {
+  "id": "BE-WIZ-AS-EMAIL-04-EMAIL-WITHOUT-DOMAIN-EXTENSION-REJECTED",
+  "tagged": true,
+  "res": "failed",
+  "err": "Error: a message for user@x | expect(received).not.toBe(expected) // Object.is equality | Expected: not \"\""
+ },
+ {
+  "id": "BE-WIZ-AS-IDNUM-03-INVALID-ID-NUMBER-REJECTED",
+  "tagged": false,
+  "res": "failed",
+  "err": "Error: a message for 784-abc-### | expect(received).not.toBe(expected) // Object.is equality | Expected: not \"\""
+ },
+ {
+  "id": "BE-WIZ-AS-NAME-06-NAME-WITH-ACCENT-APOSTROPHE-HYPHEN-KEPT",
+  "tagged": true,
+  "res": "failed",
+  "err": "Error: \"José Müller\" must stay as typed or be refused with a message (the box now shows \"Jos Mller\") | expect(received).toBe(expected) // Object.is equality | Expected: true"
+ },
+ {
+  "id": "BE-WIZ-BIZ-ADDR1-03-SCRIPT-IN-ADDRESS-LINE-1-INERT",
+  "tagged": false,
+  "res": "failed",
+  "err": "Error: the script text must be stripped or rejected (field shows \"<script>alert(1)</script>\", message \"\") | expect(received).toBe(expected) // Object.is equality | Expected: true"
+ },
+ {
+  "id": "BE-WIZ-BIZ-ADDR1-05-WHITESPACE-ONLY-ADDRESS-LINE-1-REJECTED",
+  "tagged": true,
+  "res": "failed",
+  "err": "Error: a \"required\" message for spaces only | expect(received).toMatch(expected) | Expected pattern: /required/i"
+ },
+ {
+  "id": "BE-WIZ-BIZ-ADDR2-03-SCRIPT-IN-ADDRESS-LINE-2-INERT",
+  "tagged": false,
+  "res": "failed",
+  "err": "Error: the script text must be stripped or rejected (field shows \"<script>alert(1)</script>\", message \"\") | expect(received).toBe(expected) // Object.is equality | Expected: true"
+ },
+ {
+  "id": "BE-WIZ-BIZ-CITY-05-WHITESPACE-ONLY-CITY-REJECTED",
+  "tagged": false,
+  "res": "failed",
+  "err": "TimeoutError: locator.fill: Timeout 15000ms exceeded. | Call log: |   - waiting for locator('[formcontrolname=\"commercialLicenseNumber\"]').first()"
+ },
+ {
+  "id": "BE-WIZ-BIZ-LOGO-U01-BUSINESS-LOGO-CLEAN-FILE-ACCEPTED",
+  "tagged": false,
+  "res": "failed",
+  "err": "Error: the file name is shown | expect(received).toBe(expected) // Object.is equality | Expected: \"be-clean.png\""
+ },
+ {
+  "id": "BE-WIZ-BIZ-LOGO-U06-BUSINESS-LOGO-CORRUPT-FILE-REJECTED",
+  "tagged": false,
+  "res": "failed",
+  "err": "Error: a message explains the rejection | expect(received).toBeGreaterThan(expected) | Expected: > 0"
+ },
+ {
+  "id": "BE-WIZ-BIZ-NAME-02-EMPTY-BUSINESS-NAME-REJECTED",
+  "tagged": false,
+  "res": "failed",
+  "err": "Error: inline \"required\" message | expect(received).toMatch(expected) | Expected pattern: /required/i"
+ },
+ {
+  "id": "BE-WIZ-BIZ-NAME-03-SCRIPT-IN-BUSINESS-NAME-INERT",
+  "tagged": false,
+  "res": "failed",
+  "err": "Error: the script text must be stripped or rejected (field shows \"<script>alert(1)</script>\", message \"\") | expect(received).toBe(expected) // Object.is equality | Expected: true"
+ },
+ {
+  "id": "BE-WIZ-BIZ-NAME-05-WHITESPACE-ONLY-BUSINESS-NAME-REJECTED",
+  "tagged": true,
+  "res": "failed",
+  "err": "Error: a \"required\" message for spaces only | expect(received).toMatch(expected) | Expected pattern: /required/i"
+ },
+ {
+  "id": "BE-WIZ-BIZ-TRADE-03-INVALID-COMMERCIAL-LICENSE-NUMBER-REJECTED",
+  "tagged": false,
+  "res": "failed",
+  "err": "Error: a message for RE@#$123 | expect(received).not.toBe(expected) // Object.is equality | Expected: not \"\""
+ },
+ {
+  "id": "BE-WIZ-BIZ-TRN-03-INVALID-TRN-REJECTED",
+  "tagged": false,
+  "res": "failed",
+  "err": "Error: a message for REH939 | expect(received).not.toBe(expected) // Object.is equality | Expected: not \"\""
+ },
+ {
+  "id": "BE-WIZ-BIZ-ZIP-03-INVALID-ZIP-CODE-REJECTED",
+  "tagged": false,
+  "res": "failed",
+  "err": "Error: a message for AB!! | expect(received).not.toBe(expected) // Object.is equality | Expected: not \"\""
+ },
+ {
+  "id": "BE-WIZ-CLIC-U01-COMMERCIAL-LICENSE-PROOF-CLEAN-FILE-ACCEPTED",
+  "tagged": false,
+  "res": "failed",
+  "err": "Error: the file name is shown | expect(received).toBe(expected) // Object.is equality | Expected: \"be-clean.pdf\""
+ },
+ {
+  "id": "BE-WIZ-CLIC-U03-COMMERCIAL-LICENSE-PROOF-MALWARE-REJECTED",
+  "tagged": false,
+  "res": "failed",
+  "err": "Error: the infected file is not attached | expect(received).toBe(expected) // Object.is equality | Expected: \"\""
+ },
+ {
+  "id": "BE-WIZ-CLIC-U04-COMMERCIAL-LICENSE-PROOF-UNSUPPORTED-FORMAT-REJECTED",
+  "tagged": false,
+  "res": "failed",
+  "err": "Error: the file is not attached | expect(received).toBe(expected) // Object.is equality | Expected: \"\""
+ },
+ {
+  "id": "BE-WIZ-CLIC-U05-COMMERCIAL-LICENSE-PROOF-OVERSIZE-REJECTED",
+  "tagged": false,
+  "res": "failed",
+  "err": "Error: the oversized file is not attached | expect(received).toBe(expected) // Object.is equality | Expected: \"\""
+ },
+ {
+  "id": "BE-WIZ-CLIC-U06-COMMERCIAL-LICENSE-PROOF-CORRUPT-FILE-REJECTED",
+  "tagged": false,
+  "res": "failed",
+  "err": "Error: the corrupted file is not attached | expect(received).toBe(expected) // Object.is equality | Expected: \"\""
+ },
+ {
+  "id": "BE-WIZ-COMP-02-INCOMPLETE-DECLARATIONS-BLOCKED",
+  "tagged": false,
+  "res": "failed",
+  "err": "Error: a message says what is missing | expect(received).not.toBe(expected) // Object.is equality | Expected: not \"\""
+ },
+ {
+  "id": "BE-WIZ-NAV-03-REFRESH-KEEPS-POPUP-DRAFT-VALUES",
+  "tagged": false,
+  "res": "failed",
+  "err": "Error: expect(locator).toHaveValue(expected) failed | Locator:  locator('#businessLegalNameInput') | Expected: \"QA AUTOMATION SUPPLIER 01\""
+ },
+ {
+  "id": "BE-WIZ-PAY-U01-PAYMENT-FILE-TEMPLATE-CLEAN-FILE-ACCEPTED",
+  "tagged": false,
+  "res": "failed",
+  "err": "Error: the file name is shown | expect(received).toBe(expected) // Object.is equality | Expected: \"be-clean.csv\""
+ },
+ {
+  "id": "BE-WIZ-PAY-U03-PAYMENT-FILE-TEMPLATE-MALWARE-REJECTED",
+  "tagged": false,
+  "res": "failed",
+  "err": "Error: the infected file is not attached | expect(received).toBe(expected) // Object.is equality | Expected: \"\""
+ },
+ {
+  "id": "BE-WIZ-PAY-U04-PAYMENT-FILE-TEMPLATE-UNSUPPORTED-FORMAT-REJECTED",
+  "tagged": false,
+  "res": "failed",
+  "err": "Error: the file is not attached | expect(received).toBe(expected) // Object.is equality | Expected: \"\""
+ },
+ {
+  "id": "BE-WIZ-PAY-U05-PAYMENT-FILE-TEMPLATE-OVERSIZE-REJECTED",
+  "tagged": false,
+  "res": "failed",
+  "err": "Error: the oversized file is not attached | expect(received).toBe(expected) // Object.is equality | Expected: \"\""
+ },
+ {
+  "id": "BE-WIZ-PAY-U06-PAYMENT-FILE-TEMPLATE-CORRUPT-FILE-REJECTED",
+  "tagged": false,
+  "res": "failed",
+  "err": "Error: the corrupted file is not attached | expect(received).toBe(expected) // Object.is equality | Expected: \"\""
+ },
+ {
+  "id": "BE-WIZ-PAY-U08-PAYMENT-FILE-TEMPLATE-CLEAR-FILE-REMOVES-IT-AND-REQUIRES-AGAIN",
+  "tagged": false,
+  "res": "failed",
+  "err": "Error: a \"required\" message shows | expect(received).toBe(expected) // Object.is equality | Expected: true"
+ },
+ {
+  "id": "BE-WIZ-PAY-U09-PDF-FILE-REJECTED",
+  "tagged": false,
+  "res": "failed",
+  "err": "Error: the PDF is not attached | expect(received).toBe(expected) // Object.is equality | Expected: \"\""
+ },
+ {
+  "id": "BE-WIZ-REVIEW-01-REVIEW-SHOWS-ALL-DATA",
+  "tagged": false,
+  "res": "failed",
+  "err": "Error: the review shows \"QA AUTOMATION SUPPLIER 01\" | expect(received).toContain(expected) // indexOf | Expected substring: \"QA AUTOMATION SUPPLIER 01\""
+ },
+ {
+  "id": "BE-WIZ-REVIEW-03-EDITED-VALUE-UPDATES-REVIEW",
+  "tagged": false,
+  "res": "failed",
+  "err": "Error: the bank step is showing | expect(locator).toBeVisible() failed | Locator: locator('[formcontrolname=\"bankBranch\"]').first().or(getByRole('button', { name: /Add Account/ }))"
+ },
+ {
+  "id": "BE-WIZ-SAVE-01-SERVER-ERROR-SHOWS-MESSAGE-AND-KEEPS-DATA",
+  "tagged": false,
+  "res": "failed",
+  "err": "Error: the typed data is still there | expect(locator).toHaveValue(expected) failed | Locator:  locator('[formcontrolname=\"businessLegalName\"]').first()"
+ },
+ {
+  "id": "BE-WIZ-SAVE-03-NETWORK-FAILURE-SHOWS-A-MESSAGE",
+  "tagged": true,
+  "res": "failed",
+  "err": "Error: a readable message for a lost connection | expect(received).not.toBe(expected) // Object.is equality | Expected: not \"\""
+ },
+ {
+  "id": "BE-WIZ-SH-ADD01-MULTIPLE-STAKEHOLDERS-LISTED",
+  "tagged": false,
+  "res": "failed",
+  "err": "Error: expect(locator).toHaveCount(expected) failed | Locator:  locator('table.stakeholder-custom-table tbody tr:not(.empty-row)') | Expected: 2"
+ },
+ {
+  "id": "BE-WIZ-SH-ADD02-STAKEHOLDER-EDIT-AND-REMOVE",
+  "tagged": false,
+  "res": "failed",
+  "err": "TimeoutError: locator.click: Timeout 15000ms exceeded. | Call log: |   - waiting for getByRole('button', { name: /ADD STAKEHOLDER/ })"
+ },
+ {
+  "id": "BE-WIZ-SH-DOB-05-IMPLAUSIBLE-OLD-DATE-OF-BIRTH-REJECTED",
+  "tagged": true,
+  "res": "failed",
+  "err": "Error: no stakeholder is added | expect(received).toBe(expected) // Object.is equality | Expected: 0"
+ },
+ {
+  "id": "BE-WIZ-SH-IDCOPY-U06-STAKEHOLDER-ID-COPY-CORRUPT-FILE-REJECTED",
+  "tagged": false,
+  "res": "failed",
+  "err": "Error: the corrupted file is not attached | expect(received).toBe(expected) // Object.is equality | Expected: \"\""
+ },
+ {
+  "id": "BE-WIZ-SH-IDNUM-03-INVALID-ID-NUMBER-REJECTED",
+  "tagged": false,
+  "res": "failed",
+  "err": "Error: a message for 12@#$ | expect(received).not.toBe(expected) // Object.is equality | Expected: not \"\""
+ },
+ {
+  "id": "BE-WIZ-SH-NAME-06-NAME-WITH-ACCENT-APOSTROPHE-HYPHEN-KEPT",
+  "tagged": true,
+  "res": "failed",
+  "err": "Error: \"José Müller\" must stay as typed or be refused with a message (the box now shows \"Jos Mller\") | expect(received).toBe(expected) // Object.is equality | Expected: true"
+ },
+ {
+  "id": "BE-WIZ-SH-SHARE-SUM01-SHARES-OVER-100-REJECTED",
+  "tagged": false,
+  "res": "failed",
+  "err": "Error: a total of 120% must not be accepted | expect(received).toBe(expected) // Object.is equality | Expected: false"
+ },
+ {
+  "id": "BE-WIZ-STEP-01-PERCENTAGE-INCREASES",
+  "tagged": false,
+  "res": "failed",
+  "err": "TimeoutError: locator.fill: Timeout 15000ms exceeded. | Call log: |   - waiting for locator('[formcontrolname=\"bankIdentifierNumber\"]').first()"
+ },
+ {
+  "id": "BE-WIZ-STEP-02-ICONS-SHOW-STATES",
+  "tagged": false,
+  "res": "failed",
+  "err": "Error: later steps are listed | expect(received).toBeGreaterThanOrEqual(expected) | Expected: >= 5"
+ },
+ {
+  "id": "BE-WIZ-STEP-04-PREVIOUS-KEEPS-DATA",
+  "tagged": false,
+  "res": "failed",
+  "err": "Error: the Commercial License file is still attached | expect(received).toContain(expected) // indexOf | Expected value: \"be-wiz.pdf\""
+ },
+ {
+  "id": "BE-WIZ-UI-BIZ-01-BUSINESS-INFO-LABELS-MARKERS-AND-LIMITS",
+  "tagged": false,
+  "res": "failed",
+  "err": "Error: vatRegistrationNumber placeholder | expect(locator).toHaveAttribute(expected) failed | Locator: locator('[formcontrolname=\"vatRegistrationNumber\"]').first()"
+ }
+]

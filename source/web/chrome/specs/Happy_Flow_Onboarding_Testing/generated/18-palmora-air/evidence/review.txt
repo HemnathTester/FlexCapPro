@@ -1,0 +1,144 @@
+Log out
+Hi Palmora Air Llc!
+Welcome to AmpliFi! Let's get started.
+
+To help you get started quickly, we've prepared a simple onboarding guide.
+Let’s walk you through the key steps to set up your account and start invoicing
+your buyers
+
+Business Details
+Stakeholder Details
+Authorized Signatory Details
+Bank Account Details
+Account Admin
+Invoice File
+Compliance
+100%
+Review & Submit
+Review & Submit Your Onboarding
+Business Information
+✎ Edit
+BUSINESS LEGAL NAME
+Palmora Air LLC
+COMMERCIAL LICENSE NUMBER
+DXB-CL-744714
+TRN NUMBER
+100348341593158
+ADDRESS LINE 1
+Office 226, Runway Plaza, Bur Dubai
+ADDRESS LINE 2
+Near Deira City Centre
+CITY
+Dubai
+ZIP CODE
+016786
+COUNTRY
+United Arab Emirates
+MOBILE NUMBER
++971 544896798
+BUSINESS LOGO
+logo.png
+VAT REGISTRATION
+VAT-AE-5944402
+WEBSITE ADDRESS
+www.palmoraair.ae
+ESTABLISHMENT TYPE
+LLC
+YEARS IN BUSINESS
+8
+NATURE OF BUSINESS
+Charter Flight Operations
+ANNUAL VOL
+2730000 AED
+EXPECTED TRANSACTIONS
+226000
+AVERAGE TRANS VOLUME
+31200
+MAX DAILY VOLUME
+52000
+HIGHEST SINGLE TRANS VALUE
+132000
+NUMBER OF OUTLETS
+3
+NUMBER OF EMPLOYEES
+174
+Commercial License
+✎ Edit
+PDF
+Commercial_License_Proof.pdf
+ID: DXB-CL-744714
+Articles of Association
+✎ Edit
+PDF
+Articles_of_Association.pdf
+Articles Document
+Stakeholder Details
+✎ Edit
+NAME	DOB	NATIONALITY	RESIDENCY	SHARE %	ID DOCUMENT	ACTIONS
+Karim Nair	1974-07-01	Indian	United Arab Emirates	100%	
+Passport: P4869958
+Emirates_ID.pdf
+	
+Bank Account Details
+✎ Edit
+Palmora Air LLC - 1006775142542
+IBAN: AE870230001006775142542 | COMMERCIAL BANK OF DUBAI (CBDUAEAD)
+Branch: Port Saeed Branch, Dubai
+Currency: AED | Settlement: AED
+PRIMARY
+Bank Letter
+Authorized Signatory
+✎ Edit
+SIGNATORY NAME
+Yara Al Suwaidi
+DESIGNATION
+Chief Executive Officer
+EMAIL ADDRESS
+palmora.sign@yopmail.com
+DATE OF BIRTH
+1971-07-19
+NATIONALITY
+Emirati
+RESIDENCY
+United Arab Emirates
+ID TYPE
+Emirates ID
+ID NUMBER
+784197112851940
+Account Admin
+✎ Edit
+ADMIN NAME
+Priya Saleh
+CONTACT NUMBER
++971 505825438
+EMAIL ADDRESS
+palmora.air@yopmail.com
+EMIRATES ID NUMBER
+784199334993781
+EMIRATES ID COPY
+Emirates_ID.pdf
+Invoice Templates
+✎ Edit
+PDF
+10_Subscription_Invoice_Software.pdf
+PDF Invoice Template
+CSV
+invoice-template.csv
+CSV Invoice Template
+Terms & Conditions
+
+Please review our Terms & Conditions and Privacy Policy before submitting.
+
+I confirm that I have read and accept the Terms & Conditions and Privacy Policy
+
+Compliance Declarations
+✎ Edit
+Politically Exposed Person (PEP)?
+No
+Dealings with Sanctioned Country?
+No
+Owned by resident of Sanctioned Country?
+No
+By clicking "Submit Onboarding", you confirm that all provided information is accurate and you agree to our platform's operating procedures.
+Submit Onboarding
+Previous Step

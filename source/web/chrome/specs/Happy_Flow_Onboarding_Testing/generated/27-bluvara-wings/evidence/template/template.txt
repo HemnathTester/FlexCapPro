@@ -1,0 +1,2 @@
+uploaded template: invoice-template/pdf/07_Tax_Invoice_Amber_Dark_Header.pdf
+generated invoice: INV-HF27-MWYXFXCI

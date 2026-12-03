@@ -1,0 +1,4 @@
+Invoice Number,Invoice Date,Payment Due Date,Currency,Supplier Email ID,Port Of Origin,Shipper,Bank Account Number,Buyer Name,Buyer Unique ID,Buyer Email ID,Final Destination,Consignee,Item Name,Quantity,Rate Per Unit,Supplier VAT,Amount
+CIRR-INV-0801,08-11-2026,08-12-2026,AED,cirrion.air@yopmail.com,NBO,Coastal Pharma Supplies,1005465063352,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,HKG,Lakeside Wholesale,Cold Chain Storage,21,550,0,11550
+CIRR-INV-0802,08-11-2026,08-12-2026,AED,cirrion.air@yopmail.com,SYD,Gulf Star Trading,1005465063352,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,IST,Granite Industrial Co,Air Freight Charges,32,375,0,12000
+CIRR-INV-0803,08-11-2026,08-12-2026,AED,cirrion.air@yopmail.com,ORD,Desert Rose Exports,1005465063352,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,DOH,Northwind Imports,Aircraft Charter Fee,43,200,0,8600

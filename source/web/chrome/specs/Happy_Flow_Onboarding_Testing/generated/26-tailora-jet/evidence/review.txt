@@ -1,0 +1,144 @@
+Log out
+Hi Tailora Jet Fze!
+Welcome to AmpliFi! Let's get started.
+
+To help you get started quickly, we've prepared a simple onboarding guide.
+Let’s walk you through the key steps to set up your account and start invoicing
+your buyers
+
+Business Details
+Stakeholder Details
+Authorized Signatory Details
+Bank Account Details
+Account Admin
+Invoice File
+Compliance
+100%
+Review & Submit
+Review & Submit Your Onboarding
+Business Information
+✎ Edit
+BUSINESS LEGAL NAME
+Tailora Jet FZE
+COMMERCIAL LICENSE NUMBER
+DXB-CL-755698
+TRN NUMBER
+100348400079006
+ADDRESS LINE 1
+Office 282, Runway Plaza, Jebel Ali Free Zone
+ADDRESS LINE 2
+Free Zone Unit 026
+CITY
+Dubai
+ZIP CODE
+019802
+COUNTRY
+United Arab Emirates
+MOBILE NUMBER
++971 564406486
+BUSINESS LOGO
+logo.png
+VAT REGISTRATION
+VAT-AE-6141914
+WEBSITE ADDRESS
+www.tailorajet.ae
+ESTABLISHMENT TYPE
+FZE
+YEARS IN BUSINESS
+8
+NATURE OF BUSINESS
+Charter Flight Operations
+ANNUAL VOL
+3410000 AED
+EXPECTED TRANSACTIONS
+282000
+AVERAGE TRANS VOLUME
+38400
+MAX DAILY VOLUME
+64000
+HIGHEST SINGLE TRANS VALUE
+164000
+NUMBER OF OUTLETS
+3
+NUMBER OF EMPLOYEES
+246
+Commercial License
+✎ Edit
+PDF
+Commercial_License_Proof.pdf
+ID: DXB-CL-755698
+Articles of Association
+✎ Edit
+PDF
+Articles_of_Association.pdf
+Articles Document
+Stakeholder Details
+✎ Edit
+NAME	DOB	NATIONALITY	RESIDENCY	SHARE %	ID DOCUMENT	ACTIONS
+Saeed Menon	1973-03-25	Indian	United Arab Emirates	100%	
+Passport: P4896606
+Emirates_ID.pdf
+	
+Bank Account Details
+✎ Edit
+Tailora Jet FZE - 1007823205894
+IBAN: AE050330001007823205894 | MASHREQ BANK (BOMLAEAD)
+Branch: Al Garhoud Branch, Dubai
+Currency: AED | Settlement: AED
+PRIMARY
+Bank Letter
+Authorized Signatory
+✎ Edit
+SIGNATORY NAME
+Amna Costa
+DESIGNATION
+Managing Director
+EMAIL ADDRESS
+tailora.sign@yopmail.com
+DATE OF BIRTH
+1983-11-21
+NATIONALITY
+Emirati
+RESIDENCY
+United Arab Emirates
+ID TYPE
+Emirates ID
+ID NUMBER
+784198313230587
+Account Admin
+✎ Edit
+ADMIN NAME
+Hana Iyer
+CONTACT NUMBER
++971 545458966
+EMAIL ADDRESS
+tailora.jet@yopmail.com
+EMIRATES ID NUMBER
+784198135435463
+EMIRATES ID COPY
+Emirates_ID.pdf
+Invoice Templates
+✎ Edit
+PDF
+06_Tax_Invoice_Burgundy_Framed.pdf
+PDF Invoice Template
+CSV
+invoice-template.csv
+CSV Invoice Template
+Terms & Conditions
+
+Please review our Terms & Conditions and Privacy Policy before submitting.
+
+I confirm that I have read and accept the Terms & Conditions and Privacy Policy
+
+Compliance Declarations
+✎ Edit
+Politically Exposed Person (PEP)?
+No
+Dealings with Sanctioned Country?
+No
+Owned by resident of Sanctioned Country?
+No
+By clicking "Submit Onboarding", you confirm that all provided information is accurate and you agree to our platform's operating procedures.
+Submit Onboarding
+Previous Step

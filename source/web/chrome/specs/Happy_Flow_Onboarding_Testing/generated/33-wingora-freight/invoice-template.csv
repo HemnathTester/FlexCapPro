@@ -1,0 +1,4 @@
+Invoice Number,Invoice Date,Payment Due Date,Currency,Supplier Email ID,Port Of Origin,Shipper,Bank Account Number,Buyer Name,Buyer Unique ID,Buyer Email ID,Final Destination,Consignee,Item Name,Quantity,Rate Per Unit,Supplier VAT,Amount
+WING-INV-3301,09-11-2026,09-12-2026,AED,wingora.freight@yopmail.com,DOH,Gulf Star Trading,1008740261327,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,JED,Northwind Imports,Security Screening Fee,36,175,0,6300
+WING-INV-3302,09-11-2026,09-12-2026,AED,wingora.freight@yopmail.com,JED,Desert Rose Exports,1008740261327,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,KHI,Harbor Point Retail,Ground Handling Fee,7,500,0,3500
+WING-INV-3303,09-11-2026,09-12-2026,AED,wingora.freight@yopmail.com,KHI,Marina Global Goods,1008740261327,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,CAI,Bluefield Distribution,Customs Clearance Fee,18,325,0,5850

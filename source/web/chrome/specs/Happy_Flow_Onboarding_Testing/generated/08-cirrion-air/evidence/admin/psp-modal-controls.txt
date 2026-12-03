@@ -1,0 +1,12 @@
+BUTTON | submit |  |  |  |  | 
+LABEL |  |  |  |  |  | PSP Verification Status *
+SELECT | select-one |  |  | pspVerificationStatus |  | APPROVED
+REJECTED
+RESUBMITED
+LABEL |  |  |  |  |  | Merchant Key *
+INPUT | text |  |  | pspCode | Enter Merchant Key | 
+LABEL |  |  |  |  |  | Merchant ID *
+INPUT | text |  |  | merchantId | Enter Merchant ID | 
+LABEL |  |  |  |  |  | Merchant Api Password *
+INPUT | text |  |  | merchantApiPassword | Enter Merchant Api Password | 
+BUTTON | submit |  |  |  |  | Save PSP Details

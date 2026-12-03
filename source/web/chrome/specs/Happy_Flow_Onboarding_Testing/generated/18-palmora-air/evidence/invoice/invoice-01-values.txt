@@ -1,0 +1,12 @@
+{
+  "number": "INV-HF18-MWYXCNVA",
+  "invoiceDate": "2026-11-27",
+  "dueDate": "2026-12-27",
+  "origin": "Dubai (DXB)",
+  "destination": "Mumbai (BOM)",
+  "item": "Cargo handling charges",
+  "rate": "180",
+  "qty": "3",
+  "vat": "5",
+  "expectedTotal": "567.00"
+}

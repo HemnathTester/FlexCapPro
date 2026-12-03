@@ -1,0 +1,12 @@
+{
+  "number": "INV-HF03-MWYX6CKA",
+  "invoiceDate": "2026-11-27",
+  "dueDate": "2026-12-27",
+  "origin": "London (LHR)",
+  "destination": "Sharjah (SHJ)",
+  "item": "Ground handling fee",
+  "rate": "96",
+  "qty": "2",
+  "vat": "5",
+  "expectedTotal": "201.60"
+}

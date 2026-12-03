@@ -1,0 +1,4 @@
+Invoice Number,Invoice Date,Payment Due Date,Currency,Supplier Email ID,Port Of Origin,Shipper,Bank Account Number,Buyer Name,Buyer Unique ID,Buyer Email ID,Final Destination,Consignee,Item Name,Quantity,Rate Per Unit,Supplier VAT,Amount
+AERO-INV-0201,02-11-2026,02-12-2026,AED,aerolune.cargo@yopmail.com,LHR,Desert Rose Exports,1004679015838,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,HKG,Bluefield Distribution,Ground Handling Fee,19,500,0,9500
+AERO-INV-0202,02-11-2026,02-12-2026,AED,aerolune.cargo@yopmail.com,JFK,Marina Global Goods,1004679015838,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,IST,Summit Medical Stores,Customs Clearance Fee,30,325,0,9750
+AERO-INV-0203,02-11-2026,02-12-2026,AED,aerolune.cargo@yopmail.com,SIN,Creek Side Industries,1004679015838,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,DOH,Evergreen Markets,Dangerous Goods Handling,41,150,0,6150

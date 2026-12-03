@@ -1,0 +1,170 @@
+https://uat.freightpay.flexcappro.com/airlines/addInvoice
+
+--- controls
+BUTTON | button |  |  |  |  |  | AED(درهم) | 
+LABEL |  |  |  |  |  |  | Invoice Number* | 
+INPUT | text | invoiceNumber |  | invoiceNumber | Enter Invoice Number |  |  | 
+LABEL |  |  |  |  |  |  | Buyer Business Name * | 
+INPUT | text | buyerName |  | buyerName | Search by Buyer Business Name |  |  | 
+LABEL |  |  |  |  |  |  | Buyer Unique ID * | 
+INPUT | text | buyerUniqueId |  | buyerUniqueId | Enter Buyer Unique ID | readonly |  | 
+LABEL |  |  |  |  |  |  | Buyer Business Email * | 
+INPUT | email | buyerEmailId |  | buyerEmailId | Enter Buyer Business Email | readonly |  | 
+LABEL |  |  |  |  |  |  | Email ID * | 
+INPUT | email | suppliersEmailId |  | suppliersEmailId | Enter Email ID | readonly | aerolune.cargo@yopmail.com | 
+LABEL |  |  |  |  |  |  | Invoice Date * | 
+INPUT | date | invoiceDate |  | invoiceDate |  |  |  | 
+LABEL |  |  |  |  |  |  | Payment Due Date * | 
+INPUT | date | paymentDueDate |  | paymentDueDate |  |  |  | 
+LABEL |  |  |  |  |  |  | Currency * | 
+BUTTON | button |  |  |  |  |  | Select Currency | 
+LABEL |  |  |  |  |  |  | Select Account * | 
+BUTTON | button |  |  |  |  |  | Select Account | disabled
+LABEL |  |  |  |  |  |  | Supplier TRN * | 
+INPUT | text | supplierTrn |  | supplierTrn | Enter Supplier TRN | readonly | 1462 | 
+LABEL |  |  |  |  |  |  | Buyer TRN * | 
+INPUT | text | buyerTrn |  | buyerTrn | Enter Buyer TRN | readonly |  | 
+LABEL |  |  |  |  |  |  | Port of Origin * | 
+INPUT | text | portOfOrigin |  | portOfOrigin | Enter Port of Origin |  |  | 
+LABEL |  |  |  |  |  |  | Final Destination * | 
+INPUT | text | finalDestination |  | finalDestination | Enter Final Destination |  |  | 
+LABEL |  |  |  |  |  |  | Shipper (Optional) | 
+INPUT | text | shipper |  | shipper | Enter Shipper |  |  | 
+LABEL |  |  |  |  |  |  | Consignee (Optional) | 
+INPUT | text | consignee |  | consignee | Enter Consignee |  |  | 
+LABEL |  |  |  |  |  |  | Description | 
+LABEL |  |  |  |  |  |  | Rate | 
+LABEL |  |  |  |  |  |  | Qty | 
+LABEL |  |  |  |  |  |  | Amount | 
+LABEL |  |  |  |  |  |  | VAT (%) | 
+LABEL |  |  |  |  |  |  | Taxable | 
+LABEL |  |  |  |  |  |  | Total | 
+INPUT | text | itemName |  | itemName | Enter Description |  |  | 
+INPUT | number | ratePerUnit |  | ratePerUnit | 0 |  |  | 
+INPUT | number | quantity |  | quantity | 0 |  |  | 
+INPUT | number | currencyAmount |  | currencyAmount | 0 | readonly |  | 
+INPUT | number | supplierVat |  | supplierVat | 0 |  |  | 
+INPUT | number | taxableAmount |  | taxableAmount | 0 | readonly |  | 
+INPUT | number | totalAmount |  | totalAmount | 0 | readonly |  | 
+BUTTON | button |  |  |  |  |  | Reset | 
+BUTTON | submit |  |  |  |  |  | Add Invoice | 
+
+--- aria
+- complementary:
+  - img "logo"
+  - navigation:
+    - list:
+      - listitem:
+        - link "Dashboard Dashboard":
+          - /url: /airlines/dashboard
+          - img "Dashboard"
+          - text: Dashboard
+      - listitem:
+        - link "Buyers Buyers":
+          - /url: /airlines/clients
+          - img "Buyers"
+          - text: Buyers
+      - listitem:
+        - link "Invoice Invoice":
+          - /url: /airlines/invoice
+          - img "Invoice"
+          - text: Invoice
+        - list:
+          - listitem:
+            - link "Raise Single Invoice":
+              - /url: /airlines/invoice#raiseSingleInvoice
+          - listitem:
+            - link "Raise Bulk Invoice":
+              - /url: /airlines/invoice#raiseBulkInvoice
+          - listitem:
+            - link "Beyond Threshold":
+              - /url: /airlines/invoice/archived
+      - listitem:
+        - link "Reports Reports":
+          - /url: /airlines/analytics
+          - img "Reports"
+          - text: Reports
+      - listitem:
+        - link "Admin Admin":
+          - /url: /airlines/admin
+          - img "Admin"
+          - text: Admin
+      - listitem:
+        - link "Help Help":
+          - /url: /help
+          - img "Help"
+          - text: Help
+      - listitem:
+        - link "Entity Entity":
+          - /url: /entity
+          - img "Entity"
+          - text: Entity
+  - img "Entity"
+  - paragraph: Change Entity
+  - text: Aerolune Cargo FZE Dubai
+  - img "User"
+  - text: Aerolune Cargo FZE
+  - img "logo"
+- navigation:
+  - img "Toggle Sidebar"
+  - text: Invoice
+  - button "AED(درهم)":
+    - img
+    - text: AED(درهم)
+  - img "notification"
+  - text: "1"
+- paragraph: Add Invoice
+- text: Invoice Number*
+- textbox "Invoice Number*":
+  - /placeholder: Enter Invoice Number
+- text: Buyer Business Name *
+- textbox "Buyer Business Name *":
+  - /placeholder: Search by Buyer Business Name
+- text: Buyer Business Name is required. Buyer Unique ID *
+- textbox "Buyer Unique ID *":
+  - /placeholder: Enter Buyer Unique ID
+- text: Buyer Business Email *
+- textbox "Buyer Business Email *":
+  - /placeholder: Enter Buyer Business Email
+- text: Email ID *
+- textbox "Email ID *":
+  - /placeholder: Enter Email ID
+  - text: aerolune.cargo@yopmail.com
+- text: Invoice Date *
+- textbox "Invoice Date *"
+- text: Payment Due Date *
+- textbox "Payment Due Date *"
+- text: Currency *
+- button "Select Currency "
+- text: Select Account *
+- button "Select Account " [disabled]
+- text: Supplier TRN *
+- textbox "Supplier TRN *":
+  - /placeholder: Enter Supplier TRN
+  - text: "1462"
+- text: Buyer TRN *
+- textbox "Buyer TRN *":
+  - /placeholder: Enter Buyer TRN
+- text: Port of Origin *
+- textbox "Port of Origin *":
+  - /placeholder: Enter Port of Origin
+- text: Final Destination *
+- textbox "Final Destination *":
+  - /placeholder: Enter Final Destination
+- text: Shipper (Optional)
+- textbox "Shipper (Optional)":
+  - /placeholder: Enter Shipper
+- text: Consignee (Optional)
+- textbox "Consignee (Optional)":
+  - /placeholder: Enter Consignee
+- paragraph: Add Invoice Items
+- text: ADD Description Rate Qty Amount VAT (%) Taxable Total
+- textbox "Enter Description"
+- spinbutton "0"
+- spinbutton "0"
+- spinbutton "0"
+- spinbutton "0"
+- spinbutton "0"
+- spinbutton "0"
+- button "Reset"
+- button "Add Invoice "

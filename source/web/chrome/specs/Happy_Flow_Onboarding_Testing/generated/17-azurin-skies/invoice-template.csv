@@ -1,0 +1,4 @@
+Invoice Number,Invoice Date,Payment Due Date,Currency,Supplier Email ID,Port Of Origin,Shipper,Bank Account Number,Buyer Name,Buyer Unique ID,Buyer Email ID,Final Destination,Consignee,Item Name,Quantity,Rate Per Unit,Supplier VAT,Amount
+AZUR-INV-1701,17-11-2026,17-12-2026,AED,azurin.skies@yopmail.com,NBO,Gulf Star Trading,1006644134623,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,AMS,Northwind Imports,Terminal Handling Charges,44,375,0,16500
+AZUR-INV-1702,17-11-2026,17-12-2026,AED,azurin.skies@yopmail.com,SYD,Desert Rose Exports,1006644134623,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,DXB,Harbor Point Retail,Airway Bill Fee,15,200,0,3000
+AZUR-INV-1703,17-11-2026,17-12-2026,AED,azurin.skies@yopmail.com,ORD,Marina Global Goods,1006644134623,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,DWC,Bluefield Distribution,Fuel Surcharge,26,525,0,13650

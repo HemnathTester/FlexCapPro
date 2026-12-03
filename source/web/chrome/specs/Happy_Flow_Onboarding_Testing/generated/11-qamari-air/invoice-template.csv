@@ -1,0 +1,4 @@
+Invoice Number,Invoice Date,Payment Due Date,Currency,Supplier Email ID,Port Of Origin,Shipper,Bank Account Number,Buyer Name,Buyer Unique ID,Buyer Email ID,Final Destination,Consignee,Item Name,Quantity,Rate Per Unit,Supplier VAT,Amount
+QAMA-INV-1101,11-11-2026,11-12-2026,AED,qamari.air@yopmail.com,LHR,Marina Global Goods,1005858087109,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,AMS,Evergreen Markets,Pallet Build-up Charges,42,325,0,13650
+QAMA-INV-1102,11-11-2026,11-12-2026,AED,qamari.air@yopmail.com,JFK,Creek Side Industries,1005858087109,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,DXB,Crescent Auto Parts,Cargo Insurance,13,150,0,1950
+QAMA-INV-1103,11-11-2026,11-12-2026,AED,qamari.air@yopmail.com,SIN,Oasis Fresh Foods,1005858087109,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,DWC,Lakeside Wholesale,Security Screening Fee,24,475,0,11400

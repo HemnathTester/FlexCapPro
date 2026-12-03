@@ -1,0 +1,28 @@
+https://uat.freightpay-admin.flexcappro.com/login
+
+--- controls
+SELECT | select-one | fpEmail |  | email |  | Select Email
+superadmintest@yopmail.com
+ | 
+INPUT | password |  |  | password | Enter your password |  | 
+BUTTON | submit |  |  |  |  | Login | 
+
+--- aria
+- img "logo"
+- heading "Back Office Portal" [level=3]
+- heading "Login" [level=5]
+- combobox "Email":
+  - option "Select Email" [disabled]
+  - option "superadmintest@yopmail.com" [selected]
+  - option "backofficeadmin@yopmail.com"
+  - option "bokycadmin@yopmail.com"
+  - option "borelationshipmanager@yopmail.com"
+  - option "bofinanceadmin@yopmail.com"
+  - option "bobusinesssupport@yopmail.com"
+  - option "botechnicalusersupport@yopmail.com"
+  - option "bofinanceuser@yopmail.com"
+  - option "bokycuser@yopmail.com"
+- text: Email
+- textbox "Enter your password": Test123!
+- text:  Password Forgot Password ?
+- button "Login"

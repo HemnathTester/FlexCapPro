@@ -1,0 +1,12 @@
+{
+  "number": "INV-HF10-MWYX926C",
+  "invoiceDate": "2026-11-27",
+  "dueDate": "2026-12-27",
+  "origin": "Sharjah (SHJ)",
+  "destination": "Nairobi (NBO)",
+  "item": "Cargo handling charges",
+  "rate": "117",
+  "qty": "1",
+  "vat": "5",
+  "expectedTotal": "122.85"
+}

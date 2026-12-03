@@ -1,0 +1,4 @@
+Invoice Number,Invoice Date,Payment Due Date,Currency,Supplier Email ID,Port Of Origin,Shipper,Bank Account Number,Buyer Name,Buyer Unique ID,Buyer Email ID,Final Destination,Consignee,Item Name,Quantity,Rate Per Unit,Supplier VAT,Amount
+JETS-INV-1301,13-11-2026,13-12-2026,AED,jetstrel.cargo@yopmail.com,FRA,Oasis Fresh Foods,1006120102947,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,BOM,Northwind Imports,Air Freight Charges,16,175,0,2800
+JETS-INV-1302,13-11-2026,13-12-2026,AED,jetstrel.cargo@yopmail.com,CDG,Al Noor Electronics,1006120102947,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,FRA,Harbor Point Retail,Aircraft Charter Fee,27,500,0,13500
+JETS-INV-1303,13-11-2026,13-12-2026,AED,jetstrel.cargo@yopmail.com,HKG,Silverline Textiles,1006120102947,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,CDG,Bluefield Distribution,Pallet Build-up Charges,38,325,0,12350

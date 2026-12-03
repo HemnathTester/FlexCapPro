@@ -1,0 +1,12 @@
+{
+  "number": "INV-HF23-MWYXEGEF",
+  "invoiceDate": "2026-11-27",
+  "dueDate": "2026-12-27",
+  "origin": "Singapore (SIN)",
+  "destination": "Dubai (DXB)",
+  "item": "Airway bill charges",
+  "rate": "53",
+  "qty": "1",
+  "vat": "5",
+  "expectedTotal": "55.65"
+}

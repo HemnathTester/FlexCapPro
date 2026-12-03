@@ -1,0 +1,194 @@
+[
+ {
+  "id": "IAN-DATA-01-INVOICE-RAISED-NOTIFIES-SUPPLIER-AND-BUYER",
+  "title": "Every invoice the Supplier raised for MILTON BUYERS produced a notification for the Supplier and one for the Buyer",
+  "manual": "TC_IAN_019",
+  "known": null
+ },
+ {
+  "id": "IAN-DATA-02-BUYER-INVOICE-NOTIFICATION-ASKS-FOR-PAYMENT-BEFORE-THRESHOLD",
+  "title": "The Buyer's \"invoice received\" notification names the supplier, the amount, the dates and asks for payment before the threshold date",
+  "manual": "TC_IAN_021",
+  "known": null
+ },
+ {
+  "id": "IAN-DATA-03-BUYER-GETS-INVOICE-DUE-REMINDERS",
+  "title": "The Buyer receives invoice due / threshold reminders with the outstanding amount; the Supplier does not",
+  "manual": "TC_IAN_023",
+  "known": null
+ },
+ {
+  "id": "IAN-DATA-04-NO-REMINDER-AFTER-AN-INVOICE-IS-FULLY-PAID",
+  "title": "No due reminder was raised for an invoice after it was fully paid",
+  "manual": "TC_IAN_024",
+  "known": null
+ },
+ {
+  "id": "IAN-DATA-05-WITHDRAWN-INVOICE-NOTIFIES-SUPPLIER-AND-BUYER",
+  "title": "Each invoice the Supplier withdrew produced a notification for the Supplier and for the Buyer (\"no longer due\")",
+  "manual": "TC_IAN_025",
+  "known": null
+ },
+ {
+  "id": "IAN-DATA-06-REJECTION-REQUEST-NOTIFIES-SUPPLIER-AND-BUYER",
+  "title": "A rejection request notifies the Supplier (review and respond) and the Buyer (request submitted), with the same reason",
+  "manual": "TC_IAN_027",
+  "known": null
+ },
+ {
+  "id": "IAN-DATA-07-DISPUTE-NOTIFIES-SUPPLIER-AND-BUYER",
+  "title": "Disputing a rejection request notifies the Supplier (confirmation) and the Buyer (the Supplier disputed their request)",
+  "manual": "TC_IAN_029",
+  "known": null
+ },
+ {
+  "id": "IAN-DATA-08-FINAL-REJECTION-NOTIFIES-SUPPLIER-AND-BUYER",
+  "title": "A rejected invoice produced a notification for both the Supplier and the Buyer with the reason",
+  "manual": "TC_IAN_031",
+  "known": null
+ },
+ {
+  "id": "IAN-DATA-09-OFFLINE-PAYMENT-NOTIFIES-THE-SUPPLIER",
+  "title": "A payment recorded offline produced a Supplier notification that says \"offline\" and shows the remaining balance",
+  "manual": "TC_IAN_035",
+  "known": null
+ },
+ {
+  "id": "IAN-DATA-10-PAYMENT-NOTIFIES-SUPPLIER-AND-BUYER-WITH-THE-SAME-AMOUNT",
+  "title": "Every payment of MILTON BUYERS produced a Supplier and a Buyer notification for the same invoice and amount",
+  "manual": "TC_IAN_037",
+  "known": null
+ },
+ {
+  "id": "IAN-DATA-11-PARTIAL-PAYMENT-SHOWS-THE-REMAINING-BALANCE",
+  "title": "A part payment notification shows the remaining balance and a full payment does not",
+  "manual": "TC_IAN_037",
+  "known": null
+ },
+ {
+  "id": "IAN-DATA-12-FAILED-PAYMENT-RAISES-THE-FAILURE-NOTICE-NOT-A-PAID-NOTICE",
+  "title": "A failed payment attempt raised a \"payment attempt ... failed\" notice and no \"has paid\" notice at that moment",
+  "manual": "TC_IAN_038",
+  "known": null
+ },
+ {
+  "id": "IAN-DATA-13-BUYER-IS-TOLD-WHY-THE-PAYMENT-FAILED",
+  "title": "The Buyer's failed-payment notification gives the reason so the Buyer can retry",
+  "manual": "TC_IAN_039",
+  "known": null
+ },
+ {
+  "id": "IAN-DATA-14-RETRY-AFTER-A-FAILURE-GIVES-ONE-FAILED-AND-ONE-PAID",
+  "title": "An invoice that failed and was then paid has exactly one failed notice followed by its paid notice, no duplicates",
+  "manual": "TC_IAN_040",
+  "known": null
+ },
+ {
+  "id": "IAN-DATA-15-SUPPLIER-ADDED-NOTIFIES-THE-BUYER-USER",
+  "title": "Adding a supplier raised a \"You added ... as a supplier, now mapped to ...\" notification for the user who added it",
+  "manual": "TC_IAN_044",
+  "known": null
+ },
+ {
+  "id": "IAN-DATA-16-SUPPLIER-ADDED-NOTIFICATION-NAMES-THE-SUPPLIER",
+  "title": "The \"supplier added\" notification names the supplier (never \"N/A\")",
+  "manual": "TC_IAN_044",
+  "known": "KI-IAN-007"
+ },
+ {
+  "id": "IAN-DATA-17-SUPPLIER-SIDE-OF-AN-ADDED-SUPPLIER-IS-NOT-VISIBLE-TO-THE-BUYER",
+  "title": "The Supplier-side confirmation for a new buyer-supplier mapping is not shown to the Buyer user",
+  "manual": "TC_IAN_044",
+  "known": null
+ },
+ {
+  "id": "IAN-DATA-18-DOCUMENT-REMINDER-IS-ONE-PER-DAY-AND-COUNTS-UP",
+  "title": "The Supplier's document reminder is raised once a day and the \"pending for N day(s)\" number rises by one each day",
+  "manual": "TC_IAN_041",
+  "known": null
+ },
+ {
+  "id": "IAN-DATA-19-DOCUMENT-REMINDER-NAMES-THE-DOCUMENT-AND-BUSINESS",
+  "title": "The document reminder names the document and the business it is about",
+  "manual": "TC_IAN_041",
+  "known": null
+ },
+ {
+  "id": "IAN-DATA-20-BUYER-LIST-IS-NEWEST-FIRST",
+  "title": "The Buyer list from the server is ordered newest first",
+  "manual": "TC_IAN_054",
+  "known": null
+ },
+ {
+  "id": "IAN-DATA-21-SUPPLIER-LIST-IS-NEWEST-FIRST",
+  "title": "The Supplier list from the server is ordered newest first",
+  "manual": "TC_IAN_054",
+  "known": null
+ },
+ {
+  "id": "IAN-DATA-22-BUYER-COUNTS-ADD-UP",
+  "title": "The Buyer total, unread and read counts agree with the notifications returned",
+  "manual": "TC_IAN_053",
+  "known": null
+ },
+ {
+  "id": "IAN-DATA-23-SUPPLIER-COUNTS-ADD-UP",
+  "title": "The Supplier total, unread and read counts agree with the notifications returned",
+  "manual": "TC_IAN_053",
+  "known": null
+ },
+ {
+  "id": "IAN-DATA-24-BUYER-NOTIFICATIONS-ARE-WELL-FORMED-AND-UNIQUE",
+  "title": "Every Buyer notification has an id, message, date, read flag, user and entity, and no id repeats",
+  "manual": "TC_IAN_062",
+  "known": null
+ },
+ {
+  "id": "IAN-DATA-25-SUPPLIER-NOTIFICATIONS-ARE-WELL-FORMED-AND-UNIQUE",
+  "title": "Every Supplier notification has an id, message, date, read flag, user and entity, and no id repeats",
+  "manual": "TC_IAN_062",
+  "known": null
+ },
+ {
+  "id": "IAN-DATA-26-AMOUNTS-IN-RECENT-NOTIFICATIONS-USE-TWO-DECIMALS-AND-THOUSANDS-SEPARATORS",
+  "title": "Amounts in notifications raised since 31 Oct 2026 are written like AED 2,625.00",
+  "manual": "TC_IAN_062",
+  "known": null
+ },
+ {
+  "id": "IAN-DATA-27-OLDER-AMOUNTS-ARE-WRITTEN-IN-THE-SAME-FORMAT",
+  "title": "Every amount in every notification is written like AED 1,234.00 (older notifications too)",
+  "manual": "TC_IAN_062",
+  "known": "KI-IAN-008"
+ },
+ {
+  "id": "IAN-SEG-01-BUYER-ONLY-GETS-BUYER-AUDIENCE-NOTIFICATIONS",
+  "title": "The Buyer notification centre only holds notifications meant for a Buyer, never Supplier-only ones",
+  "manual": "TC_IAN_060, TC_IAN_017",
+  "known": null
+ },
+ {
+  "id": "IAN-SEG-02-SUPPLIER-ONLY-GETS-SUPPLIER-AUDIENCE-NOTIFICATIONS",
+  "title": "The Supplier notification centre only holds notifications meant for a Supplier, never Buyer-only ones",
+  "manual": "TC_IAN_060",
+  "known": null
+ },
+ {
+  "id": "IAN-SEG-03-EVERY-NOTIFICATION-BELONGS-TO-ONE-USER-AND-ONE-ENTITY",
+  "title": "All notifications in a list belong to the same signed-in user and the same entity",
+  "manual": "TC_IAN_061",
+  "known": null
+ },
+ {
+  "id": "IAN-SEG-04-BUYER-CANNOT-READ-THE-SUPPLIERS-LIST",
+  "title": "A signed-in buyer asking for the supplier's notification list gets nothing of the supplier's",
+  "manual": "TC_IAN_061",
+  "known": null
+ },
+ {
+  "id": "IAN-SEG-05-SUPPLIER-CANNOT-READ-THE-BUYERS-LIST",
+  "title": "A signed-in supplier asking for the buyer's notification list gets nothing of the buyer's",
+  "manual": "TC_IAN_061",
+  "known": null
+ }
+]

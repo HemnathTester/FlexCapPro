@@ -1,0 +1,2 @@
+uploaded template: invoice-template/pdf/01_Freight_Invoice.pdf
+generated invoice: INV-HF19-MWYXD0G9

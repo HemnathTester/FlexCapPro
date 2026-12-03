@@ -1,0 +1,2 @@
+uploaded template: invoice-template/pdf/04_Tax_Invoice_Minimal_Slate.pdf
+generated invoice: INV-HF24-MWYXETGL

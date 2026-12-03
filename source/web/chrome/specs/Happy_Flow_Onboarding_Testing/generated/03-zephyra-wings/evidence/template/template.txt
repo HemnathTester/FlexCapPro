@@ -1,0 +1,2 @@
+uploaded template: invoice-template/pdf/03_Export_Zero_Rated_Tax_Invoice.pdf
+generated invoice: INV-HF03-MWYX6CKA

@@ -1,0 +1,12 @@
+{
+  "number": "INV-HF19-MWYXD0G9",
+  "invoiceDate": "2026-11-27",
+  "dueDate": "2026-12-27",
+  "origin": "Frankfurt (FRA)",
+  "destination": "Dubai (DXB)",
+  "item": "Ground handling fee",
+  "rate": "86",
+  "qty": "3",
+  "vat": "5",
+  "expectedTotal": "270.90"
+}

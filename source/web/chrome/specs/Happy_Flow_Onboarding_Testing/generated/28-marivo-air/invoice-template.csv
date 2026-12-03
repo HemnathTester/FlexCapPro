@@ -1,0 +1,4 @@
+Invoice Number,Invoice Date,Payment Due Date,Currency,Supplier Email ID,Port Of Origin,Shipper,Bank Account Number,Buyer Name,Buyer Unique ID,Buyer Email ID,Final Destination,Consignee,Item Name,Quantity,Rate Per Unit,Supplier VAT,Amount
+MARI-INV-2801,04-11-2026,04-12-2026,AED,marivo.air@yopmail.com,DXB,Creek Side Industries,1008085221732,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,NBO,Lakeside Wholesale,Cargo Insurance,41,550,0,22550
+MARI-INV-2802,04-11-2026,04-12-2026,AED,marivo.air@yopmail.com,DWC,Oasis Fresh Foods,1008085221732,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,SYD,Granite Industrial Co,Security Screening Fee,12,375,0,4500
+MARI-INV-2803,04-11-2026,04-12-2026,AED,marivo.air@yopmail.com,LHR,Al Noor Electronics,1008085221732,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,ORD,Northwind Imports,Ground Handling Fee,23,200,0,4600

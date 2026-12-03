@@ -1,0 +1,4 @@
+Invoice Number,Invoice Date,Payment Due Date,Currency,Supplier Email ID,Port Of Origin,Shipper,Bank Account Number,Buyer Name,Buyer Unique ID,Buyer Email ID,Final Destination,Consignee,Item Name,Quantity,Rate Per Unit,Supplier VAT,Amount
+SKYR-INV-3501,11-11-2026,11-12-2026,AED,skyrova.jet@yopmail.com,NBO,Marina Global Goods,1009002277165,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,AMS,Evergreen Markets,Pallet Build-up Charges,10,525,0,5250
+SKYR-INV-3502,11-11-2026,11-12-2026,AED,skyrova.jet@yopmail.com,SYD,Creek Side Industries,1009002277165,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,DXB,Crescent Auto Parts,Cargo Insurance,21,350,0,7350
+SKYR-INV-3503,11-11-2026,11-12-2026,AED,skyrova.jet@yopmail.com,ORD,Oasis Fresh Foods,1009002277165,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,DWC,Lakeside Wholesale,Security Screening Fee,32,175,0,5600

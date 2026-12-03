@@ -1,0 +1,6 @@
+https://uat.freightpay.flexcappro.com/airlines/onBoarding
+
+button type=submit "Log out"
+input #invoiceTemplate type=file accept=.pdf
+input #invoiceCsvTemplate type=file accept=.csv
+button type=button "Save and Proceed"

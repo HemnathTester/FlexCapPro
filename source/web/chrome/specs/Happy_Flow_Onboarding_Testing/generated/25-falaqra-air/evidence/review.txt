@@ -1,0 +1,144 @@
+Log out
+Hi Falaqra Air Llc!
+Welcome to AmpliFi! Let's get started.
+
+To help you get started quickly, we've prepared a simple onboarding guide.
+Let’s walk you through the key steps to set up your account and start invoicing
+your buyers
+
+Business Details
+Stakeholder Details
+Authorized Signatory Details
+Bank Account Details
+Account Admin
+Invoice File
+Compliance
+100%
+Review & Submit
+Review & Submit Your Onboarding
+Business Information
+✎ Edit
+BUSINESS LEGAL NAME
+Falaqra Air LLC
+COMMERCIAL LICENSE NUMBER
+DXB-CL-754325
+TRN NUMBER
+100348392768275
+ADDRESS LINE 1
+Office 275, Sky Tower, Al Garhoud
+ADDRESS LINE 2
+Near Dubai Creek
+CITY
+Dubai
+ZIP CODE
+019425
+COUNTRY
+United Arab Emirates
+MOBILE NUMBER
++971 554367775
+BUSINESS LOGO
+logo.png
+VAT REGISTRATION
+VAT-AE-6117225
+WEBSITE ADDRESS
+www.falaqraair.ae
+ESTABLISHMENT TYPE
+LLC
+YEARS IN BUSINESS
+5
+NATURE OF BUSINESS
+Air Cargo and Freight Services
+ANNUAL VOL
+3325000 AED
+EXPECTED TRANSACTIONS
+275000
+AVERAGE TRANS VOLUME
+37500
+MAX DAILY VOLUME
+62500
+HIGHEST SINGLE TRANS VALUE
+160000
+NUMBER OF OUTLETS
+2
+NUMBER OF EMPLOYEES
+237
+Commercial License
+✎ Edit
+PDF
+Commercial_License_Proof.pdf
+ID: DXB-CL-754325
+Articles of Association
+✎ Edit
+PDF
+Articles_of_Association.pdf
+Articles Document
+Stakeholder Details
+✎ Edit
+NAME	DOB	NATIONALITY	RESIDENCY	SHARE %	ID DOCUMENT	ACTIONS
+Tariq Petrova	1970-02-22	Emirati	United Arab Emirates	100%	
+Passport: P4893275
+Emirates_ID.pdf
+	
+Bank Account Details
+✎ Edit
+Falaqra Air LLC - 1007692197975
+IBAN: AE620260001007692197975 | Emirates NBD Bank (EBILAEAD)
+Branch: Deira Main Branch, Dubai
+Currency: AED | Settlement: AED
+PRIMARY
+Bank Letter
+Authorized Signatory
+✎ Edit
+SIGNATORY NAME
+Reem Al Falasi
+DESIGNATION
+Operations Director
+EMAIL ADDRESS
+falaqra.sign@yopmail.com
+DATE OF BIRTH
+1978-06-14
+NATIONALITY
+Emirati
+RESIDENCY
+United Arab Emirates
+ID TYPE
+Emirates ID
+ID NUMBER
+784197813183254
+Account Admin
+✎ Edit
+ADMIN NAME
+Kiran Bin Sulayem
+CONTACT NUMBER
++971 525429775
+EMAIL ADDRESS
+falaqra.air@yopmail.com
+EMIRATES ID NUMBER
+784198035380256
+EMIRATES ID COPY
+Emirates_ID.pdf
+Invoice Templates
+✎ Edit
+PDF
+05_Tax_Invoice_Orange_Ruled.pdf
+PDF Invoice Template
+CSV
+invoice-template.csv
+CSV Invoice Template
+Terms & Conditions
+
+Please review our Terms & Conditions and Privacy Policy before submitting.
+
+I confirm that I have read and accept the Terms & Conditions and Privacy Policy
+
+Compliance Declarations
+✎ Edit
+Politically Exposed Person (PEP)?
+No
+Dealings with Sanctioned Country?
+No
+Owned by resident of Sanctioned Country?
+No
+By clicking "Submit Onboarding", you confirm that all provided information is accurate and you agree to our platform's operating procedures.
+Submit Onboarding
+Previous Step

@@ -1,0 +1,12 @@
+{
+  "number": "INV-HF22-MWYXE3IY",
+  "invoiceDate": "2026-11-27",
+  "dueDate": "2026-12-27",
+  "origin": "Mumbai (BOM)",
+  "destination": "Frankfurt (FRA)",
+  "item": "Air freight charges",
+  "rate": "82",
+  "qty": "2",
+  "vat": "5",
+  "expectedTotal": "172.20"
+}

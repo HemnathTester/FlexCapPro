@@ -1,0 +1,144 @@
+Log out
+Hi Corvane Aviation Fze!
+Welcome to AmpliFi! Let's get started.
+
+To help you get started quickly, we've prepared a simple onboarding guide.
+Let’s walk you through the key steps to set up your account and start invoicing
+your buyers
+
+Business Details
+Stakeholder Details
+Authorized Signatory Details
+Bank Account Details
+Account Admin
+Invoice File
+Compliance
+100%
+Review & Submit
+Review & Submit Your Onboarding
+Business Information
+✎ Edit
+BUSINESS LEGAL NAME
+Corvane Aviation FZE
+COMMERCIAL LICENSE NUMBER
+DXB-CL-746087
+TRN NUMBER
+100348348903889
+ADDRESS LINE 1
+Office 233, Cargo Village Block, Dubai Airport Free Zone
+ADDRESS LINE 2
+Free Zone Unit 019
+CITY
+Dubai
+ZIP CODE
+017163
+COUNTRY
+United Arab Emirates
+MOBILE NUMBER
++971 554935509
+BUSINESS LOGO
+logo.png
+VAT REGISTRATION
+VAT-AE-5969091
+WEBSITE ADDRESS
+www.corvaneaviation.ae
+ESTABLISHMENT TYPE
+FZE
+YEARS IN BUSINESS
+11
+NATURE OF BUSINESS
+Ground Handling Services
+ANNUAL VOL
+2815000 AED
+EXPECTED TRANSACTIONS
+233000
+AVERAGE TRANS VOLUME
+32100
+MAX DAILY VOLUME
+53500
+HIGHEST SINGLE TRANS VALUE
+136000
+NUMBER OF OUTLETS
+4
+NUMBER OF EMPLOYEES
+183
+Commercial License
+✎ Edit
+PDF
+Commercial_License_Proof.pdf
+ID: DXB-CL-746087
+Articles of Association
+✎ Edit
+PDF
+Articles_of_Association.pdf
+Articles Document
+Stakeholder Details
+✎ Edit
+NAME	DOB	NATIONALITY	RESIDENCY	SHARE %	ID DOCUMENT	ACTIONS
+Omar Haddad	1977-08-04	Lebanese	United Arab Emirates	100%	
+Passport: P4873289
+Emirates_ID.pdf
+	
+Bank Account Details
+✎ Edit
+Corvane Aviation FZE - 1006906150461
+IBAN: AE330260001006906150461 | Emirates NBD Bank (EBILAEAD)
+Branch: Deira Main Branch, Dubai
+Currency: AED | Settlement: AED
+PRIMARY
+Bank Letter
+Authorized Signatory
+✎ Edit
+SIGNATORY NAME
+Layla Saleh
+DESIGNATION
+Finance Director
+EMAIL ADDRESS
+corvane.sign@yopmail.com
+DATE OF BIRTH
+1976-12-26
+NATIONALITY
+Emirati
+RESIDENCY
+United Arab Emirates
+ID TYPE
+Emirates ID
+ID NUMBER
+784197612899274
+Account Admin
+✎ Edit
+ADMIN NAME
+Daniel Al Marri
+CONTACT NUMBER
++971 525854629
+EMAIL ADDRESS
+corvane.aviation@yopmail.com
+EMIRATES ID NUMBER
+784199435048998
+EMIRATES ID COPY
+Emirates_ID.pdf
+Invoice Templates
+✎ Edit
+PDF
+01_Freight_Invoice.pdf
+PDF Invoice Template
+CSV
+invoice-template.csv
+CSV Invoice Template
+Terms & Conditions
+
+Please review our Terms & Conditions and Privacy Policy before submitting.
+
+I confirm that I have read and accept the Terms & Conditions and Privacy Policy
+
+Compliance Declarations
+✎ Edit
+Politically Exposed Person (PEP)?
+No
+Dealings with Sanctioned Country?
+No
+Owned by resident of Sanctioned Country?
+No
+By clicking "Submit Onboarding", you confirm that all provided information is accurate and you agree to our platform's operating procedures.
+Submit Onboarding
+Previous Step

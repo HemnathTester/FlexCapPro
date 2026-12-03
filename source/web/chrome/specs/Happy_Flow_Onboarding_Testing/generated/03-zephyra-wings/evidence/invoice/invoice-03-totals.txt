@@ -1,0 +1,1 @@
+amount 192 | taxable 9.6 | total 201.6

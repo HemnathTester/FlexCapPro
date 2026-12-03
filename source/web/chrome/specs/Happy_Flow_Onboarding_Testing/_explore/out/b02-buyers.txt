@@ -1,0 +1,76 @@
+https://uat.freightpay.flexcappro.com/airlines/clients
+
+--- controls
+BUTTON | button |  |  |  |  | AED(درهم) | 
+INPUT | text |  |  |  | Search Buyers |  | 
+BUTTON | submit |  |  |  |  | Add Buyer | 
+
+--- aria
+- complementary:
+  - img "logo"
+  - navigation:
+    - list:
+      - listitem:
+        - link "Dashboard Dashboard":
+          - /url: /airlines/dashboard
+          - img "Dashboard"
+          - text: Dashboard
+      - listitem:
+        - link "Buyers Buyers":
+          - /url: /airlines/clients
+          - img "Buyers"
+          - text: Buyers
+        - list:
+          - listitem:
+            - link "Add Buyer":
+              - /url: /airlines/clients#addBuyer
+      - listitem:
+        - link "Invoice Invoice":
+          - /url: /airlines/invoice
+          - img "Invoice"
+          - text: Invoice
+      - listitem:
+        - link "Reports Reports":
+          - /url: /airlines/analytics
+          - img "Reports"
+          - text: Reports
+      - listitem:
+        - link "Admin Admin":
+          - /url: /airlines/admin
+          - img "Admin"
+          - text: Admin
+      - listitem:
+        - link "Help Help":
+          - /url: /help
+          - img "Help"
+          - text: Help
+      - listitem:
+        - link "Entity Entity":
+          - /url: /entity
+          - img "Entity"
+          - text: Entity
+  - img "Entity"
+  - paragraph: Change Entity
+  - text: Aerolune Cargo FZE Dubai
+  - img "User"
+  - text: Aerolune Cargo FZE
+  - img "logo"
+- navigation:
+  - img "Toggle Sidebar"
+  - text: Buyers
+  - button "AED(درهم)":
+    - img
+    - text: AED(درهم)
+  - img "notification"
+- text: Total Buyers
+- img
+- text: 0 Healthy Buyers
+- img
+- text: 0 Need Attention
+- img
+- text: 0 Critical Issues
+- img
+- text: 0 
+- textbox "Search Buyers"
+- text:  Click here to know the Status Criteria Reference You haven’t added or mapped any buyers yet.
+- button "Add Buyer "

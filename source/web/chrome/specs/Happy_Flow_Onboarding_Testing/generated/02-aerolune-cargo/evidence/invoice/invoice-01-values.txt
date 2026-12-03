@@ -1,0 +1,12 @@
+{
+  "number": "INV-HF02-MWYWQVAL",
+  "invoiceDate": "2026-11-27",
+  "dueDate": "2026-12-27",
+  "origin": "Singapore (SIN)",
+  "destination": "London (LHR)",
+  "item": "Air freight charges",
+  "rate": "102",
+  "qty": "4",
+  "vat": "5",
+  "expectedTotal": "428.40"
+}

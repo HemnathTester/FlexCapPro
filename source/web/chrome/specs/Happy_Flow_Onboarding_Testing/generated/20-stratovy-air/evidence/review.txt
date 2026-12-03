@@ -1,0 +1,144 @@
+Log out
+Hi Stratovy Air Llc!
+Welcome to AmpliFi! Let's get started.
+
+To help you get started quickly, we've prepared a simple onboarding guide.
+Let’s walk you through the key steps to set up your account and start invoicing
+your buyers
+
+Business Details
+Stakeholder Details
+Authorized Signatory Details
+Bank Account Details
+Account Admin
+Invoice File
+Compliance
+100%
+Review & Submit
+Review & Submit Your Onboarding
+Business Information
+✎ Edit
+BUSINESS LEGAL NAME
+Stratovy Air LLC
+COMMERCIAL LICENSE NUMBER
+DXB-CL-747460
+TRN NUMBER
+100348356214620
+ADDRESS LINE 1
+Office 240, Aviation House, Umm Ramool
+ADDRESS LINE 2
+Near Dubai Creek
+CITY
+Dubai
+ZIP CODE
+017540
+COUNTRY
+United Arab Emirates
+MOBILE NUMBER
++971 564974220
+BUSINESS LOGO
+logo.png
+VAT REGISTRATION
+VAT-AE-5993780
+WEBSITE ADDRESS
+www.stratovyair.ae
+ESTABLISHMENT TYPE
+LLC
+YEARS IN BUSINESS
+14
+NATURE OF BUSINESS
+Aircraft Catering Supplies
+ANNUAL VOL
+2900000 AED
+EXPECTED TRANSACTIONS
+240000
+AVERAGE TRANS VOLUME
+33000
+MAX DAILY VOLUME
+55000
+HIGHEST SINGLE TRANS VALUE
+140000
+NUMBER OF OUTLETS
+1
+NUMBER OF EMPLOYEES
+192
+Commercial License
+✎ Edit
+PDF
+Commercial_License_Proof.pdf
+ID: DXB-CL-747460
+Articles of Association
+✎ Edit
+PDF
+Articles_of_Association.pdf
+Articles Document
+Stakeholder Details
+✎ Edit
+NAME	DOB	NATIONALITY	RESIDENCY	SHARE %	ID DOCUMENT	ACTIONS
+Rashid Al Marri	1980-09-07	British	United Arab Emirates	100%	
+Passport: P4876620
+Emirates_ID.pdf
+	
+Bank Account Details
+✎ Edit
+Stratovy Air LLC - 1007037158380
+IBAN: AE730330001007037158380 | MASHREQ BANK (BOMLAEAD)
+Branch: Al Garhoud Branch, Dubai
+Currency: AED | Settlement: AED
+PRIMARY
+Bank Letter
+Authorized Signatory
+✎ Edit
+SIGNATORY NAME
+Mariam Khoury
+DESIGNATION
+Operations Director
+EMAIL ADDRESS
+stratovy.sign@yopmail.com
+DATE OF BIRTH
+1981-05-06
+NATIONALITY
+Emirati
+RESIDENCY
+United Arab Emirates
+ID TYPE
+Emirates ID
+ID NUMBER
+784198112946607
+Account Admin
+✎ Edit
+ADMIN NAME
+Sofia Khoury
+CONTACT NUMBER
++971 545883820
+EMAIL ADDRESS
+stratovy.air@yopmail.com
+EMIRATES ID NUMBER
+784197535104208
+EMIRATES ID COPY
+Emirates_ID.pdf
+Invoice Templates
+✎ Edit
+PDF
+01_Tax_Invoice_Coloured_Flow.pdf
+PDF Invoice Template
+CSV
+invoice-template.csv
+CSV Invoice Template
+Terms & Conditions
+
+Please review our Terms & Conditions and Privacy Policy before submitting.
+
+I confirm that I have read and accept the Terms & Conditions and Privacy Policy
+
+Compliance Declarations
+✎ Edit
+Politically Exposed Person (PEP)?
+No
+Dealings with Sanctioned Country?
+No
+Owned by resident of Sanctioned Country?
+No
+By clicking "Submit Onboarding", you confirm that all provided information is accurate and you agree to our platform's operating procedures.
+Submit Onboarding
+Previous Step

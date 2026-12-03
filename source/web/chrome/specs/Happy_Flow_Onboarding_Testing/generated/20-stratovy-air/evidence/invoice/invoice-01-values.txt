@@ -1,0 +1,12 @@
+{
+  "number": "INV-HF20-MWYXDDB2",
+  "invoiceDate": "2026-11-27",
+  "dueDate": "2026-12-27",
+  "origin": "Karachi (KHI)",
+  "destination": "Sharjah (SHJ)",
+  "item": "Fuel surcharge",
+  "rate": "177",
+  "qty": "2",
+  "vat": "5",
+  "expectedTotal": "371.70"
+}

@@ -1,0 +1,2 @@
+uploaded template: invoice-template/pdf/04_Progress_Invoice_Contracting.pdf
+generated invoice: INV-HF12-MWYX9TSX

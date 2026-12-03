@@ -1,0 +1,127 @@
+https://uat.freightpay.flexcappro.com/airlines/invoice
+
+--- controls
+BUTTON | button |  |  |  |  |  | AED(درهم) | 
+INPUT | text | text |  |  | Type here the filter value |  |  | 
+SELECT | select-one |  |  |  |  |  | 10 / 20 / 50 / 100 | 
+BUTTON | button |  |  |  |  |  |  | 
+SELECT | select-one |  |  | searchType |  |  | Business Name / Invoice Number / Invoice Amount | 
+INPUT | text | floatingSearch |  | searchQuery |  |  |  | 
+LABEL |  |  |  |  |  |  | Type here... | 
+SELECT | select-one |  |  | currency |  |  | All (AED) / AED | 
+LABEL |  |  |  |  |  |  | Currency | 
+NG-SELECT |  |  |  |  | Select Invoice Status |  | Select Invoice Status | 
+INPUT | text |  |  |  |  | readonly |  | 
+SELECT | select-one |  |  | invoiceAppliedFor |  |  | Invoice Date / Invoice Due Date / Invoice Generated | 
+LABEL |  |  |  |  |  |  | Invoice Applied for | 
+SELECT | select-one |  |  | dateRange |  |  | All / Today / Last 30 Days / Last 45 Days / Last 60 Days / Last 90 Days / Last 6 Months / Last 1 Year / Date Range | 
+LABEL |  |  |  |  |  |  | Date Range | 
+BUTTON | submit |  |  |  |  |  | Search | 
+
+--- aria
+- complementary:
+  - img "logo"
+  - navigation:
+    - list:
+      - listitem:
+        - link "Dashboard Dashboard":
+          - /url: /airlines/dashboard
+          - img "Dashboard"
+          - text: Dashboard
+      - listitem:
+        - link "Buyers Buyers":
+          - /url: /airlines/clients
+          - img "Buyers"
+          - text: Buyers
+      - listitem:
+        - link "Invoice Invoice":
+          - /url: /airlines/invoice
+          - img "Invoice"
+          - text: Invoice
+        - list:
+          - listitem:
+            - link "Raise Single Invoice":
+              - /url: /airlines/invoice#raiseSingleInvoice
+          - listitem:
+            - link "Raise Bulk Invoice":
+              - /url: /airlines/invoice#raiseBulkInvoice
+          - listitem:
+            - link "Beyond Threshold":
+              - /url: /airlines/invoice/archived
+      - listitem:
+        - link "Reports Reports":
+          - /url: /airlines/analytics
+          - img "Reports"
+          - text: Reports
+      - listitem:
+        - link "Admin Admin":
+          - /url: /airlines/admin
+          - img "Admin"
+          - text: Admin
+      - listitem:
+        - link "Help Help":
+          - /url: /help
+          - img "Help"
+          - text: Help
+      - listitem:
+        - link "Entity Entity":
+          - /url: /entity
+          - img "Entity"
+          - text: Entity
+  - img "Entity"
+  - paragraph: Change Entity
+  - text: Aerolune Cargo FZE Dubai
+  - img "User"
+  - text: Aerolune Cargo FZE
+  - img "logo"
+- navigation:
+  - img "Toggle Sidebar"
+  - text: Invoice
+  - button "AED(درهم)":
+    - img
+    - text: AED(درهم)
+  - img "notification"
+- text: Invoices Settled 0 Partially Settled 0 Offline Settled 0 Outstanding Invoices 0 Overdue Invoices 0 Amount Received 0 Pending Amount 0 
+- textbox "Type here the filter value"
+- text: Showing 0 to 0 of 0
+- combobox:
+  - option "10" [selected]
+  - option "20"
+  - option "50"
+  - option "100"
+- text:  No Invoices Found
+- paragraph: Search Invoice
+- button "Close"
+- combobox:
+  - option "Business Name" [selected]
+  - option "Invoice Number"
+  - option "Invoice Amount"
+- textbox "Type here...":
+  - /placeholder: ""
+- text: Type here...
+- combobox:
+  - option "All (AED)" [selected]
+  - option "AED"
+- text: Currency Select Invoice Status
+- combobox
+- combobox:
+  - option "Invoice Date" [selected]
+  - option "Invoice Due Date"
+  - option "Invoice Generated"
+- text: Invoice Applied for
+- combobox:
+  - option "All" [selected]
+  - option "Today"
+  - option "Last 30 Days"
+  - option "Last 45 Days"
+  - option "Last 60 Days"
+  - option "Last 90 Days"
+  - option "Last 6 Months"
+  - option "Last 1 Year"
+  - option "Date Range"
+- text: Date Range
+- button "Search"
+- text: Reset
+- dialog
+- dialog
+- dialog

@@ -1,0 +1,144 @@
+Log out
+Hi Jetstrel Cargo Fze!
+Welcome to AmpliFi! Let's get started.
+
+To help you get started quickly, we've prepared a simple onboarding guide.
+Let’s walk you through the key steps to set up your account and start invoicing
+your buyers
+
+Business Details
+Stakeholder Details
+Authorized Signatory Details
+Bank Account Details
+Account Admin
+Invoice File
+Compliance
+100%
+Review & Submit
+Review & Submit Your Onboarding
+Business Information
+✎ Edit
+BUSINESS LEGAL NAME
+Jetstrel Cargo FZE
+COMMERCIAL LICENSE NUMBER
+DXB-CL-737849
+TRN NUMBER
+100348305039503
+ADDRESS LINE 1
+Office 191, Falcon Business Centre, Dubai Airport Free Zone
+ADDRESS LINE 2
+Free Zone Unit 013
+CITY
+Dubai
+ZIP CODE
+014901
+COUNTRY
+United Arab Emirates
+MOBILE NUMBER
++971 554703243
+BUSINESS LOGO
+logo.png
+VAT REGISTRATION
+VAT-AE-5820957
+WEBSITE ADDRESS
+www.jetstrelcargo.ae
+ESTABLISHMENT TYPE
+FZE
+YEARS IN BUSINESS
+17
+NATURE OF BUSINESS
+Aviation Fuel Logistics
+ANNUAL VOL
+2305000 AED
+EXPECTED TRANSACTIONS
+191000
+AVERAGE TRANS VOLUME
+26700
+MAX DAILY VOLUME
+44500
+HIGHEST SINGLE TRANS VALUE
+112000
+NUMBER OF OUTLETS
+2
+NUMBER OF EMPLOYEES
+129
+Commercial License
+✎ Edit
+PDF
+Commercial_License_Proof.pdf
+ID: DXB-CL-737849
+Articles of Association
+✎ Edit
+PDF
+Articles_of_Association.pdf
+Articles Document
+Stakeholder Details
+✎ Edit
+NAME	DOB	NATIONALITY	RESIDENCY	SHARE %	ID DOCUMENT	ACTIONS
+Imran Bin Sulayem	1984-02-13	Jordanian	United Arab Emirates	100%	
+Passport: P4853303
+Emirates_ID.pdf
+	
+Bank Account Details
+✎ Edit
+Jetstrel Cargo FZE - 1006120102947
+IBAN: AE040260001006120102947 | Emirates NBD Bank (EBILAEAD)
+Branch: Deira Main Branch, Dubai
+Currency: AED | Settlement: AED
+PRIMARY
+Bank Letter
+Authorized Signatory
+✎ Edit
+SIGNATORY NAME
+Zara Iyer
+DESIGNATION
+Chief Executive Officer
+EMAIL ADDRESS
+jetstrel.sign@yopmail.com
+DATE OF BIRTH
+1974-06-11
+NATIONALITY
+Emirati
+RESIDENCY
+United Arab Emirates
+ID TYPE
+Emirates ID
+ID NUMBER
+784197412615292
+Account Admin
+✎ Edit
+ADMIN NAME
+Majid Al Ketbi
+CONTACT NUMBER
++971 525679483
+EMAIL ADDRESS
+jetstrel.cargo@yopmail.com
+EMIRATES ID NUMBER
+784198834717732
+EMIRATES ID COPY
+Emirates_ID.pdf
+Invoice Templates
+✎ Edit
+PDF
+05_Patient_Invoice_Clinic.pdf
+PDF Invoice Template
+CSV
+invoice-template.csv
+CSV Invoice Template
+Terms & Conditions
+
+Please review our Terms & Conditions and Privacy Policy before submitting.
+
+I confirm that I have read and accept the Terms & Conditions and Privacy Policy
+
+Compliance Declarations
+✎ Edit
+Politically Exposed Person (PEP)?
+No
+Dealings with Sanctioned Country?
+No
+Owned by resident of Sanctioned Country?
+No
+By clicking "Submit Onboarding", you confirm that all provided information is accurate and you agree to our platform's operating procedures.
+Submit Onboarding
+Previous Step

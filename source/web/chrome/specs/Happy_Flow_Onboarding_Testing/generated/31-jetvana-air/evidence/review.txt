@@ -1,0 +1,144 @@
+Log out
+Hi Jetvana Air Llc!
+Welcome to AmpliFi! Let's get started.
+
+To help you get started quickly, we've prepared a simple onboarding guide.
+Let’s walk you through the key steps to set up your account and start invoicing
+your buyers
+
+Business Details
+Stakeholder Details
+Authorized Signatory Details
+Bank Account Details
+Account Admin
+Invoice File
+Compliance
+100%
+Review & Submit
+Review & Submit Your Onboarding
+Business Information
+✎ Edit
+BUSINESS LEGAL NAME
+Jetvana Air LLC
+COMMERCIAL LICENSE NUMBER
+DXB-CL-762563
+TRN NUMBER
+100348436632661
+ADDRESS LINE 1
+Office 317, Terminal View Building, Port Saeed
+ADDRESS LINE 2
+Near Dubai International Airport
+CITY
+Dubai
+ZIP CODE
+021687
+COUNTRY
+United Arab Emirates
+MOBILE NUMBER
++971 554600041
+BUSINESS LOGO
+logo.png
+VAT REGISTRATION
+VAT-AE-6265359
+WEBSITE ADDRESS
+www.jetvanaair.ae
+ESTABLISHMENT TYPE
+LLC
+YEARS IN BUSINESS
+23
+NATURE OF BUSINESS
+Aircraft Maintenance Services
+ANNUAL VOL
+3835000 AED
+EXPECTED TRANSACTIONS
+317000
+AVERAGE TRANS VOLUME
+42900
+MAX DAILY VOLUME
+71500
+HIGHEST SINGLE TRANS VALUE
+184000
+NUMBER OF OUTLETS
+4
+NUMBER OF EMPLOYEES
+291
+Commercial License
+✎ Edit
+PDF
+Commercial_License_Proof.pdf
+ID: DXB-CL-762563
+Articles of Association
+✎ Edit
+PDF
+Articles_of_Association.pdf
+Articles Document
+Stakeholder Details
+✎ Edit
+NAME	DOB	NATIONALITY	RESIDENCY	SHARE %	ID DOCUMENT	ACTIONS
+Imran Al Mansoori	1988-08-13	Pakistani	United Arab Emirates	100%	
+Passport: P4913261
+Emirates_ID.pdf
+	
+Bank Account Details
+✎ Edit
+Jetvana Air LLC - 1008478245489
+IBAN: AE910260001008478245489 | Emirates NBD Bank (EBILAEAD)
+Branch: Deira Main Branch, Dubai
+Currency: AED | Settlement: AED
+PRIMARY
+Bank Letter
+Authorized Signatory
+✎ Edit
+SIGNATORY NAME
+Zara Al Hashimi
+DESIGNATION
+Managing Director
+EMAIL ADDRESS
+jetvana.sign@yopmail.com
+DATE OF BIRTH
+1980-12-02
+NATIONALITY
+Emirati
+RESIDENCY
+United Arab Emirates
+ID TYPE
+Emirates ID
+ID NUMBER
+784198013467232
+Account Admin
+✎ Edit
+ADMIN NAME
+Karim Menon
+CONTACT NUMBER
++971 525604921
+EMAIL ADDRESS
+jetvana.air@yopmail.com
+EMIRATES ID NUMBER
+784198635711512
+EMIRATES ID COPY
+Emirates_ID.pdf
+Invoice Templates
+✎ Edit
+PDF
+31_Air_Freight_Invoice_Classic_Navy.pdf
+PDF Invoice Template
+CSV
+invoice-template.csv
+CSV Invoice Template
+Terms & Conditions
+
+Please review our Terms & Conditions and Privacy Policy before submitting.
+
+I confirm that I have read and accept the Terms & Conditions and Privacy Policy
+
+Compliance Declarations
+✎ Edit
+Politically Exposed Person (PEP)?
+No
+Dealings with Sanctioned Country?
+No
+Owned by resident of Sanctioned Country?
+No
+By clicking "Submit Onboarding", you confirm that all provided information is accurate and you agree to our platform's operating procedures.
+Submit Onboarding
+Previous Step

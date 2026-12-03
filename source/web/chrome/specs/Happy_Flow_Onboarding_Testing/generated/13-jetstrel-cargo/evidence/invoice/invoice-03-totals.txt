@@ -1,0 +1,1 @@
+amount 147 | taxable 7.35 | total 154.35

@@ -1,0 +1,2 @@
+uploaded template: invoice-template/pdf/02_Commercial_Invoice_Export.pdf
+generated invoice: INV-HF21-MWYXDPQ1

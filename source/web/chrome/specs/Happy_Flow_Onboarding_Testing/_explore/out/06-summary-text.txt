@@ -1,0 +1,153 @@
+Home
+Onboarding Management
+Onboarding Summary
+Supplier Management
+Buyer Management
+Admin management
+Recon & Settlement
+Template Mapper
+BO Super Admin
+super admin
+Home
+Onboarding Management
+Onboarding Summary
+Aerolune Cargo FZE
+99+
+Supplier Details
+KYC Verification
+Pending
+
+Finance Verification
+Not-started
+
+PSP Verification
+Not-started
+
+Supplier Creation
+Not-started
+
+More Details
+Business Details
+BUSINESS NAME
+Aerolune Cargo FZE
+CITY
+Dubai
+COMMERCIAL LICENSE NUMBER
+****2746
+COUNTRY
+United Arab Emirates
+TRN NUMBER
+****1462
+MOBILE NUMBER
+****7422
+ADDRESS LINE 1
+Office 114, Runway Plaza, Jebel Ali Free Zone
+ADDRESS LINE 2
+Free Zone Unit 002
+ZIP CODE
+010754
+VAT REGISTRATION NUMBER
+****9378
+WEBSITE ADDRESS
+www.aerolunecargo.ae
+ESTABLISHMENT TYPE
+FZE
+NATURE OF BUSINESS
+Charter Flight Operations
+YEARS IN BUSINESS
+8
+VOLUME CURRENCY
+N/A
+ANNUAL PROJECTED VOLUME
+1370000
+EXPECTED MONTHLY TRANSACTION VOLUME
+114000
+AVERAGE TRANSACTION VALUE
+16800
+MAXIMUM DAILY VOLUME
+28000
+HIGHEST SINGLE TRANSACTION VALUE
+68000
+NUMBER OF ENTITIES
+3
+NUMBER OF EMPLOYEES
+30
+COMMERCIAL LICENSE EXPIRY DATE *
+COMMERCIAL LICENSE STATUS
+Select Status
+APPROVED
+REJECTED
+RESUBMISSION
+ARTICLES OF ASSOCIATION STATUS
+Select Status
+APPROVED
+REJECTED
+RESUBMISSION
+BANK LETTER STATUS (AED)
+Select Status
+APPROVED
+REJECTED
+RESUBMISSION
+THRESHOLD DAYS *
+Uploaded Documents
+Articles of Association
+Commercial License Proof
+Invoice PDF Template
+Invoice CSV Template
+Account Details
+Account Number 	Account Name 	Bank Name 	Swift Code 	IBAN Number 	Account Currency 	Primary Account 	Bank Letter 	Merchant ID 	PSP Status 	Comments 
+****5838	A*** C*** F***	MASHREQ BANK	N/A	AE83****5838	AED	Yes	
+	N/A	NOT_STARTED	N/A
+Add Account
+Stake Holders
+Name	Date of Birth	Nationality	Residency	Share Percentage	ID Type	ID Number	Expiry Date *	ID Copy	Verification Status
+Rashid Rahman	****-**-07	Indian	United Arab Emirates	100%	Passport	****6662	
+	
+	
+Select Status
+APPROVED
+REJECTED
+RESUBMISSION
+Authorized Signatory Details
+Name	Designation	Email	DOB	Nationality	Residency	ID Type	ID Number
+Mariam Al Shamsi	General Manager	a***@yopmail.com	****-**-15	Emirati	United Arab Emirates	9	****4661
+Account Admin Details
+Admin Name	Contact Number	Email Address	Emirates ID Number	Emirates ID Copy	Emirates ID Expiry Date *	Verification Status
+Noura Al Hashimi	545358382	aerolune.cargo@yopmail.com	****0428	
+	
+	
+Select Status
+APPROVED
+REJECTED
+RESUBMISSION
+Remarks
+Assign Relationship Manager
+*
+Available Relationship Managers:
+Please search to add Relationship Manager
+Assign Manager
+Compliance
+
+Are any of the beneficial owners Politically Exposed Persons (PEP)?
+
+NO
+Sanctions Declaration
+A.
+
+Is the entity, any of its subsidiaries, any of its directors, or officers, or any of its beneficial owners: (A) a person that is the target or subject of any Sanctions; (B) located, organized, or resident in a country or territory that is the target or subject of any Sanctions?
+
+NO
+B.
+
+Is the entity, any of its subsidiaries, any of its directors or officers, or any of its beneficial owners, involved in any business or activity with any person or in any country or territory that is the target or subject of any Sanctions?
+
+NO
+Check List 
+Commercial License Expiry Date
+Stakeholder ID Expiry Date
+Emirates ID Expiry Date
+Assign Relationship Manager
+Please assign a Relationship Manager, enter Threshold Days, select Commercial License Expiry Date, select Emirates ID Expiry Date, select Stakeholder ID Expiry Date, check all items in the KYC checklist to enable Proceed.
+Proceed
+Resubmission
+Reject

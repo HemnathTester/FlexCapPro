@@ -1,0 +1,4 @@
+Invoice Number,Invoice Date,Payment Due Date,Currency,Supplier Email ID,Port Of Origin,Shipper,Bank Account Number,Buyer Name,Buyer Unique ID,Buyer Email ID,Final Destination,Consignee,Item Name,Quantity,Rate Per Unit,Supplier VAT,Amount
+PALM-INV-1801,18-11-2026,18-12-2026,AED,palmora.air@yopmail.com,ORD,Desert Rose Exports,1006775142542,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,LHR,Bluefield Distribution,Aircraft Charter Fee,11,300,0,3300
+PALM-INV-1802,18-11-2026,18-12-2026,AED,palmora.air@yopmail.com,AMS,Marina Global Goods,1006775142542,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,JFK,Summit Medical Stores,Pallet Build-up Charges,22,625,0,13750
+PALM-INV-1803,18-11-2026,18-12-2026,AED,palmora.air@yopmail.com,DXB,Creek Side Industries,1006775142542,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,SIN,Evergreen Markets,Cargo Insurance,33,450,0,14850

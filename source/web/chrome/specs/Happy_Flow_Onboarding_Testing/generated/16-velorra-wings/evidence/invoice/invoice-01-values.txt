@@ -1,0 +1,12 @@
+{
+  "number": "INV-HF16-MWYXBWHO",
+  "invoiceDate": "2026-11-27",
+  "dueDate": "2026-12-27",
+  "origin": "Karachi (KHI)",
+  "destination": "Hong Kong (HKG)",
+  "item": "Cargo handling charges",
+  "rate": "161",
+  "qty": "1",
+  "vat": "5",
+  "expectedTotal": "169.05"
+}

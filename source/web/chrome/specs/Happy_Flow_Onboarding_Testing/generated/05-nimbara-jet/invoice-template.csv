@@ -1,0 +1,4 @@
+Invoice Number,Invoice Date,Payment Due Date,Currency,Supplier Email ID,Port Of Origin,Shipper,Bank Account Number,Buyer Name,Buyer Unique ID,Buyer Email ID,Final Destination,Consignee,Item Name,Quantity,Rate Per Unit,Supplier VAT,Amount
+NIMB-INV-0501,05-11-2026,05-12-2026,AED,nimbara.jet@yopmail.com,HKG,Oasis Fresh Foods,1005072039595,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,AMS,Northwind Imports,Terminal Handling Charges,40,275,0,11000
+NIMB-INV-0502,05-11-2026,05-12-2026,AED,nimbara.jet@yopmail.com,IST,Al Noor Electronics,1005072039595,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,DXB,Harbor Point Retail,Airway Bill Fee,11,600,0,6600
+NIMB-INV-0503,05-11-2026,05-12-2026,AED,nimbara.jet@yopmail.com,DOH,Silverline Textiles,1005072039595,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,DWC,Bluefield Distribution,Fuel Surcharge,22,425,0,9350

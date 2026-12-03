@@ -1,0 +1,144 @@
+Log out
+Hi Zaffira Jet Llc!
+Welcome to AmpliFi! Let's get started.
+
+To help you get started quickly, we've prepared a simple onboarding guide.
+Let’s walk you through the key steps to set up your account and start invoicing
+your buyers
+
+Business Details
+Stakeholder Details
+Authorized Signatory Details
+Bank Account Details
+Account Admin
+Invoice File
+Compliance
+100%
+Review & Submit
+Review & Submit Your Onboarding
+Business Information
+✎ Edit
+BUSINESS LEGAL NAME
+Zaffira Jet LLC
+COMMERCIAL LICENSE NUMBER
+DXB-CL-761190
+TRN NUMBER
+100348429321930
+ADDRESS LINE 1
+Office 310, Gate Avenue, Bur Dubai
+ADDRESS LINE 2
+Near Dubai Creek
+CITY
+Dubai
+ZIP CODE
+021310
+COUNTRY
+United Arab Emirates
+MOBILE NUMBER
++971 544561330
+BUSINESS LOGO
+logo.png
+VAT REGISTRATION
+VAT-AE-6240670
+WEBSITE ADDRESS
+www.zaffirajet.ae
+ESTABLISHMENT TYPE
+LLC
+YEARS IN BUSINESS
+20
+NATURE OF BUSINESS
+Air Freight Forwarding
+ANNUAL VOL
+3750000 AED
+EXPECTED TRANSACTIONS
+310000
+AVERAGE TRANS VOLUME
+42000
+MAX DAILY VOLUME
+70000
+HIGHEST SINGLE TRANS VALUE
+180000
+NUMBER OF OUTLETS
+3
+NUMBER OF EMPLOYEES
+282
+Commercial License
+✎ Edit
+PDF
+Commercial_License_Proof.pdf
+ID: DXB-CL-761190
+Articles of Association
+✎ Edit
+PDF
+Articles_of_Association.pdf
+Articles Document
+Stakeholder Details
+✎ Edit
+NAME	DOB	NATIONALITY	RESIDENCY	SHARE %	ID DOCUMENT	ACTIONS
+Daniel Al Marri	1985-07-10	Egyptian	United Arab Emirates	100%	
+Passport: P4909930
+Emirates_ID.pdf
+	
+Bank Account Details
+✎ Edit
+Zaffira Jet LLC - 1008347237570
+IBAN: AE480230001008347237570 | COMMERCIAL BANK OF DUBAI (CBDUAEAD)
+Branch: Port Saeed Branch, Dubai
+Currency: AED | Settlement: AED
+PRIMARY
+Bank Letter
+Authorized Signatory
+✎ Edit
+SIGNATORY NAME
+Sofia Khoury
+DESIGNATION
+Operations Director
+EMAIL ADDRESS
+zaffira.sign@yopmail.com
+DATE OF BIRTH
+1975-07-22
+NATIONALITY
+Emirati
+RESIDENCY
+United Arab Emirates
+ID TYPE
+Emirates ID
+ID NUMBER
+784197513419909
+Account Admin
+✎ Edit
+ADMIN NAME
+Dana Al Falasi
+CONTACT NUMBER
++971 505575730
+EMAIL ADDRESS
+zaffira.jet@yopmail.com
+EMIRATES ID NUMBER
+784198535656304
+EMIRATES ID COPY
+Emirates_ID.pdf
+Invoice Templates
+✎ Edit
+PDF
+10_Bilingual_Tax_Invoice_Arabic_English.pdf
+PDF Invoice Template
+CSV
+invoice-template.csv
+CSV Invoice Template
+Terms & Conditions
+
+Please review our Terms & Conditions and Privacy Policy before submitting.
+
+I confirm that I have read and accept the Terms & Conditions and Privacy Policy
+
+Compliance Declarations
+✎ Edit
+Politically Exposed Person (PEP)?
+No
+Dealings with Sanctioned Country?
+No
+Owned by resident of Sanctioned Country?
+No
+By clicking "Submit Onboarding", you confirm that all provided information is accurate and you agree to our platform's operating procedures.
+Submit Onboarding
+Previous Step

@@ -1,0 +1,144 @@
+Log out
+Hi Falcora Air Llc!
+Welcome to AmpliFi! Let's get started.
+
+To help you get started quickly, we've prepared a simple onboarding guide.
+Let’s walk you through the key steps to set up your account and start invoicing
+your buyers
+
+Business Details
+Stakeholder Details
+Authorized Signatory Details
+Bank Account Details
+Account Admin
+Invoice File
+Compliance
+100%
+Review & Submit
+Review & Submit Your Onboarding
+Business Information
+✎ Edit
+BUSINESS LEGAL NAME
+Falcora Air LLC
+COMMERCIAL LICENSE NUMBER
+DXB-CL-725492
+TRN NUMBER
+100348239242924
+ADDRESS LINE 1
+Office 128, Aviation House, Business Bay
+ADDRESS LINE 2
+Near Mall of the Emirates
+CITY
+Dubai
+ZIP CODE
+011508
+COUNTRY
+United Arab Emirates
+MOBILE NUMBER
++971 504354844
+BUSINESS LOGO
+logo.png
+VAT REGISTRATION
+VAT-AE-5598756
+WEBSITE ADDRESS
+www.falcoraair.ae
+ESTABLISHMENT TYPE
+LLC
+YEARS IN BUSINESS
+14
+NATURE OF BUSINESS
+Aircraft Catering Supplies
+ANNUAL VOL
+1540000 AED
+EXPECTED TRANSACTIONS
+128000
+AVERAGE TRANS VOLUME
+18600
+MAX DAILY VOLUME
+31000
+HIGHEST SINGLE TRANS VALUE
+76000
+NUMBER OF OUTLETS
+1
+NUMBER OF EMPLOYEES
+48
+Commercial License
+✎ Edit
+PDF
+Commercial_License_Proof.pdf
+ID: DXB-CL-725492
+Articles of Association
+✎ Edit
+PDF
+Articles_of_Association.pdf
+Articles Document
+Stakeholder Details
+✎ Edit
+NAME	DOB	NATIONALITY	RESIDENCY	SHARE %	ID DOCUMENT	ACTIONS
+Yousef Al Nuaimi	1982-05-13	British	United Arab Emirates	100%	
+Passport: P4823324
+Emirates_ID.pdf
+	
+Bank Account Details
+✎ Edit
+Falcora Air LLC - 1004941031676
+IBAN: AE060300001004941031676 | ABU DHABI COMMERCIAL BANK (ADCBAEAA)
+Branch: Business Bay Branch, Dubai
+Currency: AED | Settlement: AED
+PRIMARY
+Bank Letter
+Authorized Signatory
+✎ Edit
+SIGNATORY NAME
+Hessa Al Zaabi
+DESIGNATION
+Finance Director
+EMAIL ADDRESS
+falcora.sign@yopmail.com
+DATE OF BIRTH
+1985-09-02
+NATIONALITY
+Emirati
+RESIDENCY
+United Arab Emirates
+ID TYPE
+Emirates ID
+ID NUMBER
+784198512189329
+Account Admin
+✎ Edit
+ADMIN NAME
+Hessa Al Shamsi
+CONTACT NUMBER
++971 565416764
+EMAIL ADDRESS
+falcora.air@yopmail.com
+EMIRATES ID NUMBER
+784197934220845
+EMIRATES ID COPY
+Emirates_ID.pdf
+Invoice Templates
+✎ Edit
+PDF
+04_Consulting_Tax_Invoice_USD_with_AED_VAT.pdf
+PDF Invoice Template
+CSV
+invoice-template.csv
+CSV Invoice Template
+Terms & Conditions
+
+Please review our Terms & Conditions and Privacy Policy before submitting.
+
+I confirm that I have read and accept the Terms & Conditions and Privacy Policy
+
+Compliance Declarations
+✎ Edit
+Politically Exposed Person (PEP)?
+No
+Dealings with Sanctioned Country?
+No
+Owned by resident of Sanctioned Country?
+No
+By clicking "Submit Onboarding", you confirm that all provided information is accurate and you agree to our platform's operating procedures.
+Submit Onboarding
+Previous Step

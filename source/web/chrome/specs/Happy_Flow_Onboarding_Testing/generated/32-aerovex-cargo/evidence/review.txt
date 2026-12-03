@@ -1,0 +1,144 @@
+Log out
+Hi Aerovex Cargo Fze!
+Welcome to AmpliFi! Let's get started.
+
+To help you get started quickly, we've prepared a simple onboarding guide.
+Let’s walk you through the key steps to set up your account and start invoicing
+your buyers
+
+Business Details
+Stakeholder Details
+Authorized Signatory Details
+Bank Account Details
+Account Admin
+Invoice File
+Compliance
+100%
+Review & Submit
+Review & Submit Your Onboarding
+Business Information
+✎ Edit
+BUSINESS LEGAL NAME
+Aerovex Cargo FZE
+COMMERCIAL LICENSE NUMBER
+DXB-CL-763936
+TRN NUMBER
+100348443943392
+ADDRESS LINE 1
+Office 324, Horizon Offices, Jebel Ali Free Zone
+ADDRESS LINE 2
+Free Zone Unit 032
+CITY
+Dubai
+ZIP CODE
+022064
+COUNTRY
+United Arab Emirates
+MOBILE NUMBER
++971 564638752
+BUSINESS LOGO
+logo.png
+VAT REGISTRATION
+VAT-AE-6290048
+WEBSITE ADDRESS
+www.aerovexcargo.ae
+ESTABLISHMENT TYPE
+FZE
+YEARS IN BUSINESS
+2
+NATURE OF BUSINESS
+Passenger Charter Services
+ANNUAL VOL
+3920000 AED
+EXPECTED TRANSACTIONS
+324000
+AVERAGE TRANS VOLUME
+43800
+MAX DAILY VOLUME
+73000
+HIGHEST SINGLE TRANS VALUE
+188000
+NUMBER OF OUTLETS
+1
+NUMBER OF EMPLOYEES
+300
+Commercial License
+✎ Edit
+PDF
+Commercial_License_Proof.pdf
+ID: DXB-CL-763936
+Articles of Association
+✎ Edit
+PDF
+Articles_of_Association.pdf
+Articles Document
+Stakeholder Details
+✎ Edit
+NAME	DOB	NATIONALITY	RESIDENCY	SHARE %	ID DOCUMENT	ACTIONS
+Victor Rahman	1991-09-16	Filipino	United Arab Emirates	100%	
+Passport: P4916592
+Emirates_ID.pdf
+	
+Bank Account Details
+✎ Edit
+Aerovex Cargo FZE - 1008609253408
+IBAN: AE340330001008609253408 | MASHREQ BANK (BOMLAEAD)
+Branch: Al Garhoud Branch, Dubai
+Currency: AED | Settlement: AED
+PRIMARY
+Bank Letter
+Authorized Signatory
+✎ Edit
+SIGNATORY NAME
+Elena Al Shamsi
+DESIGNATION
+General Manager
+EMAIL ADDRESS
+aerovex.sign@yopmail.com
+DATE OF BIRTH
+1985-05-09
+NATIONALITY
+Emirati
+RESIDENCY
+United Arab Emirates
+ID TYPE
+Emirates ID
+ID NUMBER
+784198513514566
+Account Admin
+✎ Edit
+ADMIN NAME
+Yara Costa
+CONTACT NUMBER
++971 545634112
+EMAIL ADDRESS
+aerovex.cargo@yopmail.com
+EMIRATES ID NUMBER
+784198735766721
+EMIRATES ID COPY
+Emirates_ID.pdf
+Invoice Templates
+✎ Edit
+PDF
+32_Air_Freight_Invoice_Red_Band.pdf
+PDF Invoice Template
+CSV
+invoice-template.csv
+CSV Invoice Template
+Terms & Conditions
+
+Please review our Terms & Conditions and Privacy Policy before submitting.
+
+I confirm that I have read and accept the Terms & Conditions and Privacy Policy
+
+Compliance Declarations
+✎ Edit
+Politically Exposed Person (PEP)?
+No
+Dealings with Sanctioned Country?
+No
+Owned by resident of Sanctioned Country?
+No
+By clicking "Submit Onboarding", you confirm that all provided information is accurate and you agree to our platform's operating procedures.
+Submit Onboarding
+Previous Step

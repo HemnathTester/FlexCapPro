@@ -1,0 +1,13 @@
+BUTTON | submit |  |  |  | More Details | 
+INPUT | text |  |  | Select Expiry Date | 2028-12-20 | disabled
+INPUT | number |  |  |  | 0 | disabled
+INPUT | number |  |  |  | 0.8 | disabled
+INPUT | number |  |  |  | 0.2 | disabled
+INPUT | number |  |  |  | 0.1 | disabled
+INPUT | number |  |  |  | 0.05 | disabled
+INPUT | number |  |  |  | 0 | 
+INPUT | text |  |  | Select Expiry Date | 2028-12-20 | disabled
+INPUT | text |  |  | Select Expiry Date | 2028-12-20 | disabled
+TEXTAREA | textarea |  | remarks | Write your remarks here |  | 
+INPUT | checkbox |  |  |  | on | 
+BUTTON | submit |  |  |  | Proceed | disabled

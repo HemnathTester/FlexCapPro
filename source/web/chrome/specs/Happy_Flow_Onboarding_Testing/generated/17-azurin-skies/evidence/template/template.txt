@@ -1,0 +1,2 @@
+uploaded template: invoice-template/pdf/09_Tax_Credit_Note.pdf
+generated invoice: INV-HF17-MWYXCA4K

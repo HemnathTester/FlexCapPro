@@ -1,0 +1,2 @@
+uploaded template: invoice-template/pdf/08_Tax_Invoice_Minimal_Red_Accent.pdf
+generated invoice: INV-HF28-MWYXGA6L

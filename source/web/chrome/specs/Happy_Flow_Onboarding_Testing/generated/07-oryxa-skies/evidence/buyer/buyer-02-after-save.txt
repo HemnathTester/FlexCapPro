@@ -1,0 +1,9 @@
+
+
+BUTTON | button |  |  | AED(درهم) | 
+INPUT | text |  | Search Buyers |  | 
+BUTTON | submit |  |  | Add Buyer | 
+BUTTON | submit |  |  |  | 
+INPUT | text | name | Name* |  | 
+INPUT | text | emailClient | Email Address* |  | 
+BUTTON | submit |  |  | Add Buyer | 

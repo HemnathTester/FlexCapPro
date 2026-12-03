@@ -1,0 +1,12 @@
+{
+  "number": "INV-HF28-MWYXGA6L",
+  "invoiceDate": "2026-11-27",
+  "dueDate": "2026-12-27",
+  "origin": "Singapore (SIN)",
+  "destination": "Karachi (KHI)",
+  "item": "Cargo handling charges",
+  "rate": "120",
+  "qty": "2",
+  "vat": "5",
+  "expectedTotal": "252.00"
+}

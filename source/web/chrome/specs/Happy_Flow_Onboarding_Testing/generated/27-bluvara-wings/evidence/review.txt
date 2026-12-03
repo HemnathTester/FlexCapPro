@@ -1,0 +1,144 @@
+Log out
+Hi Bluvara Wings Llc!
+Welcome to AmpliFi! Let's get started.
+
+To help you get started quickly, we've prepared a simple onboarding guide.
+Let’s walk you through the key steps to set up your account and start invoicing
+your buyers
+
+Business Details
+Stakeholder Details
+Authorized Signatory Details
+Bank Account Details
+Account Admin
+Invoice File
+Compliance
+100%
+Review & Submit
+Review & Submit Your Onboarding
+Business Information
+✎ Edit
+BUSINESS LEGAL NAME
+Bluvara Wings LLC
+COMMERCIAL LICENSE NUMBER
+DXB-CL-757071
+TRN NUMBER
+100348407389737
+ADDRESS LINE 1
+Office 289, Cargo Village Block, Al Quoz Industrial Area 3
+ADDRESS LINE 2
+Near Al Garhoud Bridge
+CITY
+Dubai
+ZIP CODE
+020179
+COUNTRY
+United Arab Emirates
+MOBILE NUMBER
++971 584445197
+BUSINESS LOGO
+logo.png
+VAT REGISTRATION
+VAT-AE-6166603
+WEBSITE ADDRESS
+www.bluvarawings.ae
+ESTABLISHMENT TYPE
+LLC
+YEARS IN BUSINESS
+11
+NATURE OF BUSINESS
+Ground Handling Services
+ANNUAL VOL
+3495000 AED
+EXPECTED TRANSACTIONS
+289000
+AVERAGE TRANS VOLUME
+39300
+MAX DAILY VOLUME
+65500
+HIGHEST SINGLE TRANS VALUE
+168000
+NUMBER OF OUTLETS
+4
+NUMBER OF EMPLOYEES
+255
+Commercial License
+✎ Edit
+PDF
+Commercial_License_Proof.pdf
+ID: DXB-CL-757071
+Articles of Association
+✎ Edit
+PDF
+Articles_of_Association.pdf
+Articles Document
+Stakeholder Details
+✎ Edit
+NAME	DOB	NATIONALITY	RESIDENCY	SHARE %	ID DOCUMENT	ACTIONS
+Majid Al Ketbi	1976-04-01	Lebanese	United Arab Emirates	100%	
+Passport: P4899937
+Emirates_ID.pdf
+	
+Bank Account Details
+✎ Edit
+Bluvara Wings LLC - 1007954213813
+IBAN: AE730350001007954213813 | BANK OF BARODA (BARBAEAD)
+Branch: Sheikh Zayed Road Branch, Dubai
+Currency: AED | Settlement: AED
+PRIMARY
+Bank Letter
+Authorized Signatory
+✎ Edit
+SIGNATORY NAME
+Fatma Fernandes
+DESIGNATION
+General Manager
+EMAIL ADDRESS
+bluvara.sign@yopmail.com
+DATE OF BIRTH
+1988-04-01
+NATIONALITY
+Emirati
+RESIDENCY
+United Arab Emirates
+ID TYPE
+Emirates ID
+ID NUMBER
+784198813277914
+Account Admin
+✎ Edit
+ADMIN NAME
+Adel Al Nuaimi
+CONTACT NUMBER
++971 555488157
+EMAIL ADDRESS
+bluvara.wings@yopmail.com
+EMIRATES ID NUMBER
+784198235490673
+EMIRATES ID COPY
+Emirates_ID.pdf
+Invoice Templates
+✎ Edit
+PDF
+07_Tax_Invoice_Amber_Dark_Header.pdf
+PDF Invoice Template
+CSV
+invoice-template.csv
+CSV Invoice Template
+Terms & Conditions
+
+Please review our Terms & Conditions and Privacy Policy before submitting.
+
+I confirm that I have read and accept the Terms & Conditions and Privacy Policy
+
+Compliance Declarations
+✎ Edit
+Politically Exposed Person (PEP)?
+No
+Dealings with Sanctioned Country?
+No
+Owned by resident of Sanctioned Country?
+No
+By clicking "Submit Onboarding", you confirm that all provided information is accurate and you agree to our platform's operating procedures.
+Submit Onboarding
+Previous Step

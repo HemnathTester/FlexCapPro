@@ -1,0 +1,4 @@
+Invoice Number,Invoice Date,Payment Due Date,Currency,Supplier Email ID,Port Of Origin,Shipper,Bank Account Number,Buyer Name,Buyer Unique ID,Buyer Email ID,Final Destination,Consignee,Item Name,Quantity,Rate Per Unit,Supplier VAT,Amount
+SAHA-INV-1001,10-11-2026,10-12-2026,AED,saharion.jet@yopmail.com,DXB,Desert Rose Exports,1005727079190,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,NBO,Bluefield Distribution,Airway Bill Fee,35,400,0,14000
+SAHA-INV-1002,10-11-2026,10-12-2026,AED,saharion.jet@yopmail.com,DWC,Marina Global Goods,1005727079190,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,SYD,Summit Medical Stores,Fuel Surcharge,6,225,0,1350
+SAHA-INV-1003,10-11-2026,10-12-2026,AED,saharion.jet@yopmail.com,LHR,Creek Side Industries,1005727079190,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,ORD,Evergreen Markets,Cold Chain Storage,17,550,0,9350

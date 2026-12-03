@@ -1,0 +1,4 @@
+Invoice Number,Invoice Date,Payment Due Date,Currency,Supplier Email ID,Port Of Origin,Shipper,Bank Account Number,Buyer Name,Buyer Unique ID,Buyer Email ID,Final Destination,Consignee,Item Name,Quantity,Rate Per Unit,Supplier VAT,Amount
+AVIA-INV-3801,14-11-2026,14-12-2026,AED,avialto.freight@yopmail.com,LHR,Al Noor Electronics,1009395300922,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,HKG,Bluefield Distribution,Ground Handling Fee,31,300,0,9300
+AVIA-INV-3802,14-11-2026,14-12-2026,AED,avialto.freight@yopmail.com,JFK,Silverline Textiles,1009395300922,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,IST,Summit Medical Stores,Customs Clearance Fee,42,625,0,26250
+AVIA-INV-3803,14-11-2026,14-12-2026,AED,avialto.freight@yopmail.com,SIN,Coastal Pharma Supplies,1009395300922,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,DOH,Evergreen Markets,Dangerous Goods Handling,13,450,0,5850

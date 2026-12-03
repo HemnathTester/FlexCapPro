@@ -1,0 +1,2 @@
+uploaded template: invoice-template/pdf/09_Rent_Invoice_Property.pdf
+generated invoice: INV-HF29-MWYXGO0M

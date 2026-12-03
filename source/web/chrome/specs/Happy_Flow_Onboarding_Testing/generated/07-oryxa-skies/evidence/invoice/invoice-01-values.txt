@@ -1,0 +1,12 @@
+{
+  "number": "INV-HF07-MWYX7XYH",
+  "invoiceDate": "2026-11-27",
+  "dueDate": "2026-12-27",
+  "origin": "Nairobi (NBO)",
+  "destination": "Singapore (SIN)",
+  "item": "Charter flight service",
+  "rate": "51",
+  "qty": "5",
+  "vat": "5",
+  "expectedTotal": "267.75"
+}

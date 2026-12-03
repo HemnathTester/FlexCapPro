@@ -1,0 +1,12 @@
+{
+  "number": "INV-HF24-MWYXETGL",
+  "invoiceDate": "2026-11-27",
+  "dueDate": "2026-12-27",
+  "origin": "Doha (DOH)",
+  "destination": "London (LHR)",
+  "item": "Ground handling fee",
+  "rate": "105",
+  "qty": "5",
+  "vat": "5",
+  "expectedTotal": "551.25"
+}

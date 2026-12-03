@@ -1,0 +1,122 @@
+https://uat.freightpay.flexcappro.com/airlines/dashboard
+
+--- controls
+BUTTON | button |  |  |  |  | AED(درهم) | 
+BUTTON | button |  |  |  |  |  | 
+BUTTON | button |  |  |  |  | Last 7 Days | 
+
+--- aria
+- complementary:
+  - img "logo"
+  - navigation:
+    - list:
+      - listitem:
+        - link "Dashboard Dashboard":
+          - /url: /airlines/dashboard
+          - img "Dashboard"
+          - text: Dashboard
+        - list:
+          - listitem:
+            - link "Invoice Distribution":
+              - /url: /airlines/dashboard#invoiceDistribution
+          - listitem:
+            - link "Top 3 Buyer":
+              - /url: /airlines/dashboard#top3Buyers
+          - listitem:
+            - link "Reject/Withdrawn":
+              - /url: /airlines/dashboard#rejectOrWithdrawnStake
+          - listitem:
+            - link "Invoice Aging":
+              - /url: /airlines/dashboard#invoiceAgingByDays
+          - listitem:
+            - link "Invoice Settled":
+              - /url: /airlines/dashboard#invoiceSettled
+          - listitem:
+            - link "Invoice Pending":
+              - /url: /airlines/dashboard#invoicePending
+          - listitem:
+            - link "Credit Review":
+              - /url: /airlines/dashboard#creditReview
+          - listitem:
+            - link "Payment Due":
+              - /url: /airlines/dashboard#paymentDue
+      - listitem:
+        - link "Buyers Buyers":
+          - /url: /airlines/clients
+          - img "Buyers"
+          - text: Buyers
+      - listitem:
+        - link "Invoice Invoice":
+          - /url: /airlines/invoice
+          - img "Invoice"
+          - text: Invoice
+      - listitem:
+        - link "Reports Reports":
+          - /url: /airlines/analytics
+          - img "Reports"
+          - text: Reports
+      - listitem:
+        - link "Admin Admin":
+          - /url: /airlines/admin
+          - img "Admin"
+          - text: Admin
+      - listitem:
+        - link "Help Help":
+          - /url: /help
+          - img "Help"
+          - text: Help
+      - listitem:
+        - link "Entity Entity":
+          - /url: /entity
+          - img "Entity"
+          - text: Entity
+  - img "Entity"
+  - paragraph: Change Entity
+  - text: Aerolune Cargo FZE Dubai
+  - img "User"
+  - text: Aerolune Cargo FZE
+  - img "logo"
+- navigation:
+  - img "Toggle Sidebar"
+  - text: Dashboard
+  - button "AED(درهم)":
+    - img
+    - text: AED(درهم)
+  - img "notification"
+- paragraph:
+  - text: Today’s Activity
+  - img
+- heading "Settled Amount" [level=5]
+- img
+- heading "0" [level=4]
+- heading "Invoice Raised" [level=5]
+- img
+- heading "0" [level=4]
+- img
+- heading "Invoice Withdrawn" [level=5]
+- img
+- heading "0" [level=4]
+- img
+- heading "Invoice Rejected" [level=5]
+- img
+- heading "0" [level=4]
+- img
+- heading "Credit Note" [level=5]
+- img
+- heading "0" [level=4]
+- img
+- text: 
+- paragraph: Pending Amount till Date
+- separator
+- paragraph: Total
+- img
+- text: "0"
+- paragraph: Within Threshold
+- img
+- text: "0"
+- paragraph: After Threshold
+- img
+- text: 0 Dashboard Overview
+- button "Show or hide dashboard sections"
+- text: (To view the detailed dashboard, click this icon)
+- button "Last 7 Days "

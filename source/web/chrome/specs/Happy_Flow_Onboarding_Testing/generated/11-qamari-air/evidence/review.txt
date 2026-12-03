@@ -1,0 +1,144 @@
+Log out
+Hi Qamari Air Fze!
+Welcome to AmpliFi! Let's get started.
+
+To help you get started quickly, we've prepared a simple onboarding guide.
+Let’s walk you through the key steps to set up your account and start invoicing
+your buyers
+
+Business Details
+Stakeholder Details
+Authorized Signatory Details
+Bank Account Details
+Account Admin
+Invoice File
+Compliance
+100%
+Review & Submit
+Review & Submit Your Onboarding
+Business Information
+✎ Edit
+BUSINESS LEGAL NAME
+Qamari Air FZE
+COMMERCIAL LICENSE NUMBER
+DXB-CL-735103
+TRN NUMBER
+100348290418041
+ADDRESS LINE 1
+Office 177, Cargo Village Block, Dubai CommerCity
+ADDRESS LINE 2
+Free Zone Unit 011
+CITY
+Dubai
+ZIP CODE
+014147
+COUNTRY
+United Arab Emirates
+MOBILE NUMBER
++971 524625821
+BUSINESS LOGO
+logo.png
+VAT REGISTRATION
+VAT-AE-5771579
+WEBSITE ADDRESS
+www.qamariair.ae
+ESTABLISHMENT TYPE
+FZE
+YEARS IN BUSINESS
+11
+NATURE OF BUSINESS
+Ground Handling Services
+ANNUAL VOL
+2135000 AED
+EXPECTED TRANSACTIONS
+177000
+AVERAGE TRANS VOLUME
+24900
+MAX DAILY VOLUME
+41500
+HIGHEST SINGLE TRANS VALUE
+104000
+NUMBER OF OUTLETS
+4
+NUMBER OF EMPLOYEES
+111
+Commercial License
+✎ Edit
+PDF
+Commercial_License_Proof.pdf
+ID: DXB-CL-735103
+Articles of Association
+✎ Edit
+PDF
+Articles_of_Association.pdf
+Articles Document
+Stakeholder Details
+✎ Edit
+NAME	DOB	NATIONALITY	RESIDENCY	SHARE %	ID DOCUMENT	ACTIONS
+Arjun Al Mansoori	1978-12-07	Lebanese	United Arab Emirates	100%	
+Passport: P4846641
+Emirates_ID.pdf
+	
+Bank Account Details
+✎ Edit
+Qamari Air FZE - 1005858087109
+IBAN: AE120240001005858087109 | DUBAI ISLAMIC BANK (DUIBAEAD)
+Branch: Al Barsha Branch, Dubai
+Currency: AED | Settlement: AED
+PRIMARY
+Bank Letter
+Authorized Signatory
+✎ Edit
+SIGNATORY NAME
+Priya Al Hashimi
+DESIGNATION
+Managing Director
+EMAIL ADDRESS
+qamari.sign@yopmail.com
+DATE OF BIRTH
+1992-08-24
+NATIONALITY
+Emirati
+RESIDENCY
+United Arab Emirates
+ID TYPE
+Emirates ID
+ID NUMBER
+784199212520631
+Account Admin
+✎ Edit
+ADMIN NAME
+Saeed Menon
+CONTACT NUMBER
++971 585621101
+EMAIL ADDRESS
+qamari.air@yopmail.com
+EMIRATES ID NUMBER
+784198634607315
+EMIRATES ID COPY
+Emirates_ID.pdf
+Invoice Templates
+✎ Edit
+PDF
+03_Simplified_Tax_Invoice_Retail.pdf
+PDF Invoice Template
+CSV
+invoice-template.csv
+CSV Invoice Template
+Terms & Conditions
+
+Please review our Terms & Conditions and Privacy Policy before submitting.
+
+I confirm that I have read and accept the Terms & Conditions and Privacy Policy
+
+Compliance Declarations
+✎ Edit
+Politically Exposed Person (PEP)?
+No
+Dealings with Sanctioned Country?
+No
+Owned by resident of Sanctioned Country?
+No
+By clicking "Submit Onboarding", you confirm that all provided information is accurate and you agree to our platform's operating procedures.
+Submit Onboarding
+Previous Step

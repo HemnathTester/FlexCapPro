@@ -1,0 +1,12 @@
+{
+  "number": "INV-HF29-MWYXGO0M",
+  "invoiceDate": "2026-11-27",
+  "dueDate": "2026-12-27",
+  "origin": "Sharjah (SHJ)",
+  "destination": "London (LHR)",
+  "item": "Cold chain cargo service",
+  "rate": "54",
+  "qty": "4",
+  "vat": "5",
+  "expectedTotal": "226.80"
+}

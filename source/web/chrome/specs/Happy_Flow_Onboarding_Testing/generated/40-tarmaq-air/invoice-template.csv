@@ -1,0 +1,4 @@
+Invoice Number,Invoice Date,Payment Due Date,Currency,Supplier Email ID,Port Of Origin,Shipper,Bank Account Number,Buyer Name,Buyer Unique ID,Buyer Email ID,Final Destination,Consignee,Item Name,Quantity,Rate Per Unit,Supplier VAT,Amount
+TARM-INV-4001,16-11-2026,16-12-2026,AED,tarmaq.air@yopmail.com,FRA,Coastal Pharma Supplies,1009657316760,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,NBO,Lakeside Wholesale,Cargo Insurance,5,150,0,750
+TARM-INV-4002,16-11-2026,16-12-2026,AED,tarmaq.air@yopmail.com,CDG,Gulf Star Trading,1009657316760,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,SYD,Granite Industrial Co,Security Screening Fee,16,475,0,7600
+TARM-INV-4003,16-11-2026,16-12-2026,AED,tarmaq.air@yopmail.com,HKG,Desert Rose Exports,1009657316760,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,ORD,Northwind Imports,Ground Handling Fee,27,300,0,8100

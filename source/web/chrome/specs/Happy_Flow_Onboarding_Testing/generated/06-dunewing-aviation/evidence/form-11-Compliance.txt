@@ -1,0 +1,8 @@
+button type=submit "Log out"
+input fcn=pepDeclaration type=radio val="on"
+input fcn=pepDeclaration type=radio val="on"
+input fcn=sanctionA type=radio val="on"
+input fcn=sanctionA type=radio val="on"
+input fcn=sanctionB type=radio val="on"
+input fcn=sanctionB type=radio val="on"
+button type=button "Save and Proceed"

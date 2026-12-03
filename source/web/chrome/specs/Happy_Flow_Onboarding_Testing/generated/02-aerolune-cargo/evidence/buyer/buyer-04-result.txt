@@ -1,0 +1,35 @@
+Message: ×
+Buyer Added Successfully
+
+Buyers page after:
+Dashboard
+Buyers
+Add Buyer
+Invoice
+Reports
+Admin
+Help
+Entity
+
+Change Entity
+
+Aerolune Cargo FZE Dubai
+Aerolune Cargo FZE
+Buyers
+AED(درهم)
+1
+Total Buyers
+1
+Healthy Buyers
+0
+Need Attention
+0
+Critical Issues
+0
+Click here to know the Status Criteria Reference
+	Buyer	Total Invoices	Paid	Paid %	Pending	Overdue	Rejected	Health	Actions
+
+	Vergo Logistics	0	0	0%	0	0	0	
+NO DATA
+	
+Add Buyer

@@ -1,0 +1,7 @@
+BUTTON | button |  |  | AED(درهم) | 
+INPUT | text |  | Search Buyers |  | 
+BUTTON | submit |  |  | Add Buyer | 
+BUTTON | submit |  |  |  | 
+INPUT | text | name | Name* | vergo rm | 
+INPUT | text | emailClient | Email Address* | vergo.rm@yopmail.com | 
+BUTTON | submit |  |  | Add Buyer | 

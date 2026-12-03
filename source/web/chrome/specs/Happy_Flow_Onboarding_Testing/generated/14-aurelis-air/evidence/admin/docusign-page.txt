@@ -1,0 +1,163 @@
+Home
+Onboarding Management
+Onboarding Summary
+Supplier Management
+Buyer Management
+Admin management
+Recon & Settlement
+Template Mapper
+BO Super Admin
+super admin
+Home
+Onboarding Management
+Onboarding Summary
+Aurelis Air LLC
+Supplier Details
+KYC Verification
+Verified
+
+Finance Verification
+Verified
+
+PSP Verification
+Not-started
+
+Supplier Creation
+Not-started
+
+More Details
+Business Details
+BUSINESS NAME
+Aurelis Air LLC
+CITY
+Dubai
+COMMERCIAL LICENSE NUMBER
+****9222
+COUNTRY
+United Arab Emirates
+TRN NUMBER
+****0234
+MOBILE NUMBER
+****1954
+ADDRESS LINE 1
+Office 198, Gate Avenue, Deira
+ADDRESS LINE 2
+Near Mall of the Emirates
+ZIP CODE
+015278
+VAT REGISTRATION NUMBER
+****5646
+WEBSITE ADDRESS
+www.aurelisair.ae
+ESTABLISHMENT TYPE
+LLC
+NATURE OF BUSINESS
+Air Freight Forwarding
+YEARS IN BUSINESS
+20
+VOLUME CURRENCY
+N/A
+ANNUAL PROJECTED VOLUME
+2390000
+EXPECTED MONTHLY TRANSACTION VOLUME
+198000
+AVERAGE TRANSACTION VALUE
+27600
+MAXIMUM DAILY VOLUME
+46000
+HIGHEST SINGLE TRANSACTION VALUE
+116000
+NUMBER OF ENTITIES
+3
+NUMBER OF EMPLOYEES
+138
+COMMERCIAL LICENSE EXPIRY DATE
+COMMERCIAL LICENSE STATUS
+APPROVED
+ARTICLES OF ASSOCIATION STATUS
+APPROVED
+BANK LETTER STATUS (AED)
+APPROVED
+THRESHOLD DAYS
+10
+Relationship Manager
+Manager Name
+kishorew
+Department
+Relationship Manager
+Email
+kishore.sg@prodian.co.in
+Uploaded Documents
+Articles of Association
+Commercial License Proof
+Invoice PDF Template
+Invoice CSV Template
+DocuSign Tracker
+Flexcap Pro Agreement
+ Download
+Mail Initiated
+Sent
+Nov 26, 2026 03:25 PM
+Supplier Signed
+Signed
+FCP Signed
+Signed
+Completed
+Completed
+Acquirer Agreement
+ Download
+Mail Initiated
+Sent
+Nov 26, 2026 03:25 PM
+Supplier Signed
+Signed
+Completed
+Completed
+Account Details
+Account Number 	Account Name 	Bank Name 	Swift Code 	IBAN Number 	Account Currency 	Primary Account 	Bank Letter 	Merchant ID 	PSP Status 	Comments 
+****0866	A*** A*** L***	MASHREQ BANK	N/A	AE44****0866	AED	Yes	
+	N/A	NOT_STARTED	N/A
+Add Account
+Stake Holders
+Name	Date of Birth	Nationality	Residency	Share Percentage	ID Type	ID Number	Expiry Date *	ID Copy	Verification Status
+Victor Al Nuaimi	****-**-16	Egyptian	United Arab Emirates	100%	Passport	****6634	
+	
+	
+APPROVED
+Authorized Signatory Details
+Name	Designation	Email	DOB	Nationality	Residency	ID Type	ID Number
+Elena Al Zaabi	Finance Director	a***@yopmail.com	****-**-18	Emirati	United Arab Emirates	9	****2620
+Account Admin Details
+Admin Name	Contact Number	Email Address	Emirates ID Number	Emirates ID Copy	Emirates ID Expiry Date *	Verification Status
+Fatma Fernandes	545708674	aurelis.air@yopmail.com	****2942	
+	
+	
+N/A
+Commission Details
+Flex Cap Margin (%):
+Interchange Fee (%):
+Scheme Fee (%):
+Acquirer Fee (%):
+PSP Fee (%):
+MDR (%):*
+Remarks
+Compliance
+
+Are any of the beneficial owners Politically Exposed Persons (PEP)?
+
+NO
+Sanctions Declaration
+A.
+
+Is the entity, any of its subsidiaries, any of its directors, or officers, or any of its beneficial owners: (A) a person that is the target or subject of any Sanctions; (B) located, organized, or resident in a country or territory that is the target or subject of any Sanctions?
+
+NO
+B.
+
+Is the entity, any of its subsidiaries, any of its directors or officers, or any of its beneficial owners, involved in any business or activity with any person or in any country or territory that is the target or subject of any Sanctions?
+
+NO
+Please enter remarks (minimum 10 characters) to enable Resubmission/Reject.
+Send to Acquirer
+Resubmission
+Reject

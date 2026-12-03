@@ -1,0 +1,12 @@
+{
+  "number": "INV-HF12-MWYX9TSX",
+  "invoiceDate": "2026-11-27",
+  "dueDate": "2026-12-27",
+  "origin": "Doha (DOH)",
+  "destination": "Mumbai (BOM)",
+  "item": "Charter flight service",
+  "rate": "132",
+  "qty": "5",
+  "vat": "5",
+  "expectedTotal": "693.00"
+}

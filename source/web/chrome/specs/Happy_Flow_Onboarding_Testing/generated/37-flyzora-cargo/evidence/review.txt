@@ -1,0 +1,144 @@
+Log out
+Hi Flyzora Cargo Fze!
+Welcome to AmpliFi! Let's get started.
+
+To help you get started quickly, we've prepared a simple onboarding guide.
+Let’s walk you through the key steps to set up your account and start invoicing
+your buyers
+
+Business Details
+Stakeholder Details
+Authorized Signatory Details
+Bank Account Details
+Account Admin
+Invoice File
+Compliance
+100%
+Review & Submit
+Review & Submit Your Onboarding
+Business Information
+✎ Edit
+BUSINESS LEGAL NAME
+Flyzora Cargo FZE
+COMMERCIAL LICENSE NUMBER
+DXB-CL-770801
+TRN NUMBER
+100348480497047
+ADDRESS LINE 1
+Office 359, Falcon Business Centre, Dubai Airport Free Zone
+ADDRESS LINE 2
+Free Zone Unit 037
+CITY
+Dubai
+ZIP CODE
+023949
+COUNTRY
+United Arab Emirates
+MOBILE NUMBER
++971 554832307
+BUSINESS LOGO
+logo.png
+VAT REGISTRATION
+VAT-AE-6413493
+WEBSITE ADDRESS
+www.flyzoracargo.ae
+ESTABLISHMENT TYPE
+FZE
+YEARS IN BUSINESS
+17
+NATURE OF BUSINESS
+Aviation Fuel Logistics
+ANNUAL VOL
+4345000 AED
+EXPECTED TRANSACTIONS
+359000
+AVERAGE TRANS VOLUME
+48300
+MAX DAILY VOLUME
+80500
+HIGHEST SINGLE TRANS VALUE
+208000
+NUMBER OF OUTLETS
+2
+NUMBER OF EMPLOYEES
+345
+Commercial License
+✎ Edit
+PDF
+Commercial_License_Proof.pdf
+ID: DXB-CL-770801
+Articles of Association
+✎ Edit
+PDF
+Articles_of_Association.pdf
+Articles Document
+Stakeholder Details
+✎ Edit
+NAME	DOB	NATIONALITY	RESIDENCY	SHARE %	ID DOCUMENT	ACTIONS
+Omar Al Ketbi	1981-02-04	Jordanian	United Arab Emirates	100%	
+Passport: P4933247
+Emirates_ID.pdf
+	
+Bank Account Details
+✎ Edit
+Flyzora Cargo FZE - 1009264293003
+IBAN: AE230260001009264293003 | Emirates NBD Bank (EBILAEAD)
+Branch: Deira Main Branch, Dubai
+Currency: AED | Settlement: AED
+PRIMARY
+Bank Letter
+Authorized Signatory
+✎ Edit
+SIGNATORY NAME
+Layla Fernandes
+DESIGNATION
+General Manager
+EMAIL ADDRESS
+flyzora.sign@yopmail.com
+DATE OF BIRTH
+1982-06-17
+NATIONALITY
+Emirati
+RESIDENCY
+United Arab Emirates
+ID TYPE
+Emirates ID
+ID NUMBER
+784198213751211
+Account Admin
+✎ Edit
+ADMIN NAME
+Khalid Haddad
+CONTACT NUMBER
++971 525780067
+EMAIL ADDRESS
+flyzora.cargo@yopmail.com
+EMIRATES ID NUMBER
+784199236042778
+EMIRATES ID COPY
+Emirates_ID.pdf
+Invoice Templates
+✎ Edit
+PDF
+37_Air_Freight_Invoice_Violet_Header.pdf
+PDF Invoice Template
+CSV
+invoice-template.csv
+CSV Invoice Template
+Terms & Conditions
+
+Please review our Terms & Conditions and Privacy Policy before submitting.
+
+I confirm that I have read and accept the Terms & Conditions and Privacy Policy
+
+Compliance Declarations
+✎ Edit
+Politically Exposed Person (PEP)?
+No
+Dealings with Sanctioned Country?
+No
+Owned by resident of Sanctioned Country?
+No
+By clicking "Submit Onboarding", you confirm that all provided information is accurate and you agree to our platform's operating procedures.
+Submit Onboarding
+Previous Step

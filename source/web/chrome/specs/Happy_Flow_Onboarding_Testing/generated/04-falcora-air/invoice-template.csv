@@ -1,0 +1,4 @@
+Invoice Number,Invoice Date,Payment Due Date,Currency,Supplier Email ID,Port Of Origin,Shipper,Bank Account Number,Buyer Name,Buyer Unique ID,Buyer Email ID,Final Destination,Consignee,Item Name,Quantity,Rate Per Unit,Supplier VAT,Amount
+FALC-INV-0401,04-11-2026,04-12-2026,AED,falcora.air@yopmail.com,FRA,Creek Side Industries,1004941031676,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,NBO,Lakeside Wholesale,Cargo Insurance,33,350,0,11550
+FALC-INV-0402,04-11-2026,04-12-2026,AED,falcora.air@yopmail.com,CDG,Oasis Fresh Foods,1004941031676,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,SYD,Granite Industrial Co,Security Screening Fee,44,175,0,7700
+FALC-INV-0403,04-11-2026,04-12-2026,AED,falcora.air@yopmail.com,HKG,Al Noor Electronics,1004941031676,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,ORD,Northwind Imports,Ground Handling Fee,15,500,0,7500

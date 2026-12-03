@@ -1,0 +1,4702 @@
+[
+  {
+    "no": 1,
+    "id": "HF-01",
+    "shortName": "Skyvara Air",
+    "legalName": "Skyvara Air LLC",
+    "folder": "01-skyvara-air",
+    "email": "skyvara.air@yopmail.com",
+    "password": "Test123@",
+    "mobile": "503145127",
+    "brand": {
+      "primary": "#0B3C6D",
+      "accent": "#F2A900",
+      "emblem": "wing"
+    },
+    "business": {
+      "commercialLicenseNumber": "DXB-CL-721373",
+      "businessTrn": "100348217310731",
+      "vatRegistrationNumber": "VAT-AE-5524689",
+      "address1": "Office 107, Sky Tower, Al Garhoud",
+      "address2": "Near Dubai International Airport",
+      "city": "Dubai",
+      "zipCode": "010377",
+      "mobileNumber": "554238711",
+      "websiteAddress": "www.skyvaraair.ae",
+      "yearsInBusiness": "5",
+      "natureOfBusiness": "Air Cargo and Freight Services",
+      "annualProjectedVolume": "1285000",
+      "expectedMonthlyTransVolume": "107000",
+      "averageTransVolume": "15900",
+      "maxDailyVolume": "26500",
+      "highestSingleTransactionValue": "64000",
+      "numberOfOutlets": "2",
+      "numberOfEmployees": "21"
+    },
+    "stakeholder": {
+      "name": "Omar Al Mansoori",
+      "dateOfBirth": "1973-02-04",
+      "nationality": "Emirati",
+      "residency": "United Arab Emirates",
+      "sharePercentage": "100",
+      "idType": "Passport",
+      "idNumber": "P4813331"
+    },
+    "signatory": {
+      "name": "Layla Al Hashimi",
+      "designation": "Managing Director",
+      "email": "skyvara.sign@yopmail.com",
+      "dateOfBirth": "1970-06-08",
+      "nationality": "Emirati",
+      "residency": "United Arab Emirates",
+      "idType": "Emirates ID",
+      "idNumber": "784197012047334"
+    },
+    "bank": {
+      "bankMatch": "Emirates NBD",
+      "iban": "AE430260001004548007919",
+      "accountNumber": "1004548007919",
+      "accountName": "Skyvara Air LLC",
+      "bankBranch": "Deira Main Branch",
+      "bankEmirate": "Dubai",
+      "currency": "AED"
+    },
+    "admin": {
+      "adminName": "Khalid Al Mansoori",
+      "adminContactNumber": "525329191",
+      "adminEmailAddress": "skyvara.admin@yopmail.com",
+      "adminCivilId": "784197634055210"
+    },
+    "invoice": {
+      "templatePdf": "01_Hotel_Tax_Invoice_Dubai_Marina.pdf",
+      "date": "01-11-2026",
+      "dueDate": "01-12-2026",
+      "currency": "AED",
+      "supplierVat": 0,
+      "buyer": {
+        "name": "MILTON BUYERS",
+        "uniqueId": "PDAMB63626",
+        "email": "miltonbuyers@yopmail.com"
+      },
+      "lines": [
+        {
+          "invoiceNumber": "SKYV-INV-0101",
+          "item": "Air Freight Charges",
+          "qty": 12,
+          "rate": 575,
+          "amount": 6900,
+          "origin": "DXB",
+          "destination": "BOM",
+          "shipper": "Gulf Star Trading",
+          "consignee": "Northwind Imports"
+        },
+        {
+          "invoiceNumber": "SKYV-INV-0102",
+          "item": "Aircraft Charter Fee",
+          "qty": 23,
+          "rate": 400,
+          "amount": 9200,
+          "origin": "DWC",
+          "destination": "FRA",
+          "shipper": "Desert Rose Exports",
+          "consignee": "Harbor Point Retail"
+        },
+        {
+          "invoiceNumber": "SKYV-INV-0103",
+          "item": "Pallet Build-up Charges",
+          "qty": 34,
+          "rate": 225,
+          "amount": 7650,
+          "origin": "LHR",
+          "destination": "CDG",
+          "shipper": "Marina Global Goods",
+          "consignee": "Bluefield Distribution"
+        }
+      ]
+    },
+    "compliance": "No"
+  },
+  {
+    "no": 2,
+    "id": "HF-02",
+    "shortName": "Aerolune Cargo",
+    "legalName": "Aerolune Cargo FZE",
+    "folder": "02-aerolune-cargo",
+    "email": "aerolune.cargo@yopmail.com",
+    "password": "Test123@",
+    "mobile": "523190254",
+    "brand": {
+      "primary": "#1F2A44",
+      "accent": "#7FB3D5",
+      "emblem": "crescent"
+    },
+    "business": {
+      "commercialLicenseNumber": "DXB-CL-722746",
+      "businessTrn": "100348224621462",
+      "vatRegistrationNumber": "VAT-AE-5549378",
+      "address1": "Office 114, Runway Plaza, Jebel Ali Free Zone",
+      "address2": "Free Zone Unit 002",
+      "city": "Dubai",
+      "zipCode": "010754",
+      "mobileNumber": "564277422",
+      "websiteAddress": "www.aerolunecargo.ae",
+      "yearsInBusiness": "8",
+      "natureOfBusiness": "Charter Flight Operations",
+      "annualProjectedVolume": "1370000",
+      "expectedMonthlyTransVolume": "114000",
+      "averageTransVolume": "16800",
+      "maxDailyVolume": "28000",
+      "highestSingleTransactionValue": "68000",
+      "numberOfOutlets": "3",
+      "numberOfEmployees": "30"
+    },
+    "stakeholder": {
+      "name": "Rashid Rahman",
+      "dateOfBirth": "1976-03-07",
+      "nationality": "Indian",
+      "residency": "United Arab Emirates",
+      "sharePercentage": "100",
+      "idType": "Passport",
+      "idNumber": "P4816662"
+    },
+    "signatory": {
+      "name": "Mariam Al Shamsi",
+      "designation": "General Manager",
+      "email": "aerolune.sign@yopmail.com",
+      "dateOfBirth": "1975-11-15",
+      "nationality": "Emirati",
+      "residency": "United Arab Emirates",
+      "idType": "Emirates ID",
+      "idNumber": "784197512094661"
+    },
+    "bank": {
+      "bankMatch": "Mashreq",
+      "iban": "AE830330001004679015838",
+      "accountNumber": "1004679015838",
+      "accountName": "Aerolune Cargo FZE",
+      "bankBranch": "Al Garhoud Branch",
+      "bankEmirate": "Dubai",
+      "currency": "AED"
+    },
+    "admin": {
+      "adminName": "Noura Al Hashimi",
+      "adminContactNumber": "545358382",
+      "adminEmailAddress": "aerolune.admin@yopmail.com",
+      "adminCivilId": "784197734110428"
+    },
+    "invoice": {
+      "templatePdf": "02_Free_Zone_JAFZA_Goods_Tax_Invoice.pdf",
+      "date": "02-11-2026",
+      "dueDate": "02-12-2026",
+      "currency": "AED",
+      "supplierVat": 0,
+      "buyer": {
+        "name": "MILTON BUYERS",
+        "uniqueId": "PDAMB63626",
+        "email": "miltonbuyers@yopmail.com"
+      },
+      "lines": [
+        {
+          "invoiceNumber": "AERO-INV-0201",
+          "item": "Ground Handling Fee",
+          "qty": 19,
+          "rate": 500,
+          "amount": 9500,
+          "origin": "LHR",
+          "destination": "HKG",
+          "shipper": "Desert Rose Exports",
+          "consignee": "Bluefield Distribution"
+        },
+        {
+          "invoiceNumber": "AERO-INV-0202",
+          "item": "Customs Clearance Fee",
+          "qty": 30,
+          "rate": 325,
+          "amount": 9750,
+          "origin": "JFK",
+          "destination": "IST",
+          "shipper": "Marina Global Goods",
+          "consignee": "Summit Medical Stores"
+        },
+        {
+          "invoiceNumber": "AERO-INV-0203",
+          "item": "Dangerous Goods Handling",
+          "qty": 41,
+          "rate": 150,
+          "amount": 6150,
+          "origin": "SIN",
+          "destination": "DOH",
+          "shipper": "Creek Side Industries",
+          "consignee": "Evergreen Markets"
+        }
+      ]
+    },
+    "compliance": "No"
+  },
+  {
+    "no": 3,
+    "id": "HF-03",
+    "shortName": "Zephyra Wings",
+    "legalName": "Zephyra Wings LLC",
+    "folder": "03-zephyra-wings",
+    "email": "zephyra.wings@yopmail.com",
+    "password": "Test123@",
+    "mobile": "543235381",
+    "brand": {
+      "primary": "#006D77",
+      "accent": "#E29578",
+      "emblem": "swoosh"
+    },
+    "business": {
+      "commercialLicenseNumber": "DXB-CL-724119",
+      "businessTrn": "100348231932193",
+      "vatRegistrationNumber": "VAT-AE-5574067",
+      "address1": "Office 121, Cargo Village Block, Al Quoz Industrial Area 3",
+      "address2": "Near Deira City Centre",
+      "city": "Dubai",
+      "zipCode": "011131",
+      "mobileNumber": "584316133",
+      "websiteAddress": "www.zephyrawings.ae",
+      "yearsInBusiness": "11",
+      "natureOfBusiness": "Ground Handling Services",
+      "annualProjectedVolume": "1455000",
+      "expectedMonthlyTransVolume": "121000",
+      "averageTransVolume": "17700",
+      "maxDailyVolume": "29500",
+      "highestSingleTransactionValue": "72000",
+      "numberOfOutlets": "4",
+      "numberOfEmployees": "39"
+    },
+    "stakeholder": {
+      "name": "Khalid Bin Sulayem",
+      "dateOfBirth": "1979-04-10",
+      "nationality": "Lebanese",
+      "residency": "United Arab Emirates",
+      "sharePercentage": "100",
+      "idType": "Passport",
+      "idNumber": "P4819993"
+    },
+    "signatory": {
+      "name": "Noura Iyer",
+      "designation": "Chief Executive Officer",
+      "email": "zephyra.sign@yopmail.com",
+      "dateOfBirth": "1980-04-22",
+      "nationality": "Emirati",
+      "residency": "United Arab Emirates",
+      "idType": "Emirates ID",
+      "idNumber": "784198012141994"
+    },
+    "bank": {
+      "bankMatch": "First Abu Dhabi",
+      "iban": "AE540350001004810023757",
+      "accountNumber": "1004810023757",
+      "accountName": "Zephyra Wings LLC",
+      "bankBranch": "Sheikh Zayed Road Branch",
+      "bankEmirate": "Dubai",
+      "currency": "AED"
+    },
+    "admin": {
+      "adminName": "Yousef Rahman",
+      "adminContactNumber": "555387573",
+      "adminEmailAddress": "zephyra.admin@yopmail.com",
+      "adminCivilId": "784197834165637"
+    },
+    "invoice": {
+      "templatePdf": "03_Export_Zero_Rated_Tax_Invoice.pdf",
+      "date": "03-11-2026",
+      "dueDate": "03-12-2026",
+      "currency": "AED",
+      "supplierVat": 0,
+      "buyer": {
+        "name": "MILTON BUYERS",
+        "uniqueId": "PDAMB63626",
+        "email": "miltonbuyers@yopmail.com"
+      },
+      "lines": [
+        {
+          "invoiceNumber": "ZEPH-INV-0301",
+          "item": "Fuel Surcharge",
+          "qty": 26,
+          "rate": 425,
+          "amount": 11050,
+          "origin": "SIN",
+          "destination": "JED",
+          "shipper": "Marina Global Goods",
+          "consignee": "Evergreen Markets"
+        },
+        {
+          "invoiceNumber": "ZEPH-INV-0302",
+          "item": "Cold Chain Storage",
+          "qty": 37,
+          "rate": 250,
+          "amount": 9250,
+          "origin": "BOM",
+          "destination": "KHI",
+          "shipper": "Creek Side Industries",
+          "consignee": "Crescent Auto Parts"
+        },
+        {
+          "invoiceNumber": "ZEPH-INV-0303",
+          "item": "Air Freight Charges",
+          "qty": 8,
+          "rate": 575,
+          "amount": 4600,
+          "origin": "FRA",
+          "destination": "CAI",
+          "shipper": "Oasis Fresh Foods",
+          "consignee": "Lakeside Wholesale"
+        }
+      ]
+    },
+    "compliance": "No"
+  },
+  {
+    "no": 4,
+    "id": "HF-04",
+    "shortName": "Falcora Air",
+    "legalName": "Falcora Air LLC",
+    "folder": "04-falcora-air",
+    "email": "falcora.air@yopmail.com",
+    "password": "Test123@",
+    "mobile": "553280508",
+    "brand": {
+      "primary": "#5B2333",
+      "accent": "#D4A373",
+      "emblem": "tail"
+    },
+    "business": {
+      "commercialLicenseNumber": "DXB-CL-725492",
+      "businessTrn": "100348239242924",
+      "vatRegistrationNumber": "VAT-AE-5598756",
+      "address1": "Office 128, Aviation House, Business Bay",
+      "address2": "Near Mall of the Emirates",
+      "city": "Dubai",
+      "zipCode": "011508",
+      "mobileNumber": "504354844",
+      "websiteAddress": "www.falcoraair.ae",
+      "yearsInBusiness": "14",
+      "natureOfBusiness": "Aircraft Catering Supplies",
+      "annualProjectedVolume": "1540000",
+      "expectedMonthlyTransVolume": "128000",
+      "averageTransVolume": "18600",
+      "maxDailyVolume": "31000",
+      "highestSingleTransactionValue": "76000",
+      "numberOfOutlets": "1",
+      "numberOfEmployees": "48"
+    },
+    "stakeholder": {
+      "name": "Yousef Al Nuaimi",
+      "dateOfBirth": "1982-05-13",
+      "nationality": "British",
+      "residency": "United Arab Emirates",
+      "sharePercentage": "100",
+      "idType": "Passport",
+      "idNumber": "P4823324"
+    },
+    "signatory": {
+      "name": "Hessa Al Zaabi",
+      "designation": "Finance Director",
+      "email": "falcora.sign@yopmail.com",
+      "dateOfBirth": "1985-09-02",
+      "nationality": "Emirati",
+      "residency": "United Arab Emirates",
+      "idType": "Emirates ID",
+      "idNumber": "784198512189329"
+    },
+    "bank": {
+      "bankMatch": "Abu Dhabi Commercial",
+      "iban": "AE060300001004941031676",
+      "accountNumber": "1004941031676",
+      "accountName": "Falcora Air LLC",
+      "bankBranch": "Business Bay Branch",
+      "bankEmirate": "Dubai",
+      "currency": "AED"
+    },
+    "admin": {
+      "adminName": "Hessa Al Shamsi",
+      "adminContactNumber": "565416764",
+      "adminEmailAddress": "falcora.admin@yopmail.com",
+      "adminCivilId": "784197934220845"
+    },
+    "invoice": {
+      "templatePdf": "04_Consulting_Tax_Invoice_USD_with_AED_VAT.pdf",
+      "date": "04-11-2026",
+      "dueDate": "04-12-2026",
+      "currency": "AED",
+      "supplierVat": 0,
+      "buyer": {
+        "name": "MILTON BUYERS",
+        "uniqueId": "PDAMB63626",
+        "email": "miltonbuyers@yopmail.com"
+      },
+      "lines": [
+        {
+          "invoiceNumber": "FALC-INV-0401",
+          "item": "Cargo Insurance",
+          "qty": 33,
+          "rate": 350,
+          "amount": 11550,
+          "origin": "FRA",
+          "destination": "NBO",
+          "shipper": "Creek Side Industries",
+          "consignee": "Lakeside Wholesale"
+        },
+        {
+          "invoiceNumber": "FALC-INV-0402",
+          "item": "Security Screening Fee",
+          "qty": 44,
+          "rate": 175,
+          "amount": 7700,
+          "origin": "CDG",
+          "destination": "SYD",
+          "shipper": "Oasis Fresh Foods",
+          "consignee": "Granite Industrial Co"
+        },
+        {
+          "invoiceNumber": "FALC-INV-0403",
+          "item": "Ground Handling Fee",
+          "qty": 15,
+          "rate": 500,
+          "amount": 7500,
+          "origin": "HKG",
+          "destination": "ORD",
+          "shipper": "Al Noor Electronics",
+          "consignee": "Northwind Imports"
+        }
+      ]
+    },
+    "compliance": "No"
+  },
+  {
+    "no": 5,
+    "id": "HF-05",
+    "shortName": "Nimbara Jet",
+    "legalName": "Nimbara Jet FZE",
+    "folder": "05-nimbara-jet",
+    "email": "nimbara.jet@yopmail.com",
+    "password": "Test123@",
+    "mobile": "563325635",
+    "brand": {
+      "primary": "#283593",
+      "accent": "#90CAF9",
+      "emblem": "cloud"
+    },
+    "business": {
+      "commercialLicenseNumber": "DXB-CL-726865",
+      "businessTrn": "100348246553655",
+      "vatRegistrationNumber": "VAT-AE-5623445",
+      "address1": "Office 135, Falcon Business Centre, Dubai CommerCity",
+      "address2": "Free Zone Unit 005",
+      "city": "Dubai",
+      "zipCode": "011885",
+      "mobileNumber": "524393555",
+      "websiteAddress": "www.nimbarajet.ae",
+      "yearsInBusiness": "17",
+      "natureOfBusiness": "Aviation Fuel Logistics",
+      "annualProjectedVolume": "1625000",
+      "expectedMonthlyTransVolume": "135000",
+      "averageTransVolume": "19500",
+      "maxDailyVolume": "32500",
+      "highestSingleTransactionValue": "80000",
+      "numberOfOutlets": "2",
+      "numberOfEmployees": "57"
+    },
+    "stakeholder": {
+      "name": "Faisal Petrova",
+      "dateOfBirth": "1985-06-16",
+      "nationality": "Jordanian",
+      "residency": "United Arab Emirates",
+      "sharePercentage": "100",
+      "idType": "Passport",
+      "idNumber": "P4826655"
+    },
+    "signatory": {
+      "name": "Aisha Al Falasi",
+      "designation": "Operations Director",
+      "email": "nimbara.sign@yopmail.com",
+      "dateOfBirth": "1990-02-09",
+      "nationality": "Emirati",
+      "residency": "United Arab Emirates",
+      "idType": "Emirates ID",
+      "idNumber": "784199012236651"
+    },
+    "bank": {
+      "bankMatch": "Dubai Islamic",
+      "iban": "AE800240001005072039595",
+      "accountNumber": "1005072039595",
+      "accountName": "Nimbara Jet FZE",
+      "bankBranch": "Al Barsha Branch",
+      "bankEmirate": "Dubai",
+      "currency": "AED"
+    },
+    "admin": {
+      "adminName": "Faisal Bin Sulayem",
+      "adminContactNumber": "585445955",
+      "adminEmailAddress": "nimbara.admin@yopmail.com",
+      "adminCivilId": "784198034276059"
+    },
+    "invoice": {
+      "templatePdf": "05_Auto_Workshop_Tax_Invoice_Parts_Labour.pdf",
+      "date": "05-11-2026",
+      "dueDate": "05-12-2026",
+      "currency": "AED",
+      "supplierVat": 0,
+      "buyer": {
+        "name": "MILTON BUYERS",
+        "uniqueId": "PDAMB63626",
+        "email": "miltonbuyers@yopmail.com"
+      },
+      "lines": [
+        {
+          "invoiceNumber": "NIMB-INV-0501",
+          "item": "Terminal Handling Charges",
+          "qty": 40,
+          "rate": 275,
+          "amount": 11000,
+          "origin": "HKG",
+          "destination": "AMS",
+          "shipper": "Oasis Fresh Foods",
+          "consignee": "Northwind Imports"
+        },
+        {
+          "invoiceNumber": "NIMB-INV-0502",
+          "item": "Airway Bill Fee",
+          "qty": 11,
+          "rate": 600,
+          "amount": 6600,
+          "origin": "IST",
+          "destination": "DXB",
+          "shipper": "Al Noor Electronics",
+          "consignee": "Harbor Point Retail"
+        },
+        {
+          "invoiceNumber": "NIMB-INV-0503",
+          "item": "Fuel Surcharge",
+          "qty": 22,
+          "rate": 425,
+          "amount": 9350,
+          "origin": "DOH",
+          "destination": "DWC",
+          "shipper": "Silverline Textiles",
+          "consignee": "Bluefield Distribution"
+        }
+      ]
+    },
+    "compliance": "No"
+  },
+  {
+    "no": 6,
+    "id": "HF-06",
+    "shortName": "Dunewing Aviation",
+    "legalName": "Dunewing Aviation LLC",
+    "folder": "06-dunewing-aviation",
+    "email": "dunewing.aviation@yopmail.com",
+    "password": "Test123@",
+    "mobile": "583370762",
+    "brand": {
+      "primary": "#8D5524",
+      "accent": "#F4D35E",
+      "emblem": "dune"
+    },
+    "business": {
+      "commercialLicenseNumber": "DXB-CL-728238",
+      "businessTrn": "100348253864386",
+      "vatRegistrationNumber": "VAT-AE-5648134",
+      "address1": "Office 142, Gate Avenue, Bur Dubai",
+      "address2": "Near Dubai International Airport",
+      "city": "Dubai",
+      "zipCode": "012262",
+      "mobileNumber": "544432266",
+      "websiteAddress": "www.dunewingaviation.ae",
+      "yearsInBusiness": "20",
+      "natureOfBusiness": "Air Freight Forwarding",
+      "annualProjectedVolume": "1710000",
+      "expectedMonthlyTransVolume": "142000",
+      "averageTransVolume": "20400",
+      "maxDailyVolume": "34000",
+      "highestSingleTransactionValue": "84000",
+      "numberOfOutlets": "3",
+      "numberOfEmployees": "66"
+    },
+    "stakeholder": {
+      "name": "Hamdan Menon",
+      "dateOfBirth": "1988-07-19",
+      "nationality": "Egyptian",
+      "residency": "United Arab Emirates",
+      "sharePercentage": "100",
+      "idType": "Passport",
+      "idNumber": "P4829986"
+    },
+    "signatory": {
+      "name": "Salma Costa",
+      "designation": "Managing Director",
+      "email": "dunewing.sign@yopmail.com",
+      "dateOfBirth": "1967-07-16",
+      "nationality": "Emirati",
+      "residency": "United Arab Emirates",
+      "idType": "Emirates ID",
+      "idNumber": "784196712283983"
+    },
+    "bank": {
+      "bankMatch": "Commercial Bank of Dubai",
+      "iban": "AE290230001005203047514",
+      "accountNumber": "1005203047514",
+      "accountName": "Dunewing Aviation LLC",
+      "bankBranch": "Port Saeed Branch",
+      "bankEmirate": "Dubai",
+      "currency": "AED"
+    },
+    "admin": {
+      "adminName": "Aisha Iyer",
+      "adminContactNumber": "505475146",
+      "adminEmailAddress": "dunewing.admin@yopmail.com",
+      "adminCivilId": "784198134331267"
+    },
+    "invoice": {
+      "templatePdf": "06_Real_Estate_Brokerage_Commission_Invoice.pdf",
+      "date": "06-11-2026",
+      "dueDate": "06-12-2026",
+      "currency": "AED",
+      "supplierVat": 0,
+      "buyer": {
+        "name": "MILTON BUYERS",
+        "uniqueId": "PDAMB63626",
+        "email": "miltonbuyers@yopmail.com"
+      },
+      "lines": [
+        {
+          "invoiceNumber": "DUNE-INV-0601",
+          "item": "Aircraft Charter Fee",
+          "qty": 7,
+          "rate": 200,
+          "amount": 1400,
+          "origin": "DOH",
+          "destination": "LHR",
+          "shipper": "Al Noor Electronics",
+          "consignee": "Bluefield Distribution"
+        },
+        {
+          "invoiceNumber": "DUNE-INV-0602",
+          "item": "Pallet Build-up Charges",
+          "qty": 18,
+          "rate": 525,
+          "amount": 9450,
+          "origin": "JED",
+          "destination": "JFK",
+          "shipper": "Silverline Textiles",
+          "consignee": "Summit Medical Stores"
+        },
+        {
+          "invoiceNumber": "DUNE-INV-0603",
+          "item": "Cargo Insurance",
+          "qty": 29,
+          "rate": 350,
+          "amount": 10150,
+          "origin": "KHI",
+          "destination": "SIN",
+          "shipper": "Coastal Pharma Supplies",
+          "consignee": "Evergreen Markets"
+        }
+      ]
+    },
+    "compliance": "No"
+  },
+  {
+    "no": 7,
+    "id": "HF-07",
+    "shortName": "Oryxa Skies",
+    "legalName": "Oryxa Skies LLC",
+    "folder": "07-oryxa-skies",
+    "email": "oryxa.skies@yopmail.com",
+    "password": "Test123@",
+    "mobile": "503415889",
+    "brand": {
+      "primary": "#2E4600",
+      "accent": "#A2C523",
+      "emblem": "star"
+    },
+    "business": {
+      "commercialLicenseNumber": "DXB-CL-729611",
+      "businessTrn": "100348261175117",
+      "vatRegistrationNumber": "VAT-AE-5672823",
+      "address1": "Office 149, Terminal View Building, Port Saeed",
+      "address2": "Near Al Garhoud Bridge",
+      "city": "Dubai",
+      "zipCode": "012639",
+      "mobileNumber": "554470977",
+      "websiteAddress": "www.oryxaskies.ae",
+      "yearsInBusiness": "23",
+      "natureOfBusiness": "Aircraft Maintenance Services",
+      "annualProjectedVolume": "1795000",
+      "expectedMonthlyTransVolume": "149000",
+      "averageTransVolume": "21300",
+      "maxDailyVolume": "35500",
+      "highestSingleTransactionValue": "88000",
+      "numberOfOutlets": "4",
+      "numberOfEmployees": "75"
+    },
+    "stakeholder": {
+      "name": "Tariq Al Ketbi",
+      "dateOfBirth": "1991-08-22",
+      "nationality": "Pakistani",
+      "residency": "United Arab Emirates",
+      "sharePercentage": "100",
+      "idType": "Passport",
+      "idNumber": "P4833317"
+    },
+    "signatory": {
+      "name": "Reem Fernandes",
+      "designation": "General Manager",
+      "email": "oryxa.sign@yopmail.com",
+      "dateOfBirth": "1972-12-23",
+      "nationality": "Emirati",
+      "residency": "United Arab Emirates",
+      "idType": "Emirates ID",
+      "idNumber": "784197212331314"
+    },
+    "bank": {
+      "bankMatch": "Emirates NBD",
+      "iban": "AE720260001005334055433",
+      "accountNumber": "1005334055433",
+      "accountName": "Oryxa Skies LLC",
+      "bankBranch": "Deira Main Branch",
+      "bankEmirate": "Dubai",
+      "currency": "AED"
+    },
+    "admin": {
+      "adminName": "Hamdan Al Nuaimi",
+      "adminContactNumber": "525504337",
+      "adminEmailAddress": "oryxa.admin@yopmail.com",
+      "adminCivilId": "784198234386476"
+    },
+    "invoice": {
+      "templatePdf": "07_Gold_Jewellery_Tax_Invoice_Reverse_Charge.pdf",
+      "date": "07-11-2026",
+      "dueDate": "07-12-2026",
+      "currency": "AED",
+      "supplierVat": 0,
+      "buyer": {
+        "name": "MILTON BUYERS",
+        "uniqueId": "PDAMB63626",
+        "email": "miltonbuyers@yopmail.com"
+      },
+      "lines": [
+        {
+          "invoiceNumber": "ORYX-INV-0701",
+          "item": "Customs Clearance Fee",
+          "qty": 14,
+          "rate": 625,
+          "amount": 8750,
+          "origin": "KHI",
+          "destination": "BOM",
+          "shipper": "Silverline Textiles",
+          "consignee": "Evergreen Markets"
+        },
+        {
+          "invoiceNumber": "ORYX-INV-0702",
+          "item": "Dangerous Goods Handling",
+          "qty": 25,
+          "rate": 450,
+          "amount": 11250,
+          "origin": "CAI",
+          "destination": "FRA",
+          "shipper": "Coastal Pharma Supplies",
+          "consignee": "Crescent Auto Parts"
+        },
+        {
+          "invoiceNumber": "ORYX-INV-0703",
+          "item": "Terminal Handling Charges",
+          "qty": 36,
+          "rate": 275,
+          "amount": 9900,
+          "origin": "NBO",
+          "destination": "CDG",
+          "shipper": "Gulf Star Trading",
+          "consignee": "Lakeside Wholesale"
+        }
+      ]
+    },
+    "compliance": "No"
+  },
+  {
+    "no": 8,
+    "id": "HF-08",
+    "shortName": "Cirrion Air",
+    "legalName": "Cirrion Air FZE",
+    "folder": "08-cirrion-air",
+    "email": "cirrion.air@yopmail.com",
+    "password": "Test123@",
+    "mobile": "523461016",
+    "brand": {
+      "primary": "#37474F",
+      "accent": "#4FC3F7",
+      "emblem": "globe"
+    },
+    "business": {
+      "commercialLicenseNumber": "DXB-CL-730984",
+      "businessTrn": "100348268485848",
+      "vatRegistrationNumber": "VAT-AE-5697512",
+      "address1": "Office 156, Horizon Offices, Jebel Ali Free Zone",
+      "address2": "Free Zone Unit 008",
+      "city": "Dubai",
+      "zipCode": "013016",
+      "mobileNumber": "564509688",
+      "websiteAddress": "www.cirrionair.ae",
+      "yearsInBusiness": "2",
+      "natureOfBusiness": "Passenger Charter Services",
+      "annualProjectedVolume": "1880000",
+      "expectedMonthlyTransVolume": "156000",
+      "averageTransVolume": "22200",
+      "maxDailyVolume": "37000",
+      "highestSingleTransactionValue": "92000",
+      "numberOfOutlets": "1",
+      "numberOfEmployees": "84"
+    },
+    "stakeholder": {
+      "name": "Saeed Nair",
+      "dateOfBirth": "1994-09-25",
+      "nationality": "Filipino",
+      "residency": "United Arab Emirates",
+      "sharePercentage": "100",
+      "idType": "Passport",
+      "idNumber": "P4836648"
+    },
+    "signatory": {
+      "name": "Amna Al Suwaidi",
+      "designation": "Chief Executive Officer",
+      "email": "cirrion.sign@yopmail.com",
+      "dateOfBirth": "1977-05-03",
+      "nationality": "Emirati",
+      "residency": "United Arab Emirates",
+      "idType": "Emirates ID",
+      "idNumber": "784197712378641"
+    },
+    "bank": {
+      "bankMatch": "Mashreq",
+      "iban": "AE150330001005465063352",
+      "accountNumber": "1005465063352",
+      "accountName": "Cirrion Air FZE",
+      "bankBranch": "Al Garhoud Branch",
+      "bankEmirate": "Dubai",
+      "currency": "AED"
+    },
+    "admin": {
+      "adminName": "Salma Al Zaabi",
+      "adminContactNumber": "545533528",
+      "adminEmailAddress": "cirrion.admin@yopmail.com",
+      "adminCivilId": "784198334441684"
+    },
+    "invoice": {
+      "templatePdf": "08_Facility_Management_AMC_Tax_Invoice.pdf",
+      "date": "08-11-2026",
+      "dueDate": "08-12-2026",
+      "currency": "AED",
+      "supplierVat": 0,
+      "buyer": {
+        "name": "MILTON BUYERS",
+        "uniqueId": "PDAMB63626",
+        "email": "miltonbuyers@yopmail.com"
+      },
+      "lines": [
+        {
+          "invoiceNumber": "CIRR-INV-0801",
+          "item": "Cold Chain Storage",
+          "qty": 21,
+          "rate": 550,
+          "amount": 11550,
+          "origin": "NBO",
+          "destination": "HKG",
+          "shipper": "Coastal Pharma Supplies",
+          "consignee": "Lakeside Wholesale"
+        },
+        {
+          "invoiceNumber": "CIRR-INV-0802",
+          "item": "Air Freight Charges",
+          "qty": 32,
+          "rate": 375,
+          "amount": 12000,
+          "origin": "SYD",
+          "destination": "IST",
+          "shipper": "Gulf Star Trading",
+          "consignee": "Granite Industrial Co"
+        },
+        {
+          "invoiceNumber": "CIRR-INV-0803",
+          "item": "Aircraft Charter Fee",
+          "qty": 43,
+          "rate": 200,
+          "amount": 8600,
+          "origin": "ORD",
+          "destination": "DOH",
+          "shipper": "Desert Rose Exports",
+          "consignee": "Northwind Imports"
+        }
+      ]
+    },
+    "compliance": "No"
+  },
+  {
+    "no": 9,
+    "id": "HF-09",
+    "shortName": "Altaris Wings",
+    "legalName": "Altaris Wings LLC",
+    "folder": "09-altaris-wings",
+    "email": "altaris.wings@yopmail.com",
+    "password": "Test123@",
+    "mobile": "543506143",
+    "brand": {
+      "primary": "#4A148C",
+      "accent": "#CE93D8",
+      "emblem": "wing"
+    },
+    "business": {
+      "commercialLicenseNumber": "DXB-CL-732357",
+      "businessTrn": "100348275796579",
+      "vatRegistrationNumber": "VAT-AE-5722201",
+      "address1": "Office 163, Sky Tower, Al Qusais Industrial Area",
+      "address2": "Near Mall of the Emirates",
+      "city": "Dubai",
+      "zipCode": "013393",
+      "mobileNumber": "584548399",
+      "websiteAddress": "www.altariswings.ae",
+      "yearsInBusiness": "5",
+      "natureOfBusiness": "Air Cargo and Freight Services",
+      "annualProjectedVolume": "1965000",
+      "expectedMonthlyTransVolume": "163000",
+      "averageTransVolume": "23100",
+      "maxDailyVolume": "38500",
+      "highestSingleTransactionValue": "96000",
+      "numberOfOutlets": "2",
+      "numberOfEmployees": "93"
+    },
+    "stakeholder": {
+      "name": "Majid Haddad",
+      "dateOfBirth": "1972-10-01",
+      "nationality": "Emirati",
+      "residency": "United Arab Emirates",
+      "sharePercentage": "100",
+      "idType": "Passport",
+      "idNumber": "P4839979"
+    },
+    "signatory": {
+      "name": "Fatma Saleh",
+      "designation": "Finance Director",
+      "email": "altaris.sign@yopmail.com",
+      "dateOfBirth": "1982-10-10",
+      "nationality": "Emirati",
+      "residency": "United Arab Emirates",
+      "idType": "Emirates ID",
+      "idNumber": "784198212425973"
+    },
+    "bank": {
+      "bankMatch": "First Abu Dhabi",
+      "iban": "AE830350001005596071271",
+      "accountNumber": "1005596071271",
+      "accountName": "Altaris Wings LLC",
+      "bankBranch": "Sheikh Zayed Road Branch",
+      "bankEmirate": "Dubai",
+      "currency": "AED"
+    },
+    "admin": {
+      "adminName": "Tariq Petrova",
+      "adminContactNumber": "555562719",
+      "adminEmailAddress": "altaris.admin@yopmail.com",
+      "adminCivilId": "784198434496893"
+    },
+    "invoice": {
+      "templatePdf": "09_Exhibition_Event_Services_Tax_Invoice.pdf",
+      "date": "09-11-2026",
+      "dueDate": "09-12-2026",
+      "currency": "AED",
+      "supplierVat": 0,
+      "buyer": {
+        "name": "MILTON BUYERS",
+        "uniqueId": "PDAMB63626",
+        "email": "miltonbuyers@yopmail.com"
+      },
+      "lines": [
+        {
+          "invoiceNumber": "ALTA-INV-0901",
+          "item": "Security Screening Fee",
+          "qty": 28,
+          "rate": 475,
+          "amount": 13300,
+          "origin": "ORD",
+          "destination": "JED",
+          "shipper": "Gulf Star Trading",
+          "consignee": "Northwind Imports"
+        },
+        {
+          "invoiceNumber": "ALTA-INV-0902",
+          "item": "Ground Handling Fee",
+          "qty": 39,
+          "rate": 300,
+          "amount": 11700,
+          "origin": "AMS",
+          "destination": "KHI",
+          "shipper": "Desert Rose Exports",
+          "consignee": "Harbor Point Retail"
+        },
+        {
+          "invoiceNumber": "ALTA-INV-0903",
+          "item": "Customs Clearance Fee",
+          "qty": 10,
+          "rate": 625,
+          "amount": 6250,
+          "origin": "DXB",
+          "destination": "CAI",
+          "shipper": "Marina Global Goods",
+          "consignee": "Bluefield Distribution"
+        }
+      ]
+    },
+    "compliance": "No"
+  },
+  {
+    "no": 10,
+    "id": "HF-10",
+    "shortName": "Saharion Jet",
+    "legalName": "Saharion Jet LLC",
+    "folder": "10-saharion-jet",
+    "email": "saharion.jet@yopmail.com",
+    "password": "Test123@",
+    "mobile": "553551270",
+    "brand": {
+      "primary": "#B23A48",
+      "accent": "#FCB9B2",
+      "emblem": "tail"
+    },
+    "business": {
+      "commercialLicenseNumber": "DXB-CL-733730",
+      "businessTrn": "100348283107310",
+      "vatRegistrationNumber": "VAT-AE-5746890",
+      "address1": "Office 170, Runway Plaza, Oud Metha",
+      "address2": "Near Dubai Creek",
+      "city": "Dubai",
+      "zipCode": "013770",
+      "mobileNumber": "504587110",
+      "websiteAddress": "www.saharionjet.ae",
+      "yearsInBusiness": "8",
+      "natureOfBusiness": "Charter Flight Operations",
+      "annualProjectedVolume": "2050000",
+      "expectedMonthlyTransVolume": "170000",
+      "averageTransVolume": "24000",
+      "maxDailyVolume": "40000",
+      "highestSingleTransactionValue": "100000",
+      "numberOfOutlets": "3",
+      "numberOfEmployees": "102"
+    },
+    "stakeholder": {
+      "name": "Nasser Al Marri",
+      "dateOfBirth": "1975-11-04",
+      "nationality": "Indian",
+      "residency": "United Arab Emirates",
+      "sharePercentage": "100",
+      "idType": "Passport",
+      "idNumber": "P4843310"
+    },
+    "signatory": {
+      "name": "Shamma Khoury",
+      "designation": "Operations Director",
+      "email": "saharion.sign@yopmail.com",
+      "dateOfBirth": "1987-03-17",
+      "nationality": "Emirati",
+      "residency": "United Arab Emirates",
+      "idType": "Emirates ID",
+      "idNumber": "784198712473309"
+    },
+    "bank": {
+      "bankMatch": "Abu Dhabi Commercial",
+      "iban": "AE350300001005727079190",
+      "accountNumber": "1005727079190",
+      "accountName": "Saharion Jet LLC",
+      "bankBranch": "Business Bay Branch",
+      "bankEmirate": "Dubai",
+      "currency": "AED"
+    },
+    "admin": {
+      "adminName": "Reem Al Falasi",
+      "adminContactNumber": "565591910",
+      "adminEmailAddress": "saharion.admin@yopmail.com",
+      "adminCivilId": "784198534552108"
+    },
+    "invoice": {
+      "templatePdf": "10_FMCG_Wholesale_Bilingual_Tax_Invoice.pdf",
+      "date": "10-11-2026",
+      "dueDate": "10-12-2026",
+      "currency": "AED",
+      "supplierVat": 0,
+      "buyer": {
+        "name": "MILTON BUYERS",
+        "uniqueId": "PDAMB63626",
+        "email": "miltonbuyers@yopmail.com"
+      },
+      "lines": [
+        {
+          "invoiceNumber": "SAHA-INV-1001",
+          "item": "Airway Bill Fee",
+          "qty": 35,
+          "rate": 400,
+          "amount": 14000,
+          "origin": "DXB",
+          "destination": "NBO",
+          "shipper": "Desert Rose Exports",
+          "consignee": "Bluefield Distribution"
+        },
+        {
+          "invoiceNumber": "SAHA-INV-1002",
+          "item": "Fuel Surcharge",
+          "qty": 6,
+          "rate": 225,
+          "amount": 1350,
+          "origin": "DWC",
+          "destination": "SYD",
+          "shipper": "Marina Global Goods",
+          "consignee": "Summit Medical Stores"
+        },
+        {
+          "invoiceNumber": "SAHA-INV-1003",
+          "item": "Cold Chain Storage",
+          "qty": 17,
+          "rate": 550,
+          "amount": 9350,
+          "origin": "LHR",
+          "destination": "ORD",
+          "shipper": "Creek Side Industries",
+          "consignee": "Evergreen Markets"
+        }
+      ]
+    },
+    "compliance": "No"
+  },
+  {
+    "no": 11,
+    "id": "HF-11",
+    "shortName": "Qamari Air",
+    "legalName": "Qamari Air FZE",
+    "folder": "11-qamari-air",
+    "email": "qamari.air@yopmail.com",
+    "password": "Test123@",
+    "mobile": "563596397",
+    "brand": {
+      "primary": "#0D1B2A",
+      "accent": "#E0E1DD",
+      "emblem": "crescent"
+    },
+    "business": {
+      "commercialLicenseNumber": "DXB-CL-735103",
+      "businessTrn": "100348290418041",
+      "vatRegistrationNumber": "VAT-AE-5771579",
+      "address1": "Office 177, Cargo Village Block, Dubai CommerCity",
+      "address2": "Free Zone Unit 011",
+      "city": "Dubai",
+      "zipCode": "014147",
+      "mobileNumber": "524625821",
+      "websiteAddress": "www.qamariair.ae",
+      "yearsInBusiness": "11",
+      "natureOfBusiness": "Ground Handling Services",
+      "annualProjectedVolume": "2135000",
+      "expectedMonthlyTransVolume": "177000",
+      "averageTransVolume": "24900",
+      "maxDailyVolume": "41500",
+      "highestSingleTransactionValue": "104000",
+      "numberOfOutlets": "4",
+      "numberOfEmployees": "111"
+    },
+    "stakeholder": {
+      "name": "Arjun Al Mansoori",
+      "dateOfBirth": "1978-12-07",
+      "nationality": "Lebanese",
+      "residency": "United Arab Emirates",
+      "sharePercentage": "100",
+      "idType": "Passport",
+      "idNumber": "P4846641"
+    },
+    "signatory": {
+      "name": "Priya Al Hashimi",
+      "designation": "Managing Director",
+      "email": "qamari.sign@yopmail.com",
+      "dateOfBirth": "1992-08-24",
+      "nationality": "Emirati",
+      "residency": "United Arab Emirates",
+      "idType": "Emirates ID",
+      "idNumber": "784199212520631"
+    },
+    "bank": {
+      "bankMatch": "Dubai Islamic",
+      "iban": "AE120240001005858087109",
+      "accountNumber": "1005858087109",
+      "accountName": "Qamari Air FZE",
+      "bankBranch": "Al Barsha Branch",
+      "bankEmirate": "Dubai",
+      "currency": "AED"
+    },
+    "admin": {
+      "adminName": "Saeed Menon",
+      "adminContactNumber": "585621101",
+      "adminEmailAddress": "qamari.admin@yopmail.com",
+      "adminCivilId": "784198634607315"
+    },
+    "invoice": {
+      "templatePdf": "03_Simplified_Tax_Invoice_Retail.pdf",
+      "date": "11-11-2026",
+      "dueDate": "11-12-2026",
+      "currency": "AED",
+      "supplierVat": 0,
+      "buyer": {
+        "name": "MILTON BUYERS",
+        "uniqueId": "PDAMB63626",
+        "email": "miltonbuyers@yopmail.com"
+      },
+      "lines": [
+        {
+          "invoiceNumber": "QAMA-INV-1101",
+          "item": "Pallet Build-up Charges",
+          "qty": 42,
+          "rate": 325,
+          "amount": 13650,
+          "origin": "LHR",
+          "destination": "AMS",
+          "shipper": "Marina Global Goods",
+          "consignee": "Evergreen Markets"
+        },
+        {
+          "invoiceNumber": "QAMA-INV-1102",
+          "item": "Cargo Insurance",
+          "qty": 13,
+          "rate": 150,
+          "amount": 1950,
+          "origin": "JFK",
+          "destination": "DXB",
+          "shipper": "Creek Side Industries",
+          "consignee": "Crescent Auto Parts"
+        },
+        {
+          "invoiceNumber": "QAMA-INV-1103",
+          "item": "Security Screening Fee",
+          "qty": 24,
+          "rate": 475,
+          "amount": 11400,
+          "origin": "SIN",
+          "destination": "DWC",
+          "shipper": "Oasis Fresh Foods",
+          "consignee": "Lakeside Wholesale"
+        }
+      ]
+    },
+    "compliance": "No"
+  },
+  {
+    "no": 12,
+    "id": "HF-12",
+    "shortName": "Najmora Air",
+    "legalName": "Najmora Air LLC",
+    "folder": "12-najmora-air",
+    "email": "najmora.air@yopmail.com",
+    "password": "Test123@",
+    "mobile": "583641524",
+    "brand": {
+      "primary": "#1B4332",
+      "accent": "#95D5B2",
+      "emblem": "star"
+    },
+    "business": {
+      "commercialLicenseNumber": "DXB-CL-736476",
+      "businessTrn": "100348297728772",
+      "vatRegistrationNumber": "VAT-AE-5796268",
+      "address1": "Office 184, Aviation House, Sheikh Zayed Road",
+      "address2": "Near Al Garhoud Bridge",
+      "city": "Dubai",
+      "zipCode": "014524",
+      "mobileNumber": "544664532",
+      "websiteAddress": "www.najmoraair.ae",
+      "yearsInBusiness": "14",
+      "natureOfBusiness": "Aircraft Catering Supplies",
+      "annualProjectedVolume": "2220000",
+      "expectedMonthlyTransVolume": "184000",
+      "averageTransVolume": "25800",
+      "maxDailyVolume": "43000",
+      "highestSingleTransactionValue": "108000",
+      "numberOfOutlets": "1",
+      "numberOfEmployees": "120"
+    },
+    "stakeholder": {
+      "name": "Daniel Rahman",
+      "dateOfBirth": "1981-01-10",
+      "nationality": "British",
+      "residency": "United Arab Emirates",
+      "sharePercentage": "100",
+      "idType": "Passport",
+      "idNumber": "P4849972"
+    },
+    "signatory": {
+      "name": "Sofia Al Shamsi",
+      "designation": "General Manager",
+      "email": "najmora.sign@yopmail.com",
+      "dateOfBirth": "1969-01-04",
+      "nationality": "Emirati",
+      "residency": "United Arab Emirates",
+      "idType": "Emirates ID",
+      "idNumber": "784196912567961"
+    },
+    "bank": {
+      "bankMatch": "Commercial Bank of Dubai",
+      "iban": "AE580230001005989095028",
+      "accountNumber": "1005989095028",
+      "accountName": "Najmora Air LLC",
+      "bankBranch": "Port Saeed Branch",
+      "bankEmirate": "Dubai",
+      "currency": "AED"
+    },
+    "admin": {
+      "adminName": "Amna Costa",
+      "adminContactNumber": "505650292",
+      "adminEmailAddress": "najmora.admin@yopmail.com",
+      "adminCivilId": "784198734662525"
+    },
+    "invoice": {
+      "templatePdf": "04_Progress_Invoice_Contracting.pdf",
+      "date": "12-11-2026",
+      "dueDate": "12-12-2026",
+      "currency": "AED",
+      "supplierVat": 0,
+      "buyer": {
+        "name": "MILTON BUYERS",
+        "uniqueId": "PDAMB63626",
+        "email": "miltonbuyers@yopmail.com"
+      },
+      "lines": [
+        {
+          "invoiceNumber": "NAJM-INV-1201",
+          "item": "Dangerous Goods Handling",
+          "qty": 9,
+          "rate": 250,
+          "amount": 2250,
+          "origin": "SIN",
+          "destination": "LHR",
+          "shipper": "Creek Side Industries",
+          "consignee": "Lakeside Wholesale"
+        },
+        {
+          "invoiceNumber": "NAJM-INV-1202",
+          "item": "Terminal Handling Charges",
+          "qty": 20,
+          "rate": 575,
+          "amount": 11500,
+          "origin": "BOM",
+          "destination": "JFK",
+          "shipper": "Oasis Fresh Foods",
+          "consignee": "Granite Industrial Co"
+        },
+        {
+          "invoiceNumber": "NAJM-INV-1203",
+          "item": "Airway Bill Fee",
+          "qty": 31,
+          "rate": 400,
+          "amount": 12400,
+          "origin": "FRA",
+          "destination": "SIN",
+          "shipper": "Al Noor Electronics",
+          "consignee": "Northwind Imports"
+        }
+      ]
+    },
+    "compliance": "No"
+  },
+  {
+    "no": 13,
+    "id": "HF-13",
+    "shortName": "Jetstrel Cargo",
+    "legalName": "Jetstrel Cargo FZE",
+    "folder": "13-jetstrel-cargo",
+    "email": "jetstrel.cargo@yopmail.com",
+    "password": "Test123@",
+    "mobile": "503686651",
+    "brand": {
+      "primary": "#3D405B",
+      "accent": "#F2CC8F",
+      "emblem": "swoosh"
+    },
+    "business": {
+      "commercialLicenseNumber": "DXB-CL-737849",
+      "businessTrn": "100348305039503",
+      "vatRegistrationNumber": "VAT-AE-5820957",
+      "address1": "Office 191, Falcon Business Centre, Dubai Airport Free Zone",
+      "address2": "Free Zone Unit 013",
+      "city": "Dubai",
+      "zipCode": "014901",
+      "mobileNumber": "554703243",
+      "websiteAddress": "www.jetstrelcargo.ae",
+      "yearsInBusiness": "17",
+      "natureOfBusiness": "Aviation Fuel Logistics",
+      "annualProjectedVolume": "2305000",
+      "expectedMonthlyTransVolume": "191000",
+      "averageTransVolume": "26700",
+      "maxDailyVolume": "44500",
+      "highestSingleTransactionValue": "112000",
+      "numberOfOutlets": "2",
+      "numberOfEmployees": "129"
+    },
+    "stakeholder": {
+      "name": "Imran Bin Sulayem",
+      "dateOfBirth": "1984-02-13",
+      "nationality": "Jordanian",
+      "residency": "United Arab Emirates",
+      "sharePercentage": "100",
+      "idType": "Passport",
+      "idNumber": "P4853303"
+    },
+    "signatory": {
+      "name": "Zara Iyer",
+      "designation": "Chief Executive Officer",
+      "email": "jetstrel.sign@yopmail.com",
+      "dateOfBirth": "1974-06-11",
+      "nationality": "Emirati",
+      "residency": "United Arab Emirates",
+      "idType": "Emirates ID",
+      "idNumber": "784197412615292"
+    },
+    "bank": {
+      "bankMatch": "Emirates NBD",
+      "iban": "AE040260001006120102947",
+      "accountNumber": "1006120102947",
+      "accountName": "Jetstrel Cargo FZE",
+      "bankBranch": "Deira Main Branch",
+      "bankEmirate": "Dubai",
+      "currency": "AED"
+    },
+    "admin": {
+      "adminName": "Majid Al Ketbi",
+      "adminContactNumber": "525679483",
+      "adminEmailAddress": "jetstrel.admin@yopmail.com",
+      "adminCivilId": "784198834717732"
+    },
+    "invoice": {
+      "templatePdf": "05_Patient_Invoice_Clinic.pdf",
+      "date": "13-11-2026",
+      "dueDate": "13-12-2026",
+      "currency": "AED",
+      "supplierVat": 0,
+      "buyer": {
+        "name": "MILTON BUYERS",
+        "uniqueId": "PDAMB63626",
+        "email": "miltonbuyers@yopmail.com"
+      },
+      "lines": [
+        {
+          "invoiceNumber": "JETS-INV-1301",
+          "item": "Air Freight Charges",
+          "qty": 16,
+          "rate": 175,
+          "amount": 2800,
+          "origin": "FRA",
+          "destination": "BOM",
+          "shipper": "Oasis Fresh Foods",
+          "consignee": "Northwind Imports"
+        },
+        {
+          "invoiceNumber": "JETS-INV-1302",
+          "item": "Aircraft Charter Fee",
+          "qty": 27,
+          "rate": 500,
+          "amount": 13500,
+          "origin": "CDG",
+          "destination": "FRA",
+          "shipper": "Al Noor Electronics",
+          "consignee": "Harbor Point Retail"
+        },
+        {
+          "invoiceNumber": "JETS-INV-1303",
+          "item": "Pallet Build-up Charges",
+          "qty": 38,
+          "rate": 325,
+          "amount": 12350,
+          "origin": "HKG",
+          "destination": "CDG",
+          "shipper": "Silverline Textiles",
+          "consignee": "Bluefield Distribution"
+        }
+      ]
+    },
+    "compliance": "No"
+  },
+  {
+    "no": 14,
+    "id": "HF-14",
+    "shortName": "Aurelis Air",
+    "legalName": "Aurelis Air LLC",
+    "folder": "14-aurelis-air",
+    "email": "aurelis.air@yopmail.com",
+    "password": "Test123@",
+    "mobile": "523731778",
+    "brand": {
+      "primary": "#7F5539",
+      "accent": "#EDE0D4",
+      "emblem": "globe"
+    },
+    "business": {
+      "commercialLicenseNumber": "DXB-CL-739222",
+      "businessTrn": "100348312350234",
+      "vatRegistrationNumber": "VAT-AE-5845646",
+      "address1": "Office 198, Gate Avenue, Deira",
+      "address2": "Near Mall of the Emirates",
+      "city": "Dubai",
+      "zipCode": "015278",
+      "mobileNumber": "564741954",
+      "websiteAddress": "www.aurelisair.ae",
+      "yearsInBusiness": "20",
+      "natureOfBusiness": "Air Freight Forwarding",
+      "annualProjectedVolume": "2390000",
+      "expectedMonthlyTransVolume": "198000",
+      "averageTransVolume": "27600",
+      "maxDailyVolume": "46000",
+      "highestSingleTransactionValue": "116000",
+      "numberOfOutlets": "3",
+      "numberOfEmployees": "138"
+    },
+    "stakeholder": {
+      "name": "Victor Al Nuaimi",
+      "dateOfBirth": "1987-03-16",
+      "nationality": "Egyptian",
+      "residency": "United Arab Emirates",
+      "sharePercentage": "100",
+      "idType": "Passport",
+      "idNumber": "P4856634"
+    },
+    "signatory": {
+      "name": "Elena Al Zaabi",
+      "designation": "Finance Director",
+      "email": "aurelis.sign@yopmail.com",
+      "dateOfBirth": "1979-11-18",
+      "nationality": "Emirati",
+      "residency": "United Arab Emirates",
+      "idType": "Emirates ID",
+      "idNumber": "784197912662620"
+    },
+    "bank": {
+      "bankMatch": "Mashreq",
+      "iban": "AE440330001006251110866",
+      "accountNumber": "1006251110866",
+      "accountName": "Aurelis Air LLC",
+      "bankBranch": "Al Garhoud Branch",
+      "bankEmirate": "Dubai",
+      "currency": "AED"
+    },
+    "admin": {
+      "adminName": "Fatma Fernandes",
+      "adminContactNumber": "545708674",
+      "adminEmailAddress": "aurelis.admin@yopmail.com",
+      "adminCivilId": "784198934772942"
+    },
+    "invoice": {
+      "templatePdf": "06_Fee_Invoice_School.pdf",
+      "date": "14-11-2026",
+      "dueDate": "14-12-2026",
+      "currency": "AED",
+      "supplierVat": 0,
+      "buyer": {
+        "name": "MILTON BUYERS",
+        "uniqueId": "PDAMB63626",
+        "email": "miltonbuyers@yopmail.com"
+      },
+      "lines": [
+        {
+          "invoiceNumber": "AURE-INV-1401",
+          "item": "Ground Handling Fee",
+          "qty": 23,
+          "rate": 600,
+          "amount": 13800,
+          "origin": "HKG",
+          "destination": "HKG",
+          "shipper": "Al Noor Electronics",
+          "consignee": "Bluefield Distribution"
+        },
+        {
+          "invoiceNumber": "AURE-INV-1402",
+          "item": "Customs Clearance Fee",
+          "qty": 34,
+          "rate": 425,
+          "amount": 14450,
+          "origin": "IST",
+          "destination": "IST",
+          "shipper": "Silverline Textiles",
+          "consignee": "Summit Medical Stores"
+        },
+        {
+          "invoiceNumber": "AURE-INV-1403",
+          "item": "Dangerous Goods Handling",
+          "qty": 5,
+          "rate": 250,
+          "amount": 1250,
+          "origin": "DOH",
+          "destination": "DOH",
+          "shipper": "Coastal Pharma Supplies",
+          "consignee": "Evergreen Markets"
+        }
+      ]
+    },
+    "compliance": "No"
+  },
+  {
+    "no": 15,
+    "id": "HF-15",
+    "shortName": "Horizana Jet",
+    "legalName": "Horizana Jet LLC",
+    "folder": "15-horizana-jet",
+    "email": "horizana.jet@yopmail.com",
+    "password": "Test123@",
+    "mobile": "543776905",
+    "brand": {
+      "primary": "#003049",
+      "accent": "#FCBF49",
+      "emblem": "sun"
+    },
+    "business": {
+      "commercialLicenseNumber": "DXB-CL-740595",
+      "businessTrn": "100348319660965",
+      "vatRegistrationNumber": "VAT-AE-5870335",
+      "address1": "Office 205, Terminal View Building, Al Quoz Industrial Area 3",
+      "address2": "Near Dubai Creek",
+      "city": "Dubai",
+      "zipCode": "015655",
+      "mobileNumber": "584780665",
+      "websiteAddress": "www.horizanajet.ae",
+      "yearsInBusiness": "23",
+      "natureOfBusiness": "Aircraft Maintenance Services",
+      "annualProjectedVolume": "2475000",
+      "expectedMonthlyTransVolume": "205000",
+      "averageTransVolume": "28500",
+      "maxDailyVolume": "47500",
+      "highestSingleTransactionValue": "120000",
+      "numberOfOutlets": "4",
+      "numberOfEmployees": "147"
+    },
+    "stakeholder": {
+      "name": "Kiran Petrova",
+      "dateOfBirth": "1990-04-19",
+      "nationality": "Pakistani",
+      "residency": "United Arab Emirates",
+      "sharePercentage": "100",
+      "idType": "Passport",
+      "idNumber": "P4859965"
+    },
+    "signatory": {
+      "name": "Hana Al Falasi",
+      "designation": "Operations Director",
+      "email": "horizana.sign@yopmail.com",
+      "dateOfBirth": "1984-04-25",
+      "nationality": "Emirati",
+      "residency": "United Arab Emirates",
+      "idType": "Emirates ID",
+      "idNumber": "784198412709952"
+    },
+    "bank": {
+      "bankMatch": "First Abu Dhabi",
+      "iban": "AE150350001006382118785",
+      "accountNumber": "1006382118785",
+      "accountName": "Horizana Jet LLC",
+      "bankBranch": "Sheikh Zayed Road Branch",
+      "bankEmirate": "Dubai",
+      "currency": "AED"
+    },
+    "admin": {
+      "adminName": "Nasser Nair",
+      "adminContactNumber": "555737865",
+      "adminEmailAddress": "horizana.admin@yopmail.com",
+      "adminCivilId": "784199034828154"
+    },
+    "invoice": {
+      "templatePdf": "07_Rental_Invoice_Vehicle.pdf",
+      "date": "15-11-2026",
+      "dueDate": "15-12-2026",
+      "currency": "AED",
+      "supplierVat": 0,
+      "buyer": {
+        "name": "MILTON BUYERS",
+        "uniqueId": "PDAMB63626",
+        "email": "miltonbuyers@yopmail.com"
+      },
+      "lines": [
+        {
+          "invoiceNumber": "HORI-INV-1501",
+          "item": "Fuel Surcharge",
+          "qty": 30,
+          "rate": 525,
+          "amount": 15750,
+          "origin": "DOH",
+          "destination": "JED",
+          "shipper": "Silverline Textiles",
+          "consignee": "Evergreen Markets"
+        },
+        {
+          "invoiceNumber": "HORI-INV-1502",
+          "item": "Cold Chain Storage",
+          "qty": 41,
+          "rate": 350,
+          "amount": 14350,
+          "origin": "JED",
+          "destination": "KHI",
+          "shipper": "Coastal Pharma Supplies",
+          "consignee": "Crescent Auto Parts"
+        },
+        {
+          "invoiceNumber": "HORI-INV-1503",
+          "item": "Air Freight Charges",
+          "qty": 12,
+          "rate": 175,
+          "amount": 2100,
+          "origin": "KHI",
+          "destination": "CAI",
+          "shipper": "Gulf Star Trading",
+          "consignee": "Lakeside Wholesale"
+        }
+      ]
+    },
+    "compliance": "No"
+  },
+  {
+    "no": 16,
+    "id": "HF-16",
+    "shortName": "Velorra Wings",
+    "legalName": "Velorra Wings FZE",
+    "folder": "16-velorra-wings",
+    "email": "velorra.wings@yopmail.com",
+    "password": "Test123@",
+    "mobile": "553822032",
+    "brand": {
+      "primary": "#6A040F",
+      "accent": "#FFBA08",
+      "emblem": "wing"
+    },
+    "business": {
+      "commercialLicenseNumber": "DXB-CL-741968",
+      "businessTrn": "100348326971696",
+      "vatRegistrationNumber": "VAT-AE-5895024",
+      "address1": "Office 212, Horizon Offices, Dubai Silicon Oasis",
+      "address2": "Free Zone Unit 016",
+      "city": "Dubai",
+      "zipCode": "016032",
+      "mobileNumber": "504819376",
+      "websiteAddress": "www.velorrawings.ae",
+      "yearsInBusiness": "2",
+      "natureOfBusiness": "Passenger Charter Services",
+      "annualProjectedVolume": "2560000",
+      "expectedMonthlyTransVolume": "212000",
+      "averageTransVolume": "29400",
+      "maxDailyVolume": "49000",
+      "highestSingleTransactionValue": "124000",
+      "numberOfOutlets": "1",
+      "numberOfEmployees": "156"
+    },
+    "stakeholder": {
+      "name": "Adel Menon",
+      "dateOfBirth": "1993-05-22",
+      "nationality": "Filipino",
+      "residency": "United Arab Emirates",
+      "sharePercentage": "100",
+      "idType": "Passport",
+      "idNumber": "P4863296"
+    },
+    "signatory": {
+      "name": "Lina Costa",
+      "designation": "Managing Director",
+      "email": "velorra.sign@yopmail.com",
+      "dateOfBirth": "1989-09-05",
+      "nationality": "Emirati",
+      "residency": "United Arab Emirates",
+      "idType": "Emirates ID",
+      "idNumber": "784198912757287"
+    },
+    "bank": {
+      "bankMatch": "Abu Dhabi Commercial",
+      "iban": "AE640300001006513126704",
+      "accountNumber": "1006513126704",
+      "accountName": "Velorra Wings FZE",
+      "bankBranch": "Business Bay Branch",
+      "bankEmirate": "Dubai",
+      "currency": "AED"
+    },
+    "admin": {
+      "adminName": "Shamma Al Suwaidi",
+      "adminContactNumber": "565767056",
+      "adminEmailAddress": "velorra.admin@yopmail.com",
+      "adminCivilId": "784199134883364"
+    },
+    "invoice": {
+      "templatePdf": "08_Proforma_Invoice.pdf",
+      "date": "16-11-2026",
+      "dueDate": "16-12-2026",
+      "currency": "AED",
+      "supplierVat": 0,
+      "buyer": {
+        "name": "MILTON BUYERS",
+        "uniqueId": "PDAMB63626",
+        "email": "miltonbuyers@yopmail.com"
+      },
+      "lines": [
+        {
+          "invoiceNumber": "VELO-INV-1601",
+          "item": "Cargo Insurance",
+          "qty": 37,
+          "rate": 450,
+          "amount": 16650,
+          "origin": "KHI",
+          "destination": "NBO",
+          "shipper": "Coastal Pharma Supplies",
+          "consignee": "Lakeside Wholesale"
+        },
+        {
+          "invoiceNumber": "VELO-INV-1602",
+          "item": "Security Screening Fee",
+          "qty": 8,
+          "rate": 275,
+          "amount": 2200,
+          "origin": "CAI",
+          "destination": "SYD",
+          "shipper": "Gulf Star Trading",
+          "consignee": "Granite Industrial Co"
+        },
+        {
+          "invoiceNumber": "VELO-INV-1603",
+          "item": "Ground Handling Fee",
+          "qty": 19,
+          "rate": 600,
+          "amount": 11400,
+          "origin": "NBO",
+          "destination": "ORD",
+          "shipper": "Desert Rose Exports",
+          "consignee": "Northwind Imports"
+        }
+      ]
+    },
+    "compliance": "No"
+  },
+  {
+    "no": 17,
+    "id": "HF-17",
+    "shortName": "Azurin Skies",
+    "legalName": "Azurin Skies LLC",
+    "folder": "17-azurin-skies",
+    "email": "azurin.skies@yopmail.com",
+    "password": "Test123@",
+    "mobile": "563867159",
+    "brand": {
+      "primary": "#023E8A",
+      "accent": "#48CAE4",
+      "emblem": "cloud"
+    },
+    "business": {
+      "commercialLicenseNumber": "DXB-CL-743341",
+      "businessTrn": "100348334282427",
+      "vatRegistrationNumber": "VAT-AE-5919713",
+      "address1": "Office 219, Sky Tower, Al Barsha 1",
+      "address2": "Near Al Garhoud Bridge",
+      "city": "Dubai",
+      "zipCode": "016409",
+      "mobileNumber": "524858087",
+      "websiteAddress": "www.azurinskies.ae",
+      "yearsInBusiness": "5",
+      "natureOfBusiness": "Air Cargo and Freight Services",
+      "annualProjectedVolume": "2645000",
+      "expectedMonthlyTransVolume": "219000",
+      "averageTransVolume": "30300",
+      "maxDailyVolume": "50500",
+      "highestSingleTransactionValue": "128000",
+      "numberOfOutlets": "2",
+      "numberOfEmployees": "165"
+    },
+    "stakeholder": {
+      "name": "Rami Al Ketbi",
+      "dateOfBirth": "1971-06-25",
+      "nationality": "Emirati",
+      "residency": "United Arab Emirates",
+      "sharePercentage": "100",
+      "idType": "Passport",
+      "idNumber": "P4866627"
+    },
+    "signatory": {
+      "name": "Dana Fernandes",
+      "designation": "General Manager",
+      "email": "azurin.sign@yopmail.com",
+      "dateOfBirth": "1966-02-12",
+      "nationality": "Emirati",
+      "residency": "United Arab Emirates",
+      "idType": "Emirates ID",
+      "idNumber": "784196612804615"
+    },
+    "bank": {
+      "bankMatch": "Dubai Islamic",
+      "iban": "AE410240001006644134623",
+      "accountNumber": "1006644134623",
+      "accountName": "Azurin Skies LLC",
+      "bankBranch": "Al Barsha Branch",
+      "bankEmirate": "Dubai",
+      "currency": "AED"
+    },
+    "admin": {
+      "adminName": "Arjun Haddad",
+      "adminContactNumber": "585796247",
+      "adminEmailAddress": "azurin.admin@yopmail.com",
+      "adminCivilId": "784199234938571"
+    },
+    "invoice": {
+      "templatePdf": "09_Tax_Credit_Note.pdf",
+      "date": "17-11-2026",
+      "dueDate": "17-12-2026",
+      "currency": "AED",
+      "supplierVat": 0,
+      "buyer": {
+        "name": "MILTON BUYERS",
+        "uniqueId": "PDAMB63626",
+        "email": "miltonbuyers@yopmail.com"
+      },
+      "lines": [
+        {
+          "invoiceNumber": "AZUR-INV-1701",
+          "item": "Terminal Handling Charges",
+          "qty": 44,
+          "rate": 375,
+          "amount": 16500,
+          "origin": "NBO",
+          "destination": "AMS",
+          "shipper": "Gulf Star Trading",
+          "consignee": "Northwind Imports"
+        },
+        {
+          "invoiceNumber": "AZUR-INV-1702",
+          "item": "Airway Bill Fee",
+          "qty": 15,
+          "rate": 200,
+          "amount": 3000,
+          "origin": "SYD",
+          "destination": "DXB",
+          "shipper": "Desert Rose Exports",
+          "consignee": "Harbor Point Retail"
+        },
+        {
+          "invoiceNumber": "AZUR-INV-1703",
+          "item": "Fuel Surcharge",
+          "qty": 26,
+          "rate": 525,
+          "amount": 13650,
+          "origin": "ORD",
+          "destination": "DWC",
+          "shipper": "Marina Global Goods",
+          "consignee": "Bluefield Distribution"
+        }
+      ]
+    },
+    "compliance": "No"
+  },
+  {
+    "no": 18,
+    "id": "HF-18",
+    "shortName": "Palmora Air",
+    "legalName": "Palmora Air LLC",
+    "folder": "18-palmora-air",
+    "email": "palmora.air@yopmail.com",
+    "password": "Test123@",
+    "mobile": "583912286",
+    "brand": {
+      "primary": "#2D6A4F",
+      "accent": "#FFD166",
+      "emblem": "palm"
+    },
+    "business": {
+      "commercialLicenseNumber": "DXB-CL-744714",
+      "businessTrn": "100348341593158",
+      "vatRegistrationNumber": "VAT-AE-5944402",
+      "address1": "Office 226, Runway Plaza, Bur Dubai",
+      "address2": "Near Deira City Centre",
+      "city": "Dubai",
+      "zipCode": "016786",
+      "mobileNumber": "544896798",
+      "websiteAddress": "www.palmoraair.ae",
+      "yearsInBusiness": "8",
+      "natureOfBusiness": "Charter Flight Operations",
+      "annualProjectedVolume": "2730000",
+      "expectedMonthlyTransVolume": "226000",
+      "averageTransVolume": "31200",
+      "maxDailyVolume": "52000",
+      "highestSingleTransactionValue": "132000",
+      "numberOfOutlets": "3",
+      "numberOfEmployees": "174"
+    },
+    "stakeholder": {
+      "name": "Karim Nair",
+      "dateOfBirth": "1974-07-01",
+      "nationality": "Indian",
+      "residency": "United Arab Emirates",
+      "sharePercentage": "100",
+      "idType": "Passport",
+      "idNumber": "P4869958"
+    },
+    "signatory": {
+      "name": "Yara Al Suwaidi",
+      "designation": "Chief Executive Officer",
+      "email": "palmora.sign@yopmail.com",
+      "dateOfBirth": "1971-07-19",
+      "nationality": "Emirati",
+      "residency": "United Arab Emirates",
+      "idType": "Emirates ID",
+      "idNumber": "784197112851940"
+    },
+    "bank": {
+      "bankMatch": "Commercial Bank of Dubai",
+      "iban": "AE870230001006775142542",
+      "accountNumber": "1006775142542",
+      "accountName": "Palmora Air LLC",
+      "bankBranch": "Port Saeed Branch",
+      "bankEmirate": "Dubai",
+      "currency": "AED"
+    },
+    "admin": {
+      "adminName": "Priya Saleh",
+      "adminContactNumber": "505825438",
+      "adminEmailAddress": "palmora.admin@yopmail.com",
+      "adminCivilId": "784199334993781"
+    },
+    "invoice": {
+      "templatePdf": "10_Subscription_Invoice_Software.pdf",
+      "date": "18-11-2026",
+      "dueDate": "18-12-2026",
+      "currency": "AED",
+      "supplierVat": 0,
+      "buyer": {
+        "name": "MILTON BUYERS",
+        "uniqueId": "PDAMB63626",
+        "email": "miltonbuyers@yopmail.com"
+      },
+      "lines": [
+        {
+          "invoiceNumber": "PALM-INV-1801",
+          "item": "Aircraft Charter Fee",
+          "qty": 11,
+          "rate": 300,
+          "amount": 3300,
+          "origin": "ORD",
+          "destination": "LHR",
+          "shipper": "Desert Rose Exports",
+          "consignee": "Bluefield Distribution"
+        },
+        {
+          "invoiceNumber": "PALM-INV-1802",
+          "item": "Pallet Build-up Charges",
+          "qty": 22,
+          "rate": 625,
+          "amount": 13750,
+          "origin": "AMS",
+          "destination": "JFK",
+          "shipper": "Marina Global Goods",
+          "consignee": "Summit Medical Stores"
+        },
+        {
+          "invoiceNumber": "PALM-INV-1803",
+          "item": "Cargo Insurance",
+          "qty": 33,
+          "rate": 450,
+          "amount": 14850,
+          "origin": "DXB",
+          "destination": "SIN",
+          "shipper": "Creek Side Industries",
+          "consignee": "Evergreen Markets"
+        }
+      ]
+    },
+    "compliance": "No"
+  },
+  {
+    "no": 19,
+    "id": "HF-19",
+    "shortName": "Corvane Aviation",
+    "legalName": "Corvane Aviation FZE",
+    "folder": "19-corvane-aviation",
+    "email": "corvane.aviation@yopmail.com",
+    "password": "Test123@",
+    "mobile": "503957413",
+    "brand": {
+      "primary": "#212529",
+      "accent": "#ADB5BD",
+      "emblem": "tail"
+    },
+    "business": {
+      "commercialLicenseNumber": "DXB-CL-746087",
+      "businessTrn": "100348348903889",
+      "vatRegistrationNumber": "VAT-AE-5969091",
+      "address1": "Office 233, Cargo Village Block, Dubai Airport Free Zone",
+      "address2": "Free Zone Unit 019",
+      "city": "Dubai",
+      "zipCode": "017163",
+      "mobileNumber": "554935509",
+      "websiteAddress": "www.corvaneaviation.ae",
+      "yearsInBusiness": "11",
+      "natureOfBusiness": "Ground Handling Services",
+      "annualProjectedVolume": "2815000",
+      "expectedMonthlyTransVolume": "233000",
+      "averageTransVolume": "32100",
+      "maxDailyVolume": "53500",
+      "highestSingleTransactionValue": "136000",
+      "numberOfOutlets": "4",
+      "numberOfEmployees": "183"
+    },
+    "stakeholder": {
+      "name": "Omar Haddad",
+      "dateOfBirth": "1977-08-04",
+      "nationality": "Lebanese",
+      "residency": "United Arab Emirates",
+      "sharePercentage": "100",
+      "idType": "Passport",
+      "idNumber": "P4873289"
+    },
+    "signatory": {
+      "name": "Layla Saleh",
+      "designation": "Finance Director",
+      "email": "corvane.sign@yopmail.com",
+      "dateOfBirth": "1976-12-26",
+      "nationality": "Emirati",
+      "residency": "United Arab Emirates",
+      "idType": "Emirates ID",
+      "idNumber": "784197612899274"
+    },
+    "bank": {
+      "bankMatch": "Emirates NBD",
+      "iban": "AE330260001006906150461",
+      "accountNumber": "1006906150461",
+      "accountName": "Corvane Aviation FZE",
+      "bankBranch": "Deira Main Branch",
+      "bankEmirate": "Dubai",
+      "currency": "AED"
+    },
+    "admin": {
+      "adminName": "Daniel Al Marri",
+      "adminContactNumber": "525854629",
+      "adminEmailAddress": "corvane.admin@yopmail.com",
+      "adminCivilId": "784199435048998"
+    },
+    "invoice": {
+      "templatePdf": "01_Freight_Invoice.pdf",
+      "date": "19-11-2026",
+      "dueDate": "19-12-2026",
+      "currency": "AED",
+      "supplierVat": 0,
+      "buyer": {
+        "name": "MILTON BUYERS",
+        "uniqueId": "PDAMB63626",
+        "email": "miltonbuyers@yopmail.com"
+      },
+      "lines": [
+        {
+          "invoiceNumber": "CORV-INV-1901",
+          "item": "Customs Clearance Fee",
+          "qty": 18,
+          "rate": 225,
+          "amount": 4050,
+          "origin": "DXB",
+          "destination": "BOM",
+          "shipper": "Marina Global Goods",
+          "consignee": "Evergreen Markets"
+        },
+        {
+          "invoiceNumber": "CORV-INV-1902",
+          "item": "Dangerous Goods Handling",
+          "qty": 29,
+          "rate": 550,
+          "amount": 15950,
+          "origin": "DWC",
+          "destination": "FRA",
+          "shipper": "Creek Side Industries",
+          "consignee": "Crescent Auto Parts"
+        },
+        {
+          "invoiceNumber": "CORV-INV-1903",
+          "item": "Terminal Handling Charges",
+          "qty": 40,
+          "rate": 375,
+          "amount": 15000,
+          "origin": "LHR",
+          "destination": "CDG",
+          "shipper": "Oasis Fresh Foods",
+          "consignee": "Lakeside Wholesale"
+        }
+      ]
+    },
+    "compliance": "No"
+  },
+  {
+    "no": 20,
+    "id": "HF-20",
+    "shortName": "Stratovy Air",
+    "legalName": "Stratovy Air LLC",
+    "folder": "20-stratovy-air",
+    "email": "stratovy.air@yopmail.com",
+    "password": "Test123@",
+    "mobile": "523102540",
+    "brand": {
+      "primary": "#3A0CA3",
+      "accent": "#4CC9F0",
+      "emblem": "swoosh"
+    },
+    "business": {
+      "commercialLicenseNumber": "DXB-CL-747460",
+      "businessTrn": "100348356214620",
+      "vatRegistrationNumber": "VAT-AE-5993780",
+      "address1": "Office 240, Aviation House, Umm Ramool",
+      "address2": "Near Dubai Creek",
+      "city": "Dubai",
+      "zipCode": "017540",
+      "mobileNumber": "564974220",
+      "websiteAddress": "www.stratovyair.ae",
+      "yearsInBusiness": "14",
+      "natureOfBusiness": "Aircraft Catering Supplies",
+      "annualProjectedVolume": "2900000",
+      "expectedMonthlyTransVolume": "240000",
+      "averageTransVolume": "33000",
+      "maxDailyVolume": "55000",
+      "highestSingleTransactionValue": "140000",
+      "numberOfOutlets": "1",
+      "numberOfEmployees": "192"
+    },
+    "stakeholder": {
+      "name": "Rashid Al Marri",
+      "dateOfBirth": "1980-09-07",
+      "nationality": "British",
+      "residency": "United Arab Emirates",
+      "sharePercentage": "100",
+      "idType": "Passport",
+      "idNumber": "P4876620"
+    },
+    "signatory": {
+      "name": "Mariam Khoury",
+      "designation": "Operations Director",
+      "email": "stratovy.sign@yopmail.com",
+      "dateOfBirth": "1981-05-06",
+      "nationality": "Emirati",
+      "residency": "United Arab Emirates",
+      "idType": "Emirates ID",
+      "idNumber": "784198112946607"
+    },
+    "bank": {
+      "bankMatch": "Mashreq",
+      "iban": "AE730330001007037158380",
+      "accountNumber": "1007037158380",
+      "accountName": "Stratovy Air LLC",
+      "bankBranch": "Al Garhoud Branch",
+      "bankEmirate": "Dubai",
+      "currency": "AED"
+    },
+    "admin": {
+      "adminName": "Sofia Khoury",
+      "adminContactNumber": "545883820",
+      "adminEmailAddress": "stratovy.admin@yopmail.com",
+      "adminCivilId": "784197535104208"
+    },
+    "invoice": {
+      "templatePdf": "01_Tax_Invoice_Coloured_Flow.pdf",
+      "date": "20-11-2026",
+      "dueDate": "20-12-2026",
+      "currency": "AED",
+      "supplierVat": 0,
+      "buyer": {
+        "name": "MILTON BUYERS",
+        "uniqueId": "PDAMB63626",
+        "email": "miltonbuyers@yopmail.com"
+      },
+      "lines": [
+        {
+          "invoiceNumber": "STRA-INV-2001",
+          "item": "Cold Chain Storage",
+          "qty": 25,
+          "rate": 150,
+          "amount": 3750,
+          "origin": "LHR",
+          "destination": "HKG",
+          "shipper": "Creek Side Industries",
+          "consignee": "Lakeside Wholesale"
+        },
+        {
+          "invoiceNumber": "STRA-INV-2002",
+          "item": "Air Freight Charges",
+          "qty": 36,
+          "rate": 475,
+          "amount": 17100,
+          "origin": "JFK",
+          "destination": "IST",
+          "shipper": "Oasis Fresh Foods",
+          "consignee": "Granite Industrial Co"
+        },
+        {
+          "invoiceNumber": "STRA-INV-2003",
+          "item": "Aircraft Charter Fee",
+          "qty": 7,
+          "rate": 300,
+          "amount": 2100,
+          "origin": "SIN",
+          "destination": "DOH",
+          "shipper": "Al Noor Electronics",
+          "consignee": "Northwind Imports"
+        }
+      ]
+    },
+    "compliance": "No"
+  },
+  {
+    "no": 21,
+    "id": "HF-21",
+    "shortName": "Emberwing Cargo",
+    "legalName": "Emberwing Cargo FZE",
+    "folder": "21-emberwing-cargo",
+    "email": "emberwing.cargo@yopmail.com",
+    "password": "Test123@",
+    "mobile": "543147667",
+    "brand": {
+      "primary": "#9D0208",
+      "accent": "#F48C06",
+      "emblem": "wing"
+    },
+    "business": {
+      "commercialLicenseNumber": "DXB-CL-748833",
+      "businessTrn": "100348363525351",
+      "vatRegistrationNumber": "VAT-AE-6018469",
+      "address1": "Office 247, Falcon Business Centre, Dubai South Logistics District",
+      "address2": "Free Zone Unit 021",
+      "city": "Dubai",
+      "zipCode": "017917",
+      "mobileNumber": "584212931",
+      "websiteAddress": "www.emberwingcargo.ae",
+      "yearsInBusiness": "17",
+      "natureOfBusiness": "Aviation Fuel Logistics",
+      "annualProjectedVolume": "2985000",
+      "expectedMonthlyTransVolume": "247000",
+      "averageTransVolume": "33900",
+      "maxDailyVolume": "56500",
+      "highestSingleTransactionValue": "144000",
+      "numberOfOutlets": "2",
+      "numberOfEmployees": "201"
+    },
+    "stakeholder": {
+      "name": "Khalid Al Mansoori",
+      "dateOfBirth": "1983-10-10",
+      "nationality": "Jordanian",
+      "residency": "United Arab Emirates",
+      "sharePercentage": "100",
+      "idType": "Passport",
+      "idNumber": "P4879951"
+    },
+    "signatory": {
+      "name": "Noura Al Hashimi",
+      "designation": "Managing Director",
+      "email": "emberwing.sign@yopmail.com",
+      "dateOfBirth": "1986-10-13",
+      "nationality": "Emirati",
+      "residency": "United Arab Emirates",
+      "idType": "Emirates ID",
+      "idNumber": "784198612993935"
+    },
+    "bank": {
+      "bankMatch": "First Abu Dhabi",
+      "iban": "AE440350001007168166299",
+      "accountNumber": "1007168166299",
+      "accountName": "Emberwing Cargo FZE",
+      "bankBranch": "Sheikh Zayed Road Branch",
+      "bankEmirate": "Dubai",
+      "currency": "AED"
+    },
+    "admin": {
+      "adminName": "Imran Al Mansoori",
+      "adminContactNumber": "555313011",
+      "adminEmailAddress": "emberwing.admin@yopmail.com",
+      "adminCivilId": "784197635159417"
+    },
+    "invoice": {
+      "templatePdf": "02_Commercial_Invoice_Export.pdf",
+      "date": "21-11-2026",
+      "dueDate": "21-12-2026",
+      "currency": "AED",
+      "supplierVat": 0,
+      "buyer": {
+        "name": "MILTON BUYERS",
+        "uniqueId": "PDAMB63626",
+        "email": "miltonbuyers@yopmail.com"
+      },
+      "lines": [
+        {
+          "invoiceNumber": "EMBE-INV-2101",
+          "item": "Security Screening Fee",
+          "qty": 32,
+          "rate": 575,
+          "amount": 18400,
+          "origin": "SIN",
+          "destination": "JED",
+          "shipper": "Oasis Fresh Foods",
+          "consignee": "Northwind Imports"
+        },
+        {
+          "invoiceNumber": "EMBE-INV-2102",
+          "item": "Ground Handling Fee",
+          "qty": 43,
+          "rate": 400,
+          "amount": 17200,
+          "origin": "BOM",
+          "destination": "KHI",
+          "shipper": "Al Noor Electronics",
+          "consignee": "Harbor Point Retail"
+        },
+        {
+          "invoiceNumber": "EMBE-INV-2103",
+          "item": "Customs Clearance Fee",
+          "qty": 14,
+          "rate": 225,
+          "amount": 3150,
+          "origin": "FRA",
+          "destination": "CAI",
+          "shipper": "Silverline Textiles",
+          "consignee": "Bluefield Distribution"
+        }
+      ]
+    },
+    "compliance": "No"
+  },
+  {
+    "no": 22,
+    "id": "HF-22",
+    "shortName": "Solvane Jet",
+    "legalName": "Solvane Jet LLC",
+    "folder": "22-solvane-jet",
+    "email": "solvane.jet@yopmail.com",
+    "password": "Test123@",
+    "mobile": "553192794",
+    "brand": {
+      "primary": "#E85D04",
+      "accent": "#FFE8D6",
+      "emblem": "sun"
+    },
+    "business": {
+      "commercialLicenseNumber": "DXB-CL-750206",
+      "businessTrn": "100348370836082",
+      "vatRegistrationNumber": "VAT-AE-6043158",
+      "address1": "Office 254, Gate Avenue, Oud Metha",
+      "address2": "Near Al Garhoud Bridge",
+      "city": "Dubai",
+      "zipCode": "018294",
+      "mobileNumber": "504251642",
+      "websiteAddress": "www.solvanejet.ae",
+      "yearsInBusiness": "20",
+      "natureOfBusiness": "Air Freight Forwarding",
+      "annualProjectedVolume": "3070000",
+      "expectedMonthlyTransVolume": "254000",
+      "averageTransVolume": "34800",
+      "maxDailyVolume": "58000",
+      "highestSingleTransactionValue": "148000",
+      "numberOfOutlets": "3",
+      "numberOfEmployees": "210"
+    },
+    "stakeholder": {
+      "name": "Yousef Rahman",
+      "dateOfBirth": "1986-11-13",
+      "nationality": "Egyptian",
+      "residency": "United Arab Emirates",
+      "sharePercentage": "100",
+      "idType": "Passport",
+      "idNumber": "P4883282"
+    },
+    "signatory": {
+      "name": "Hessa Al Shamsi",
+      "designation": "General Manager",
+      "email": "solvane.sign@yopmail.com",
+      "dateOfBirth": "1991-03-20",
+      "nationality": "Emirati",
+      "residency": "United Arab Emirates",
+      "idType": "Emirates ID",
+      "idNumber": "784199113041265"
+    },
+    "bank": {
+      "bankMatch": "Abu Dhabi Commercial",
+      "iban": "AE930300001007299174218",
+      "accountNumber": "1007299174218",
+      "accountName": "Solvane Jet LLC",
+      "bankBranch": "Business Bay Branch",
+      "bankEmirate": "Dubai",
+      "currency": "AED"
+    },
+    "admin": {
+      "adminName": "Zara Al Hashimi",
+      "adminContactNumber": "565342202",
+      "adminEmailAddress": "solvane.admin@yopmail.com",
+      "adminCivilId": "784197735214625"
+    },
+    "invoice": {
+      "templatePdf": "02_Tax_Invoice_Plain_Grid.pdf",
+      "date": "22-11-2026",
+      "dueDate": "22-12-2026",
+      "currency": "AED",
+      "supplierVat": 0,
+      "buyer": {
+        "name": "MILTON BUYERS",
+        "uniqueId": "PDAMB63626",
+        "email": "miltonbuyers@yopmail.com"
+      },
+      "lines": [
+        {
+          "invoiceNumber": "SOLV-INV-2201",
+          "item": "Airway Bill Fee",
+          "qty": 39,
+          "rate": 500,
+          "amount": 19500,
+          "origin": "FRA",
+          "destination": "NBO",
+          "shipper": "Al Noor Electronics",
+          "consignee": "Bluefield Distribution"
+        },
+        {
+          "invoiceNumber": "SOLV-INV-2202",
+          "item": "Fuel Surcharge",
+          "qty": 10,
+          "rate": 325,
+          "amount": 3250,
+          "origin": "CDG",
+          "destination": "SYD",
+          "shipper": "Silverline Textiles",
+          "consignee": "Summit Medical Stores"
+        },
+        {
+          "invoiceNumber": "SOLV-INV-2203",
+          "item": "Cold Chain Storage",
+          "qty": 21,
+          "rate": 150,
+          "amount": 3150,
+          "origin": "HKG",
+          "destination": "ORD",
+          "shipper": "Coastal Pharma Supplies",
+          "consignee": "Evergreen Markets"
+        }
+      ]
+    },
+    "compliance": "No"
+  },
+  {
+    "no": 23,
+    "id": "HF-23",
+    "shortName": "Pearlwing Air",
+    "legalName": "Pearlwing Air LLC",
+    "folder": "23-pearlwing-air",
+    "email": "pearlwing.air@yopmail.com",
+    "password": "Test123@",
+    "mobile": "563237921",
+    "brand": {
+      "primary": "#22333B",
+      "accent": "#EAE0D5",
+      "emblem": "pearl"
+    },
+    "business": {
+      "commercialLicenseNumber": "DXB-CL-751579",
+      "businessTrn": "100348378146813",
+      "vatRegistrationNumber": "VAT-AE-6067847",
+      "address1": "Office 261, Terminal View Building, Al Karama",
+      "address2": "Near Deira City Centre",
+      "city": "Dubai",
+      "zipCode": "018671",
+      "mobileNumber": "524290353",
+      "websiteAddress": "www.pearlwingair.ae",
+      "yearsInBusiness": "23",
+      "natureOfBusiness": "Aircraft Maintenance Services",
+      "annualProjectedVolume": "3155000",
+      "expectedMonthlyTransVolume": "261000",
+      "averageTransVolume": "35700",
+      "maxDailyVolume": "59500",
+      "highestSingleTransactionValue": "152000",
+      "numberOfOutlets": "4",
+      "numberOfEmployees": "219"
+    },
+    "stakeholder": {
+      "name": "Faisal Bin Sulayem",
+      "dateOfBirth": "1989-12-16",
+      "nationality": "Pakistani",
+      "residency": "United Arab Emirates",
+      "sharePercentage": "100",
+      "idType": "Passport",
+      "idNumber": "P4886613"
+    },
+    "signatory": {
+      "name": "Aisha Iyer",
+      "designation": "Chief Executive Officer",
+      "email": "pearlwing.sign@yopmail.com",
+      "dateOfBirth": "1968-08-27",
+      "nationality": "Emirati",
+      "residency": "United Arab Emirates",
+      "idType": "Emirates ID",
+      "idNumber": "784196813088596"
+    },
+    "bank": {
+      "bankMatch": "Dubai Islamic",
+      "iban": "AE700240001007430182137",
+      "accountNumber": "1007430182137",
+      "accountName": "Pearlwing Air LLC",
+      "bankBranch": "Al Barsha Branch",
+      "bankEmirate": "Dubai",
+      "currency": "AED"
+    },
+    "admin": {
+      "adminName": "Victor Rahman",
+      "adminContactNumber": "585371393",
+      "adminEmailAddress": "pearlwing.admin@yopmail.com",
+      "adminCivilId": "784197835269834"
+    },
+    "invoice": {
+      "templatePdf": "03_Tax_Invoice_Boxed_Tally_Style.pdf",
+      "date": "23-11-2026",
+      "dueDate": "23-12-2026",
+      "currency": "AED",
+      "supplierVat": 0,
+      "buyer": {
+        "name": "MILTON BUYERS",
+        "uniqueId": "PDAMB63626",
+        "email": "miltonbuyers@yopmail.com"
+      },
+      "lines": [
+        {
+          "invoiceNumber": "PEAR-INV-2301",
+          "item": "Pallet Build-up Charges",
+          "qty": 6,
+          "rate": 425,
+          "amount": 2550,
+          "origin": "HKG",
+          "destination": "AMS",
+          "shipper": "Silverline Textiles",
+          "consignee": "Evergreen Markets"
+        },
+        {
+          "invoiceNumber": "PEAR-INV-2302",
+          "item": "Cargo Insurance",
+          "qty": 17,
+          "rate": 250,
+          "amount": 4250,
+          "origin": "IST",
+          "destination": "DXB",
+          "shipper": "Coastal Pharma Supplies",
+          "consignee": "Crescent Auto Parts"
+        },
+        {
+          "invoiceNumber": "PEAR-INV-2303",
+          "item": "Security Screening Fee",
+          "qty": 28,
+          "rate": 575,
+          "amount": 16100,
+          "origin": "DOH",
+          "destination": "DWC",
+          "shipper": "Gulf Star Trading",
+          "consignee": "Lakeside Wholesale"
+        }
+      ]
+    },
+    "compliance": "No"
+  },
+  {
+    "no": 24,
+    "id": "HF-24",
+    "shortName": "Khaleeja Skies",
+    "legalName": "Khaleeja Skies FZE",
+    "folder": "24-khaleeja-skies",
+    "email": "khaleeja.skies@yopmail.com",
+    "password": "Test123@",
+    "mobile": "583283048",
+    "brand": {
+      "primary": "#05668D",
+      "accent": "#02C39A",
+      "emblem": "globe"
+    },
+    "business": {
+      "commercialLicenseNumber": "DXB-CL-752952",
+      "businessTrn": "100348385457544",
+      "vatRegistrationNumber": "VAT-AE-6092536",
+      "address1": "Office 268, Horizon Offices, Dubai Multi Commodities Centre",
+      "address2": "Free Zone Unit 024",
+      "city": "Dubai",
+      "zipCode": "019048",
+      "mobileNumber": "544329064",
+      "websiteAddress": "www.khaleejaskies.ae",
+      "yearsInBusiness": "2",
+      "natureOfBusiness": "Passenger Charter Services",
+      "annualProjectedVolume": "3240000",
+      "expectedMonthlyTransVolume": "268000",
+      "averageTransVolume": "36600",
+      "maxDailyVolume": "61000",
+      "highestSingleTransactionValue": "156000",
+      "numberOfOutlets": "1",
+      "numberOfEmployees": "228"
+    },
+    "stakeholder": {
+      "name": "Hamdan Al Nuaimi",
+      "dateOfBirth": "1992-01-19",
+      "nationality": "Filipino",
+      "residency": "United Arab Emirates",
+      "sharePercentage": "100",
+      "idType": "Passport",
+      "idNumber": "P4889944"
+    },
+    "signatory": {
+      "name": "Salma Al Zaabi",
+      "designation": "Finance Director",
+      "email": "khaleeja.sign@yopmail.com",
+      "dateOfBirth": "1973-01-07",
+      "nationality": "Emirati",
+      "residency": "United Arab Emirates",
+      "idType": "Emirates ID",
+      "idNumber": "784197313135929"
+    },
+    "bank": {
+      "bankMatch": "Commercial Bank of Dubai",
+      "iban": "AE190230001007561190056",
+      "accountNumber": "1007561190056",
+      "accountName": "Khaleeja Skies FZE",
+      "bankBranch": "Port Saeed Branch",
+      "bankEmirate": "Dubai",
+      "currency": "AED"
+    },
+    "admin": {
+      "adminName": "Elena Al Shamsi",
+      "adminContactNumber": "505400584",
+      "adminEmailAddress": "khaleeja.admin@yopmail.com",
+      "adminCivilId": "784197935325049"
+    },
+    "invoice": {
+      "templatePdf": "04_Tax_Invoice_Minimal_Slate.pdf",
+      "date": "24-11-2026",
+      "dueDate": "24-12-2026",
+      "currency": "AED",
+      "supplierVat": 0,
+      "buyer": {
+        "name": "MILTON BUYERS",
+        "uniqueId": "PDAMB63626",
+        "email": "miltonbuyers@yopmail.com"
+      },
+      "lines": [
+        {
+          "invoiceNumber": "KHAL-INV-2401",
+          "item": "Dangerous Goods Handling",
+          "qty": 13,
+          "rate": 350,
+          "amount": 4550,
+          "origin": "DOH",
+          "destination": "LHR",
+          "shipper": "Coastal Pharma Supplies",
+          "consignee": "Lakeside Wholesale"
+        },
+        {
+          "invoiceNumber": "KHAL-INV-2402",
+          "item": "Terminal Handling Charges",
+          "qty": 24,
+          "rate": 175,
+          "amount": 4200,
+          "origin": "JED",
+          "destination": "JFK",
+          "shipper": "Gulf Star Trading",
+          "consignee": "Granite Industrial Co"
+        },
+        {
+          "invoiceNumber": "KHAL-INV-2403",
+          "item": "Airway Bill Fee",
+          "qty": 35,
+          "rate": 500,
+          "amount": 17500,
+          "origin": "KHI",
+          "destination": "SIN",
+          "shipper": "Desert Rose Exports",
+          "consignee": "Northwind Imports"
+        }
+      ]
+    },
+    "compliance": "No"
+  },
+  {
+    "no": 25,
+    "id": "HF-25",
+    "shortName": "Falaqra Air",
+    "legalName": "Falaqra Air LLC",
+    "folder": "25-falaqra-air",
+    "email": "falaqra.air@yopmail.com",
+    "password": "Test123@",
+    "mobile": "503328175",
+    "brand": {
+      "primary": "#540B0E",
+      "accent": "#E09F3E",
+      "emblem": "star"
+    },
+    "business": {
+      "commercialLicenseNumber": "DXB-CL-754325",
+      "businessTrn": "100348392768275",
+      "vatRegistrationNumber": "VAT-AE-6117225",
+      "address1": "Office 275, Sky Tower, Al Garhoud",
+      "address2": "Near Dubai Creek",
+      "city": "Dubai",
+      "zipCode": "019425",
+      "mobileNumber": "554367775",
+      "websiteAddress": "www.falaqraair.ae",
+      "yearsInBusiness": "5",
+      "natureOfBusiness": "Air Cargo and Freight Services",
+      "annualProjectedVolume": "3325000",
+      "expectedMonthlyTransVolume": "275000",
+      "averageTransVolume": "37500",
+      "maxDailyVolume": "62500",
+      "highestSingleTransactionValue": "160000",
+      "numberOfOutlets": "2",
+      "numberOfEmployees": "237"
+    },
+    "stakeholder": {
+      "name": "Tariq Petrova",
+      "dateOfBirth": "1970-02-22",
+      "nationality": "Emirati",
+      "residency": "United Arab Emirates",
+      "sharePercentage": "100",
+      "idType": "Passport",
+      "idNumber": "P4893275"
+    },
+    "signatory": {
+      "name": "Reem Al Falasi",
+      "designation": "Operations Director",
+      "email": "falaqra.sign@yopmail.com",
+      "dateOfBirth": "1978-06-14",
+      "nationality": "Emirati",
+      "residency": "United Arab Emirates",
+      "idType": "Emirates ID",
+      "idNumber": "784197813183254"
+    },
+    "bank": {
+      "bankMatch": "Emirates NBD",
+      "iban": "AE620260001007692197975",
+      "accountNumber": "1007692197975",
+      "accountName": "Falaqra Air LLC",
+      "bankBranch": "Deira Main Branch",
+      "bankEmirate": "Dubai",
+      "currency": "AED"
+    },
+    "admin": {
+      "adminName": "Kiran Bin Sulayem",
+      "adminContactNumber": "525429775",
+      "adminEmailAddress": "falaqra.admin@yopmail.com",
+      "adminCivilId": "784198035380256"
+    },
+    "invoice": {
+      "templatePdf": "05_Tax_Invoice_Orange_Ruled.pdf",
+      "date": "01-11-2026",
+      "dueDate": "01-12-2026",
+      "currency": "AED",
+      "supplierVat": 0,
+      "buyer": {
+        "name": "MILTON BUYERS",
+        "uniqueId": "PDAMB63626",
+        "email": "miltonbuyers@yopmail.com"
+      },
+      "lines": [
+        {
+          "invoiceNumber": "FALA-INV-2501",
+          "item": "Air Freight Charges",
+          "qty": 20,
+          "rate": 275,
+          "amount": 5500,
+          "origin": "KHI",
+          "destination": "BOM",
+          "shipper": "Gulf Star Trading",
+          "consignee": "Northwind Imports"
+        },
+        {
+          "invoiceNumber": "FALA-INV-2502",
+          "item": "Aircraft Charter Fee",
+          "qty": 31,
+          "rate": 600,
+          "amount": 18600,
+          "origin": "CAI",
+          "destination": "FRA",
+          "shipper": "Desert Rose Exports",
+          "consignee": "Harbor Point Retail"
+        },
+        {
+          "invoiceNumber": "FALA-INV-2503",
+          "item": "Pallet Build-up Charges",
+          "qty": 42,
+          "rate": 425,
+          "amount": 17850,
+          "origin": "NBO",
+          "destination": "CDG",
+          "shipper": "Marina Global Goods",
+          "consignee": "Bluefield Distribution"
+        }
+      ]
+    },
+    "compliance": "No"
+  },
+  {
+    "no": 26,
+    "id": "HF-26",
+    "shortName": "Tailora Jet",
+    "legalName": "Tailora Jet FZE",
+    "folder": "26-tailora-jet",
+    "email": "tailora.jet@yopmail.com",
+    "password": "Test123@",
+    "mobile": "523373302",
+    "brand": {
+      "primary": "#14213D",
+      "accent": "#FCA311",
+      "emblem": "tail"
+    },
+    "business": {
+      "commercialLicenseNumber": "DXB-CL-755698",
+      "businessTrn": "100348400079006",
+      "vatRegistrationNumber": "VAT-AE-6141914",
+      "address1": "Office 282, Runway Plaza, Jebel Ali Free Zone",
+      "address2": "Free Zone Unit 026",
+      "city": "Dubai",
+      "zipCode": "019802",
+      "mobileNumber": "564406486",
+      "websiteAddress": "www.tailorajet.ae",
+      "yearsInBusiness": "8",
+      "natureOfBusiness": "Charter Flight Operations",
+      "annualProjectedVolume": "3410000",
+      "expectedMonthlyTransVolume": "282000",
+      "averageTransVolume": "38400",
+      "maxDailyVolume": "64000",
+      "highestSingleTransactionValue": "164000",
+      "numberOfOutlets": "3",
+      "numberOfEmployees": "246"
+    },
+    "stakeholder": {
+      "name": "Saeed Menon",
+      "dateOfBirth": "1973-03-25",
+      "nationality": "Indian",
+      "residency": "United Arab Emirates",
+      "sharePercentage": "100",
+      "idType": "Passport",
+      "idNumber": "P4896606"
+    },
+    "signatory": {
+      "name": "Amna Costa",
+      "designation": "Managing Director",
+      "email": "tailora.sign@yopmail.com",
+      "dateOfBirth": "1983-11-21",
+      "nationality": "Emirati",
+      "residency": "United Arab Emirates",
+      "idType": "Emirates ID",
+      "idNumber": "784198313230587"
+    },
+    "bank": {
+      "bankMatch": "Mashreq",
+      "iban": "AE050330001007823205894",
+      "accountNumber": "1007823205894",
+      "accountName": "Tailora Jet FZE",
+      "bankBranch": "Al Garhoud Branch",
+      "bankEmirate": "Dubai",
+      "currency": "AED"
+    },
+    "admin": {
+      "adminName": "Hana Iyer",
+      "adminContactNumber": "545458966",
+      "adminEmailAddress": "tailora.admin@yopmail.com",
+      "adminCivilId": "784198135435463"
+    },
+    "invoice": {
+      "templatePdf": "06_Tax_Invoice_Burgundy_Framed.pdf",
+      "date": "02-11-2026",
+      "dueDate": "02-12-2026",
+      "currency": "AED",
+      "supplierVat": 0,
+      "buyer": {
+        "name": "MILTON BUYERS",
+        "uniqueId": "PDAMB63626",
+        "email": "miltonbuyers@yopmail.com"
+      },
+      "lines": [
+        {
+          "invoiceNumber": "TAIL-INV-2601",
+          "item": "Ground Handling Fee",
+          "qty": 27,
+          "rate": 200,
+          "amount": 5400,
+          "origin": "NBO",
+          "destination": "HKG",
+          "shipper": "Desert Rose Exports",
+          "consignee": "Bluefield Distribution"
+        },
+        {
+          "invoiceNumber": "TAIL-INV-2602",
+          "item": "Customs Clearance Fee",
+          "qty": 38,
+          "rate": 525,
+          "amount": 19950,
+          "origin": "SYD",
+          "destination": "IST",
+          "shipper": "Marina Global Goods",
+          "consignee": "Summit Medical Stores"
+        },
+        {
+          "invoiceNumber": "TAIL-INV-2603",
+          "item": "Dangerous Goods Handling",
+          "qty": 9,
+          "rate": 350,
+          "amount": 3150,
+          "origin": "ORD",
+          "destination": "DOH",
+          "shipper": "Creek Side Industries",
+          "consignee": "Evergreen Markets"
+        }
+      ]
+    },
+    "compliance": "No"
+  },
+  {
+    "no": 27,
+    "id": "HF-27",
+    "shortName": "Bluvara Wings",
+    "legalName": "Bluvara Wings LLC",
+    "folder": "27-bluvara-wings",
+    "email": "bluvara.wings@yopmail.com",
+    "password": "Test123@",
+    "mobile": "543418429",
+    "brand": {
+      "primary": "#1D3557",
+      "accent": "#A8DADC",
+      "emblem": "wing"
+    },
+    "business": {
+      "commercialLicenseNumber": "DXB-CL-757071",
+      "businessTrn": "100348407389737",
+      "vatRegistrationNumber": "VAT-AE-6166603",
+      "address1": "Office 289, Cargo Village Block, Al Quoz Industrial Area 3",
+      "address2": "Near Al Garhoud Bridge",
+      "city": "Dubai",
+      "zipCode": "020179",
+      "mobileNumber": "584445197",
+      "websiteAddress": "www.bluvarawings.ae",
+      "yearsInBusiness": "11",
+      "natureOfBusiness": "Ground Handling Services",
+      "annualProjectedVolume": "3495000",
+      "expectedMonthlyTransVolume": "289000",
+      "averageTransVolume": "39300",
+      "maxDailyVolume": "65500",
+      "highestSingleTransactionValue": "168000",
+      "numberOfOutlets": "4",
+      "numberOfEmployees": "255"
+    },
+    "stakeholder": {
+      "name": "Majid Al Ketbi",
+      "dateOfBirth": "1976-04-01",
+      "nationality": "Lebanese",
+      "residency": "United Arab Emirates",
+      "sharePercentage": "100",
+      "idType": "Passport",
+      "idNumber": "P4899937"
+    },
+    "signatory": {
+      "name": "Fatma Fernandes",
+      "designation": "General Manager",
+      "email": "bluvara.sign@yopmail.com",
+      "dateOfBirth": "1988-04-01",
+      "nationality": "Emirati",
+      "residency": "United Arab Emirates",
+      "idType": "Emirates ID",
+      "idNumber": "784198813277914"
+    },
+    "bank": {
+      "bankMatch": "First Abu Dhabi",
+      "iban": "AE730350001007954213813",
+      "accountNumber": "1007954213813",
+      "accountName": "Bluvara Wings LLC",
+      "bankBranch": "Sheikh Zayed Road Branch",
+      "bankEmirate": "Dubai",
+      "currency": "AED"
+    },
+    "admin": {
+      "adminName": "Adel Al Nuaimi",
+      "adminContactNumber": "555488157",
+      "adminEmailAddress": "bluvara.admin@yopmail.com",
+      "adminCivilId": "784198235490673"
+    },
+    "invoice": {
+      "templatePdf": "07_Tax_Invoice_Amber_Dark_Header.pdf",
+      "date": "03-11-2026",
+      "dueDate": "03-12-2026",
+      "currency": "AED",
+      "supplierVat": 0,
+      "buyer": {
+        "name": "MILTON BUYERS",
+        "uniqueId": "PDAMB63626",
+        "email": "miltonbuyers@yopmail.com"
+      },
+      "lines": [
+        {
+          "invoiceNumber": "BLUV-INV-2701",
+          "item": "Fuel Surcharge",
+          "qty": 34,
+          "rate": 625,
+          "amount": 21250,
+          "origin": "ORD",
+          "destination": "JED",
+          "shipper": "Marina Global Goods",
+          "consignee": "Evergreen Markets"
+        },
+        {
+          "invoiceNumber": "BLUV-INV-2702",
+          "item": "Cold Chain Storage",
+          "qty": 5,
+          "rate": 450,
+          "amount": 2250,
+          "origin": "AMS",
+          "destination": "KHI",
+          "shipper": "Creek Side Industries",
+          "consignee": "Crescent Auto Parts"
+        },
+        {
+          "invoiceNumber": "BLUV-INV-2703",
+          "item": "Air Freight Charges",
+          "qty": 16,
+          "rate": 275,
+          "amount": 4400,
+          "origin": "DXB",
+          "destination": "CAI",
+          "shipper": "Oasis Fresh Foods",
+          "consignee": "Lakeside Wholesale"
+        }
+      ]
+    },
+    "compliance": "No"
+  },
+  {
+    "no": 28,
+    "id": "HF-28",
+    "shortName": "Marivo Air",
+    "legalName": "Marivo Air LLC",
+    "folder": "28-marivo-air",
+    "email": "marivo.air@yopmail.com",
+    "password": "Test123@",
+    "mobile": "553463556",
+    "brand": {
+      "primary": "#264653",
+      "accent": "#E9C46A",
+      "emblem": "swoosh"
+    },
+    "business": {
+      "commercialLicenseNumber": "DXB-CL-758444",
+      "businessTrn": "100348414700468",
+      "vatRegistrationNumber": "VAT-AE-6191292",
+      "address1": "Office 296, Aviation House, Business Bay",
+      "address2": "Near Deira City Centre",
+      "city": "Dubai",
+      "zipCode": "020556",
+      "mobileNumber": "504483908",
+      "websiteAddress": "www.marivoair.ae",
+      "yearsInBusiness": "14",
+      "natureOfBusiness": "Aircraft Catering Supplies",
+      "annualProjectedVolume": "3580000",
+      "expectedMonthlyTransVolume": "296000",
+      "averageTransVolume": "40200",
+      "maxDailyVolume": "67000",
+      "highestSingleTransactionValue": "172000",
+      "numberOfOutlets": "1",
+      "numberOfEmployees": "264"
+    },
+    "stakeholder": {
+      "name": "Nasser Nair",
+      "dateOfBirth": "1979-05-04",
+      "nationality": "British",
+      "residency": "United Arab Emirates",
+      "sharePercentage": "100",
+      "idType": "Passport",
+      "idNumber": "P4903268"
+    },
+    "signatory": {
+      "name": "Shamma Al Suwaidi",
+      "designation": "Chief Executive Officer",
+      "email": "marivo.sign@yopmail.com",
+      "dateOfBirth": "1965-09-08",
+      "nationality": "Emirati",
+      "residency": "United Arab Emirates",
+      "idType": "Emirates ID",
+      "idNumber": "784196513325249"
+    },
+    "bank": {
+      "bankMatch": "Abu Dhabi Commercial",
+      "iban": "AE250300001008085221732",
+      "accountNumber": "1008085221732",
+      "accountName": "Marivo Air LLC",
+      "bankBranch": "Business Bay Branch",
+      "bankEmirate": "Dubai",
+      "currency": "AED"
+    },
+    "admin": {
+      "adminName": "Lina Al Zaabi",
+      "adminContactNumber": "565517348",
+      "adminEmailAddress": "marivo.admin@yopmail.com",
+      "adminCivilId": "784198335545889"
+    },
+    "invoice": {
+      "templatePdf": "08_Tax_Invoice_Minimal_Red_Accent.pdf",
+      "date": "04-11-2026",
+      "dueDate": "04-12-2026",
+      "currency": "AED",
+      "supplierVat": 0,
+      "buyer": {
+        "name": "MILTON BUYERS",
+        "uniqueId": "PDAMB63626",
+        "email": "miltonbuyers@yopmail.com"
+      },
+      "lines": [
+        {
+          "invoiceNumber": "MARI-INV-2801",
+          "item": "Cargo Insurance",
+          "qty": 41,
+          "rate": 550,
+          "amount": 22550,
+          "origin": "DXB",
+          "destination": "NBO",
+          "shipper": "Creek Side Industries",
+          "consignee": "Lakeside Wholesale"
+        },
+        {
+          "invoiceNumber": "MARI-INV-2802",
+          "item": "Security Screening Fee",
+          "qty": 12,
+          "rate": 375,
+          "amount": 4500,
+          "origin": "DWC",
+          "destination": "SYD",
+          "shipper": "Oasis Fresh Foods",
+          "consignee": "Granite Industrial Co"
+        },
+        {
+          "invoiceNumber": "MARI-INV-2803",
+          "item": "Ground Handling Fee",
+          "qty": 23,
+          "rate": 200,
+          "amount": 4600,
+          "origin": "LHR",
+          "destination": "ORD",
+          "shipper": "Al Noor Electronics",
+          "consignee": "Northwind Imports"
+        }
+      ]
+    },
+    "compliance": "No"
+  },
+  {
+    "no": 29,
+    "id": "HF-29",
+    "shortName": "Sablon Cargo",
+    "legalName": "Sablon Cargo FZE",
+    "folder": "29-sablon-cargo",
+    "email": "sablon.cargo@yopmail.com",
+    "password": "Test123@",
+    "mobile": "563508683",
+    "brand": {
+      "primary": "#583101",
+      "accent": "#BC8A5F",
+      "emblem": "dune"
+    },
+    "business": {
+      "commercialLicenseNumber": "DXB-CL-759817",
+      "businessTrn": "100348422011199",
+      "vatRegistrationNumber": "VAT-AE-6215981",
+      "address1": "Office 303, Falcon Business Centre, Dubai CommerCity",
+      "address2": "Free Zone Unit 029",
+      "city": "Dubai",
+      "zipCode": "020933",
+      "mobileNumber": "524522619",
+      "websiteAddress": "www.sabloncargo.ae",
+      "yearsInBusiness": "17",
+      "natureOfBusiness": "Aviation Fuel Logistics",
+      "annualProjectedVolume": "3665000",
+      "expectedMonthlyTransVolume": "303000",
+      "averageTransVolume": "41100",
+      "maxDailyVolume": "68500",
+      "highestSingleTransactionValue": "176000",
+      "numberOfOutlets": "2",
+      "numberOfEmployees": "273"
+    },
+    "stakeholder": {
+      "name": "Arjun Haddad",
+      "dateOfBirth": "1982-06-07",
+      "nationality": "Jordanian",
+      "residency": "United Arab Emirates",
+      "sharePercentage": "100",
+      "idType": "Passport",
+      "idNumber": "P4906599"
+    },
+    "signatory": {
+      "name": "Priya Saleh",
+      "designation": "Finance Director",
+      "email": "sablon.sign@yopmail.com",
+      "dateOfBirth": "1970-02-15",
+      "nationality": "Emirati",
+      "residency": "United Arab Emirates",
+      "idType": "Emirates ID",
+      "idNumber": "784197013372574"
+    },
+    "bank": {
+      "bankMatch": "Dubai Islamic",
+      "iban": "AE020240001008216229651",
+      "accountNumber": "1008216229651",
+      "accountName": "Sablon Cargo FZE",
+      "bankBranch": "Al Barsha Branch",
+      "bankEmirate": "Dubai",
+      "currency": "AED"
+    },
+    "admin": {
+      "adminName": "Rami Petrova",
+      "adminContactNumber": "585546539",
+      "adminEmailAddress": "sablon.admin@yopmail.com",
+      "adminCivilId": "784198435601095"
+    },
+    "invoice": {
+      "templatePdf": "09_Rent_Invoice_Property.pdf",
+      "date": "05-11-2026",
+      "dueDate": "05-12-2026",
+      "currency": "AED",
+      "supplierVat": 0,
+      "buyer": {
+        "name": "MILTON BUYERS",
+        "uniqueId": "PDAMB63626",
+        "email": "miltonbuyers@yopmail.com"
+      },
+      "lines": [
+        {
+          "invoiceNumber": "SABL-INV-2901",
+          "item": "Terminal Handling Charges",
+          "qty": 8,
+          "rate": 475,
+          "amount": 3800,
+          "origin": "LHR",
+          "destination": "AMS",
+          "shipper": "Oasis Fresh Foods",
+          "consignee": "Northwind Imports"
+        },
+        {
+          "invoiceNumber": "SABL-INV-2902",
+          "item": "Airway Bill Fee",
+          "qty": 19,
+          "rate": 300,
+          "amount": 5700,
+          "origin": "JFK",
+          "destination": "DXB",
+          "shipper": "Al Noor Electronics",
+          "consignee": "Harbor Point Retail"
+        },
+        {
+          "invoiceNumber": "SABL-INV-2903",
+          "item": "Fuel Surcharge",
+          "qty": 30,
+          "rate": 625,
+          "amount": 18750,
+          "origin": "SIN",
+          "destination": "DWC",
+          "shipper": "Silverline Textiles",
+          "consignee": "Bluefield Distribution"
+        }
+      ]
+    },
+    "compliance": "No"
+  },
+  {
+    "no": 30,
+    "id": "HF-30",
+    "shortName": "Zaffira Jet",
+    "legalName": "Zaffira Jet LLC",
+    "folder": "30-zaffira-jet",
+    "email": "zaffira.jet@yopmail.com",
+    "password": "Test123@",
+    "mobile": "583553810",
+    "brand": {
+      "primary": "#0A9396",
+      "accent": "#EE9B00",
+      "emblem": "crescent"
+    },
+    "business": {
+      "commercialLicenseNumber": "DXB-CL-761190",
+      "businessTrn": "100348429321930",
+      "vatRegistrationNumber": "VAT-AE-6240670",
+      "address1": "Office 310, Gate Avenue, Bur Dubai",
+      "address2": "Near Dubai Creek",
+      "city": "Dubai",
+      "zipCode": "021310",
+      "mobileNumber": "544561330",
+      "websiteAddress": "www.zaffirajet.ae",
+      "yearsInBusiness": "20",
+      "natureOfBusiness": "Air Freight Forwarding",
+      "annualProjectedVolume": "3750000",
+      "expectedMonthlyTransVolume": "310000",
+      "averageTransVolume": "42000",
+      "maxDailyVolume": "70000",
+      "highestSingleTransactionValue": "180000",
+      "numberOfOutlets": "3",
+      "numberOfEmployees": "282"
+    },
+    "stakeholder": {
+      "name": "Daniel Al Marri",
+      "dateOfBirth": "1985-07-10",
+      "nationality": "Egyptian",
+      "residency": "United Arab Emirates",
+      "sharePercentage": "100",
+      "idType": "Passport",
+      "idNumber": "P4909930"
+    },
+    "signatory": {
+      "name": "Sofia Khoury",
+      "designation": "Operations Director",
+      "email": "zaffira.sign@yopmail.com",
+      "dateOfBirth": "1975-07-22",
+      "nationality": "Emirati",
+      "residency": "United Arab Emirates",
+      "idType": "Emirates ID",
+      "idNumber": "784197513419909"
+    },
+    "bank": {
+      "bankMatch": "Commercial Bank of Dubai",
+      "iban": "AE480230001008347237570",
+      "accountNumber": "1008347237570",
+      "accountName": "Zaffira Jet LLC",
+      "bankBranch": "Port Saeed Branch",
+      "bankEmirate": "Dubai",
+      "currency": "AED"
+    },
+    "admin": {
+      "adminName": "Dana Al Falasi",
+      "adminContactNumber": "505575730",
+      "adminEmailAddress": "zaffira.admin@yopmail.com",
+      "adminCivilId": "784198535656304"
+    },
+    "invoice": {
+      "templatePdf": "10_Bilingual_Tax_Invoice_Arabic_English.pdf",
+      "date": "06-11-2026",
+      "dueDate": "06-12-2026",
+      "currency": "AED",
+      "supplierVat": 0,
+      "buyer": {
+        "name": "MILTON BUYERS",
+        "uniqueId": "PDAMB63626",
+        "email": "miltonbuyers@yopmail.com"
+      },
+      "lines": [
+        {
+          "invoiceNumber": "ZAFF-INV-3001",
+          "item": "Aircraft Charter Fee",
+          "qty": 15,
+          "rate": 400,
+          "amount": 6000,
+          "origin": "SIN",
+          "destination": "LHR",
+          "shipper": "Al Noor Electronics",
+          "consignee": "Bluefield Distribution"
+        },
+        {
+          "invoiceNumber": "ZAFF-INV-3002",
+          "item": "Pallet Build-up Charges",
+          "qty": 26,
+          "rate": 225,
+          "amount": 5850,
+          "origin": "BOM",
+          "destination": "JFK",
+          "shipper": "Silverline Textiles",
+          "consignee": "Summit Medical Stores"
+        },
+        {
+          "invoiceNumber": "ZAFF-INV-3003",
+          "item": "Cargo Insurance",
+          "qty": 37,
+          "rate": 550,
+          "amount": 20350,
+          "origin": "FRA",
+          "destination": "SIN",
+          "shipper": "Coastal Pharma Supplies",
+          "consignee": "Evergreen Markets"
+        }
+      ]
+    },
+    "compliance": "No"
+  },
+  {
+    "no": 31,
+    "id": "HF-31",
+    "shortName": "Jetvana Air",
+    "legalName": "Jetvana Air LLC",
+    "folder": "31-jetvana-air",
+    "email": "jetvana.air@yopmail.com",
+    "password": "Test123@",
+    "mobile": "503598937",
+    "brand": {
+      "primary": "#0F4C81",
+      "accent": "#F6A01A",
+      "emblem": "swoosh"
+    },
+    "business": {
+      "commercialLicenseNumber": "DXB-CL-762563",
+      "businessTrn": "100348436632661",
+      "vatRegistrationNumber": "VAT-AE-6265359",
+      "address1": "Office 317, Terminal View Building, Port Saeed",
+      "address2": "Near Dubai International Airport",
+      "city": "Dubai",
+      "zipCode": "021687",
+      "mobileNumber": "554600041",
+      "websiteAddress": "www.jetvanaair.ae",
+      "yearsInBusiness": "23",
+      "natureOfBusiness": "Aircraft Maintenance Services",
+      "annualProjectedVolume": "3835000",
+      "expectedMonthlyTransVolume": "317000",
+      "averageTransVolume": "42900",
+      "maxDailyVolume": "71500",
+      "highestSingleTransactionValue": "184000",
+      "numberOfOutlets": "4",
+      "numberOfEmployees": "291"
+    },
+    "stakeholder": {
+      "name": "Imran Al Mansoori",
+      "dateOfBirth": "1988-08-13",
+      "nationality": "Pakistani",
+      "residency": "United Arab Emirates",
+      "sharePercentage": "100",
+      "idType": "Passport",
+      "idNumber": "P4913261"
+    },
+    "signatory": {
+      "name": "Zara Al Hashimi",
+      "designation": "Managing Director",
+      "email": "jetvana.sign@yopmail.com",
+      "dateOfBirth": "1980-12-02",
+      "nationality": "Emirati",
+      "residency": "United Arab Emirates",
+      "idType": "Emirates ID",
+      "idNumber": "784198013467232"
+    },
+    "bank": {
+      "bankMatch": "Emirates NBD",
+      "iban": "AE910260001008478245489",
+      "accountNumber": "1008478245489",
+      "accountName": "Jetvana Air LLC",
+      "bankBranch": "Deira Main Branch",
+      "bankEmirate": "Dubai",
+      "currency": "AED"
+    },
+    "admin": {
+      "adminName": "Karim Menon",
+      "adminContactNumber": "525604921",
+      "adminEmailAddress": "jetvana.admin@yopmail.com",
+      "adminCivilId": "784198635711512"
+    },
+    "invoice": {
+      "templatePdf": "31_Air_Freight_Invoice_Classic_Navy.pdf",
+      "templateDir": "invoice-template/freight-pdf",
+      "freightStyle": "Classic_Navy",
+      "date": "07-11-2026",
+      "dueDate": "07-12-2026",
+      "currency": "AED",
+      "supplierVat": 0,
+      "buyer": {
+        "name": "MILTON BUYERS",
+        "uniqueId": "PDAMB63626",
+        "email": "miltonbuyers@yopmail.com"
+      },
+      "lines": [
+        {
+          "invoiceNumber": "JETV-INV-3101",
+          "item": "Customs Clearance Fee",
+          "qty": 22,
+          "rate": 325,
+          "amount": 7150,
+          "origin": "FRA",
+          "destination": "BOM",
+          "shipper": "Silverline Textiles",
+          "consignee": "Evergreen Markets"
+        },
+        {
+          "invoiceNumber": "JETV-INV-3102",
+          "item": "Dangerous Goods Handling",
+          "qty": 33,
+          "rate": 150,
+          "amount": 4950,
+          "origin": "CDG",
+          "destination": "FRA",
+          "shipper": "Coastal Pharma Supplies",
+          "consignee": "Crescent Auto Parts"
+        },
+        {
+          "invoiceNumber": "JETV-INV-3103",
+          "item": "Terminal Handling Charges",
+          "qty": 44,
+          "rate": 475,
+          "amount": 20900,
+          "origin": "HKG",
+          "destination": "CDG",
+          "shipper": "Gulf Star Trading",
+          "consignee": "Lakeside Wholesale"
+        }
+      ]
+    },
+    "compliance": "No"
+  },
+  {
+    "no": 32,
+    "id": "HF-32",
+    "shortName": "Aerovex Cargo",
+    "legalName": "Aerovex Cargo FZE",
+    "folder": "32-aerovex-cargo",
+    "email": "aerovex.cargo@yopmail.com",
+    "password": "Test123@",
+    "mobile": "523644064",
+    "brand": {
+      "primary": "#1B263B",
+      "accent": "#E63946",
+      "emblem": "tail"
+    },
+    "business": {
+      "commercialLicenseNumber": "DXB-CL-763936",
+      "businessTrn": "100348443943392",
+      "vatRegistrationNumber": "VAT-AE-6290048",
+      "address1": "Office 324, Horizon Offices, Jebel Ali Free Zone",
+      "address2": "Free Zone Unit 032",
+      "city": "Dubai",
+      "zipCode": "022064",
+      "mobileNumber": "564638752",
+      "websiteAddress": "www.aerovexcargo.ae",
+      "yearsInBusiness": "2",
+      "natureOfBusiness": "Passenger Charter Services",
+      "annualProjectedVolume": "3920000",
+      "expectedMonthlyTransVolume": "324000",
+      "averageTransVolume": "43800",
+      "maxDailyVolume": "73000",
+      "highestSingleTransactionValue": "188000",
+      "numberOfOutlets": "1",
+      "numberOfEmployees": "300"
+    },
+    "stakeholder": {
+      "name": "Victor Rahman",
+      "dateOfBirth": "1991-09-16",
+      "nationality": "Filipino",
+      "residency": "United Arab Emirates",
+      "sharePercentage": "100",
+      "idType": "Passport",
+      "idNumber": "P4916592"
+    },
+    "signatory": {
+      "name": "Elena Al Shamsi",
+      "designation": "General Manager",
+      "email": "aerovex.sign@yopmail.com",
+      "dateOfBirth": "1985-05-09",
+      "nationality": "Emirati",
+      "residency": "United Arab Emirates",
+      "idType": "Emirates ID",
+      "idNumber": "784198513514566"
+    },
+    "bank": {
+      "bankMatch": "Mashreq",
+      "iban": "AE340330001008609253408",
+      "accountNumber": "1008609253408",
+      "accountName": "Aerovex Cargo FZE",
+      "bankBranch": "Al Garhoud Branch",
+      "bankEmirate": "Dubai",
+      "currency": "AED"
+    },
+    "admin": {
+      "adminName": "Yara Costa",
+      "adminContactNumber": "545634112",
+      "adminEmailAddress": "aerovex.admin@yopmail.com",
+      "adminCivilId": "784198735766721"
+    },
+    "invoice": {
+      "templatePdf": "32_Air_Freight_Invoice_Red_Band.pdf",
+      "templateDir": "invoice-template/freight-pdf",
+      "freightStyle": "Red_Band",
+      "date": "08-11-2026",
+      "dueDate": "08-12-2026",
+      "currency": "AED",
+      "supplierVat": 0,
+      "buyer": {
+        "name": "MILTON BUYERS",
+        "uniqueId": "PDAMB63626",
+        "email": "miltonbuyers@yopmail.com"
+      },
+      "lines": [
+        {
+          "invoiceNumber": "AERO-INV-3201",
+          "item": "Cold Chain Storage",
+          "qty": 29,
+          "rate": 250,
+          "amount": 7250,
+          "origin": "HKG",
+          "destination": "HKG",
+          "shipper": "Coastal Pharma Supplies",
+          "consignee": "Lakeside Wholesale"
+        },
+        {
+          "invoiceNumber": "AERO-INV-3202",
+          "item": "Air Freight Charges",
+          "qty": 40,
+          "rate": 575,
+          "amount": 23000,
+          "origin": "IST",
+          "destination": "IST",
+          "shipper": "Gulf Star Trading",
+          "consignee": "Granite Industrial Co"
+        },
+        {
+          "invoiceNumber": "AERO-INV-3203",
+          "item": "Aircraft Charter Fee",
+          "qty": 11,
+          "rate": 400,
+          "amount": 4400,
+          "origin": "DOH",
+          "destination": "DOH",
+          "shipper": "Desert Rose Exports",
+          "consignee": "Northwind Imports"
+        }
+      ]
+    },
+    "compliance": "No"
+  },
+  {
+    "no": 33,
+    "id": "HF-33",
+    "shortName": "Wingora Freight",
+    "legalName": "Wingora Freight LLC",
+    "folder": "33-wingora-freight",
+    "email": "wingora.freight@yopmail.com",
+    "password": "Test123@",
+    "mobile": "543689191",
+    "brand": {
+      "primary": "#2A9D8F",
+      "accent": "#F4A261",
+      "emblem": "wing"
+    },
+    "business": {
+      "commercialLicenseNumber": "DXB-CL-765309",
+      "businessTrn": "100348451254123",
+      "vatRegistrationNumber": "VAT-AE-6314737",
+      "address1": "Office 331, Sky Tower, Al Qusais Industrial Area",
+      "address2": "Near Deira City Centre",
+      "city": "Dubai",
+      "zipCode": "022441",
+      "mobileNumber": "584677463",
+      "websiteAddress": "www.wingorafreight.ae",
+      "yearsInBusiness": "5",
+      "natureOfBusiness": "Air Cargo and Freight Services",
+      "annualProjectedVolume": "4005000",
+      "expectedMonthlyTransVolume": "331000",
+      "averageTransVolume": "44700",
+      "maxDailyVolume": "74500",
+      "highestSingleTransactionValue": "192000",
+      "numberOfOutlets": "2",
+      "numberOfEmployees": "309"
+    },
+    "stakeholder": {
+      "name": "Kiran Bin Sulayem",
+      "dateOfBirth": "1994-10-19",
+      "nationality": "Emirati",
+      "residency": "United Arab Emirates",
+      "sharePercentage": "100",
+      "idType": "Passport",
+      "idNumber": "P4919923"
+    },
+    "signatory": {
+      "name": "Hana Iyer",
+      "designation": "Chief Executive Officer",
+      "email": "wingora.sign@yopmail.com",
+      "dateOfBirth": "1990-10-16",
+      "nationality": "Emirati",
+      "residency": "United Arab Emirates",
+      "idType": "Emirates ID",
+      "idNumber": "784199013561891"
+    },
+    "bank": {
+      "bankMatch": "First Abu Dhabi",
+      "iban": "AE050350001008740261327",
+      "accountNumber": "1008740261327",
+      "accountName": "Wingora Freight LLC",
+      "bankBranch": "Sheikh Zayed Road Branch",
+      "bankEmirate": "Dubai",
+      "currency": "AED"
+    },
+    "admin": {
+      "adminName": "Omar Al Ketbi",
+      "adminContactNumber": "555663303",
+      "adminEmailAddress": "wingora.admin@yopmail.com",
+      "adminCivilId": "784198835821939"
+    },
+    "invoice": {
+      "templatePdf": "33_Air_Freight_Invoice_Teal_Split.pdf",
+      "templateDir": "invoice-template/freight-pdf",
+      "freightStyle": "Teal_Split",
+      "date": "09-11-2026",
+      "dueDate": "09-12-2026",
+      "currency": "AED",
+      "supplierVat": 0,
+      "buyer": {
+        "name": "MILTON BUYERS",
+        "uniqueId": "PDAMB63626",
+        "email": "miltonbuyers@yopmail.com"
+      },
+      "lines": [
+        {
+          "invoiceNumber": "WING-INV-3301",
+          "item": "Security Screening Fee",
+          "qty": 36,
+          "rate": 175,
+          "amount": 6300,
+          "origin": "DOH",
+          "destination": "JED",
+          "shipper": "Gulf Star Trading",
+          "consignee": "Northwind Imports"
+        },
+        {
+          "invoiceNumber": "WING-INV-3302",
+          "item": "Ground Handling Fee",
+          "qty": 7,
+          "rate": 500,
+          "amount": 3500,
+          "origin": "JED",
+          "destination": "KHI",
+          "shipper": "Desert Rose Exports",
+          "consignee": "Harbor Point Retail"
+        },
+        {
+          "invoiceNumber": "WING-INV-3303",
+          "item": "Customs Clearance Fee",
+          "qty": 18,
+          "rate": 325,
+          "amount": 5850,
+          "origin": "KHI",
+          "destination": "CAI",
+          "shipper": "Marina Global Goods",
+          "consignee": "Bluefield Distribution"
+        }
+      ]
+    },
+    "compliance": "No"
+  },
+  {
+    "no": 34,
+    "id": "HF-34",
+    "shortName": "Airmira Cargo",
+    "legalName": "Airmira Cargo FZE",
+    "folder": "34-airmira-cargo",
+    "email": "airmira.cargo@yopmail.com",
+    "password": "Test123@",
+    "mobile": "553734318",
+    "brand": {
+      "primary": "#3C096C",
+      "accent": "#FF9E00",
+      "emblem": "globe"
+    },
+    "business": {
+      "commercialLicenseNumber": "DXB-CL-766682",
+      "businessTrn": "100348458564854",
+      "vatRegistrationNumber": "VAT-AE-6339426",
+      "address1": "Office 338, Runway Plaza, Dubai Silicon Oasis",
+      "address2": "Free Zone Unit 034",
+      "city": "Dubai",
+      "zipCode": "022818",
+      "mobileNumber": "504716174",
+      "websiteAddress": "www.airmiracargo.ae",
+      "yearsInBusiness": "8",
+      "natureOfBusiness": "Charter Flight Operations",
+      "annualProjectedVolume": "4090000",
+      "expectedMonthlyTransVolume": "338000",
+      "averageTransVolume": "45600",
+      "maxDailyVolume": "76000",
+      "highestSingleTransactionValue": "196000",
+      "numberOfOutlets": "3",
+      "numberOfEmployees": "318"
+    },
+    "stakeholder": {
+      "name": "Adel Al Nuaimi",
+      "dateOfBirth": "1972-11-22",
+      "nationality": "Indian",
+      "residency": "United Arab Emirates",
+      "sharePercentage": "100",
+      "idType": "Passport",
+      "idNumber": "P4923254"
+    },
+    "signatory": {
+      "name": "Lina Al Zaabi",
+      "designation": "Finance Director",
+      "email": "airmira.sign@yopmail.com",
+      "dateOfBirth": "1967-03-23",
+      "nationality": "Emirati",
+      "residency": "United Arab Emirates",
+      "idType": "Emirates ID",
+      "idNumber": "784196713609228"
+    },
+    "bank": {
+      "bankMatch": "Abu Dhabi Commercial",
+      "iban": "AE540300001008871269246",
+      "accountNumber": "1008871269246",
+      "accountName": "Airmira Cargo FZE",
+      "bankBranch": "Business Bay Branch",
+      "bankEmirate": "Dubai",
+      "currency": "AED"
+    },
+    "admin": {
+      "adminName": "Layla Fernandes",
+      "adminContactNumber": "565692494",
+      "adminEmailAddress": "airmira.admin@yopmail.com",
+      "adminCivilId": "784198935877146"
+    },
+    "invoice": {
+      "templatePdf": "34_Air_Freight_Invoice_Purple_Boxed.pdf",
+      "templateDir": "invoice-template/freight-pdf",
+      "freightStyle": "Purple_Boxed",
+      "date": "10-11-2026",
+      "dueDate": "10-12-2026",
+      "currency": "AED",
+      "supplierVat": 0,
+      "buyer": {
+        "name": "MILTON BUYERS",
+        "uniqueId": "PDAMB63626",
+        "email": "miltonbuyers@yopmail.com"
+      },
+      "lines": [
+        {
+          "invoiceNumber": "AIRM-INV-3401",
+          "item": "Airway Bill Fee",
+          "qty": 43,
+          "rate": 600,
+          "amount": 25800,
+          "origin": "KHI",
+          "destination": "NBO",
+          "shipper": "Desert Rose Exports",
+          "consignee": "Bluefield Distribution"
+        },
+        {
+          "invoiceNumber": "AIRM-INV-3402",
+          "item": "Fuel Surcharge",
+          "qty": 14,
+          "rate": 425,
+          "amount": 5950,
+          "origin": "CAI",
+          "destination": "SYD",
+          "shipper": "Marina Global Goods",
+          "consignee": "Summit Medical Stores"
+        },
+        {
+          "invoiceNumber": "AIRM-INV-3403",
+          "item": "Cold Chain Storage",
+          "qty": 25,
+          "rate": 250,
+          "amount": 6250,
+          "origin": "NBO",
+          "destination": "ORD",
+          "shipper": "Creek Side Industries",
+          "consignee": "Evergreen Markets"
+        }
+      ]
+    },
+    "compliance": "No"
+  },
+  {
+    "no": 35,
+    "id": "HF-35",
+    "shortName": "Skyrova Jet",
+    "legalName": "Skyrova Jet LLC",
+    "folder": "35-skyrova-jet",
+    "email": "skyrova.jet@yopmail.com",
+    "password": "Test123@",
+    "mobile": "563779445",
+    "brand": {
+      "primary": "#005F73",
+      "accent": "#94D2BD",
+      "emblem": "cloud"
+    },
+    "business": {
+      "commercialLicenseNumber": "DXB-CL-768055",
+      "businessTrn": "100348465875585",
+      "vatRegistrationNumber": "VAT-AE-6364115",
+      "address1": "Office 345, Cargo Village Block, Al Karama",
+      "address2": "Near Dubai Creek",
+      "city": "Dubai",
+      "zipCode": "023195",
+      "mobileNumber": "524754885",
+      "websiteAddress": "www.skyrovajet.ae",
+      "yearsInBusiness": "11",
+      "natureOfBusiness": "Ground Handling Services",
+      "annualProjectedVolume": "4175000",
+      "expectedMonthlyTransVolume": "345000",
+      "averageTransVolume": "46500",
+      "maxDailyVolume": "77500",
+      "highestSingleTransactionValue": "200000",
+      "numberOfOutlets": "4",
+      "numberOfEmployees": "327"
+    },
+    "stakeholder": {
+      "name": "Rami Petrova",
+      "dateOfBirth": "1975-12-25",
+      "nationality": "Lebanese",
+      "residency": "United Arab Emirates",
+      "sharePercentage": "100",
+      "idType": "Passport",
+      "idNumber": "P4926585"
+    },
+    "signatory": {
+      "name": "Dana Al Falasi",
+      "designation": "Operations Director",
+      "email": "skyrova.sign@yopmail.com",
+      "dateOfBirth": "1972-08-03",
+      "nationality": "Emirati",
+      "residency": "United Arab Emirates",
+      "idType": "Emirates ID",
+      "idNumber": "784197213656552"
+    },
+    "bank": {
+      "bankMatch": "Dubai Islamic",
+      "iban": "AE310240001009002277165",
+      "accountNumber": "1009002277165",
+      "accountName": "Skyrova Jet LLC",
+      "bankBranch": "Al Barsha Branch",
+      "bankEmirate": "Dubai",
+      "currency": "AED"
+    },
+    "admin": {
+      "adminName": "Rashid Nair",
+      "adminContactNumber": "585721685",
+      "adminEmailAddress": "skyrova.admin@yopmail.com",
+      "adminCivilId": "784199035932351"
+    },
+    "invoice": {
+      "templatePdf": "35_Air_Freight_Invoice_Ocean_Minimal.pdf",
+      "templateDir": "invoice-template/freight-pdf",
+      "freightStyle": "Ocean_Minimal",
+      "date": "11-11-2026",
+      "dueDate": "11-12-2026",
+      "currency": "AED",
+      "supplierVat": 0,
+      "buyer": {
+        "name": "MILTON BUYERS",
+        "uniqueId": "PDAMB63626",
+        "email": "miltonbuyers@yopmail.com"
+      },
+      "lines": [
+        {
+          "invoiceNumber": "SKYR-INV-3501",
+          "item": "Pallet Build-up Charges",
+          "qty": 10,
+          "rate": 525,
+          "amount": 5250,
+          "origin": "NBO",
+          "destination": "AMS",
+          "shipper": "Marina Global Goods",
+          "consignee": "Evergreen Markets"
+        },
+        {
+          "invoiceNumber": "SKYR-INV-3502",
+          "item": "Cargo Insurance",
+          "qty": 21,
+          "rate": 350,
+          "amount": 7350,
+          "origin": "SYD",
+          "destination": "DXB",
+          "shipper": "Creek Side Industries",
+          "consignee": "Crescent Auto Parts"
+        },
+        {
+          "invoiceNumber": "SKYR-INV-3503",
+          "item": "Security Screening Fee",
+          "qty": 32,
+          "rate": 175,
+          "amount": 5600,
+          "origin": "ORD",
+          "destination": "DWC",
+          "shipper": "Oasis Fresh Foods",
+          "consignee": "Lakeside Wholesale"
+        }
+      ]
+    },
+    "compliance": "No"
+  },
+  {
+    "no": 36,
+    "id": "HF-36",
+    "shortName": "Cloudara Air",
+    "legalName": "Cloudara Air LLC",
+    "folder": "36-cloudara-air",
+    "email": "cloudara.air@yopmail.com",
+    "password": "Test123@",
+    "mobile": "583824572",
+    "brand": {
+      "primary": "#1D3557",
+      "accent": "#E9C46A",
+      "emblem": "star"
+    },
+    "business": {
+      "commercialLicenseNumber": "DXB-CL-769428",
+      "businessTrn": "100348473186316",
+      "vatRegistrationNumber": "VAT-AE-6388804",
+      "address1": "Office 352, Aviation House, Sheikh Zayed Road",
+      "address2": "Near Dubai International Airport",
+      "city": "Dubai",
+      "zipCode": "023572",
+      "mobileNumber": "544793596",
+      "websiteAddress": "www.cloudaraair.ae",
+      "yearsInBusiness": "14",
+      "natureOfBusiness": "Aircraft Catering Supplies",
+      "annualProjectedVolume": "4260000",
+      "expectedMonthlyTransVolume": "352000",
+      "averageTransVolume": "47400",
+      "maxDailyVolume": "79000",
+      "highestSingleTransactionValue": "204000",
+      "numberOfOutlets": "1",
+      "numberOfEmployees": "336"
+    },
+    "stakeholder": {
+      "name": "Karim Menon",
+      "dateOfBirth": "1978-01-01",
+      "nationality": "British",
+      "residency": "United Arab Emirates",
+      "sharePercentage": "100",
+      "idType": "Passport",
+      "idNumber": "P4929916"
+    },
+    "signatory": {
+      "name": "Yara Costa",
+      "designation": "Managing Director",
+      "email": "cloudara.sign@yopmail.com",
+      "dateOfBirth": "1977-01-10",
+      "nationality": "Emirati",
+      "residency": "United Arab Emirates",
+      "idType": "Emirates ID",
+      "idNumber": "784197713703888"
+    },
+    "bank": {
+      "bankMatch": "Commercial Bank of Dubai",
+      "iban": "AE770230001009133285084",
+      "accountNumber": "1009133285084",
+      "accountName": "Cloudara Air LLC",
+      "bankBranch": "Port Saeed Branch",
+      "bankEmirate": "Dubai",
+      "currency": "AED"
+    },
+    "admin": {
+      "adminName": "Mariam Al Suwaidi",
+      "adminContactNumber": "505750876",
+      "adminEmailAddress": "cloudara.admin@yopmail.com",
+      "adminCivilId": "784199135987560"
+    },
+    "invoice": {
+      "templatePdf": "36_Air_Freight_Invoice_Gold_Ruled.pdf",
+      "templateDir": "invoice-template/freight-pdf",
+      "freightStyle": "Gold_Ruled",
+      "date": "12-11-2026",
+      "dueDate": "12-12-2026",
+      "currency": "AED",
+      "supplierVat": 0,
+      "buyer": {
+        "name": "MILTON BUYERS",
+        "uniqueId": "PDAMB63626",
+        "email": "miltonbuyers@yopmail.com"
+      },
+      "lines": [
+        {
+          "invoiceNumber": "CLOU-INV-3601",
+          "item": "Dangerous Goods Handling",
+          "qty": 17,
+          "rate": 450,
+          "amount": 7650,
+          "origin": "ORD",
+          "destination": "LHR",
+          "shipper": "Creek Side Industries",
+          "consignee": "Lakeside Wholesale"
+        },
+        {
+          "invoiceNumber": "CLOU-INV-3602",
+          "item": "Terminal Handling Charges",
+          "qty": 28,
+          "rate": 275,
+          "amount": 7700,
+          "origin": "AMS",
+          "destination": "JFK",
+          "shipper": "Oasis Fresh Foods",
+          "consignee": "Granite Industrial Co"
+        },
+        {
+          "invoiceNumber": "CLOU-INV-3603",
+          "item": "Airway Bill Fee",
+          "qty": 39,
+          "rate": 600,
+          "amount": 23400,
+          "origin": "DXB",
+          "destination": "SIN",
+          "shipper": "Al Noor Electronics",
+          "consignee": "Northwind Imports"
+        }
+      ]
+    },
+    "compliance": "No"
+  },
+  {
+    "no": 37,
+    "id": "HF-37",
+    "shortName": "Flyzora Cargo",
+    "legalName": "Flyzora Cargo FZE",
+    "folder": "37-flyzora-cargo",
+    "email": "flyzora.cargo@yopmail.com",
+    "password": "Test123@",
+    "mobile": "503869699",
+    "brand": {
+      "primary": "#7B2CBF",
+      "accent": "#FFD60A",
+      "emblem": "swoosh"
+    },
+    "business": {
+      "commercialLicenseNumber": "DXB-CL-770801",
+      "businessTrn": "100348480497047",
+      "vatRegistrationNumber": "VAT-AE-6413493",
+      "address1": "Office 359, Falcon Business Centre, Dubai Airport Free Zone",
+      "address2": "Free Zone Unit 037",
+      "city": "Dubai",
+      "zipCode": "023949",
+      "mobileNumber": "554832307",
+      "websiteAddress": "www.flyzoracargo.ae",
+      "yearsInBusiness": "17",
+      "natureOfBusiness": "Aviation Fuel Logistics",
+      "annualProjectedVolume": "4345000",
+      "expectedMonthlyTransVolume": "359000",
+      "averageTransVolume": "48300",
+      "maxDailyVolume": "80500",
+      "highestSingleTransactionValue": "208000",
+      "numberOfOutlets": "2",
+      "numberOfEmployees": "345"
+    },
+    "stakeholder": {
+      "name": "Omar Al Ketbi",
+      "dateOfBirth": "1981-02-04",
+      "nationality": "Jordanian",
+      "residency": "United Arab Emirates",
+      "sharePercentage": "100",
+      "idType": "Passport",
+      "idNumber": "P4933247"
+    },
+    "signatory": {
+      "name": "Layla Fernandes",
+      "designation": "General Manager",
+      "email": "flyzora.sign@yopmail.com",
+      "dateOfBirth": "1982-06-17",
+      "nationality": "Emirati",
+      "residency": "United Arab Emirates",
+      "idType": "Emirates ID",
+      "idNumber": "784198213751211"
+    },
+    "bank": {
+      "bankMatch": "Emirates NBD",
+      "iban": "AE230260001009264293003",
+      "accountNumber": "1009264293003",
+      "accountName": "Flyzora Cargo FZE",
+      "bankBranch": "Deira Main Branch",
+      "bankEmirate": "Dubai",
+      "currency": "AED"
+    },
+    "admin": {
+      "adminName": "Khalid Haddad",
+      "adminContactNumber": "525780067",
+      "adminEmailAddress": "flyzora.admin@yopmail.com",
+      "adminCivilId": "784199236042778"
+    },
+    "invoice": {
+      "templatePdf": "37_Air_Freight_Invoice_Violet_Header.pdf",
+      "templateDir": "invoice-template/freight-pdf",
+      "freightStyle": "Violet_Header",
+      "date": "13-11-2026",
+      "dueDate": "13-12-2026",
+      "currency": "AED",
+      "supplierVat": 0,
+      "buyer": {
+        "name": "MILTON BUYERS",
+        "uniqueId": "PDAMB63626",
+        "email": "miltonbuyers@yopmail.com"
+      },
+      "lines": [
+        {
+          "invoiceNumber": "FLYZ-INV-3701",
+          "item": "Air Freight Charges",
+          "qty": 24,
+          "rate": 375,
+          "amount": 9000,
+          "origin": "DXB",
+          "destination": "BOM",
+          "shipper": "Oasis Fresh Foods",
+          "consignee": "Northwind Imports"
+        },
+        {
+          "invoiceNumber": "FLYZ-INV-3702",
+          "item": "Aircraft Charter Fee",
+          "qty": 35,
+          "rate": 200,
+          "amount": 7000,
+          "origin": "DWC",
+          "destination": "FRA",
+          "shipper": "Al Noor Electronics",
+          "consignee": "Harbor Point Retail"
+        },
+        {
+          "invoiceNumber": "FLYZ-INV-3703",
+          "item": "Pallet Build-up Charges",
+          "qty": 6,
+          "rate": 525,
+          "amount": 3150,
+          "origin": "LHR",
+          "destination": "CDG",
+          "shipper": "Silverline Textiles",
+          "consignee": "Bluefield Distribution"
+        }
+      ]
+    },
+    "compliance": "No"
+  },
+  {
+    "no": 38,
+    "id": "HF-38",
+    "shortName": "Avialto Freight",
+    "legalName": "Avialto Freight LLC",
+    "folder": "38-avialto-freight",
+    "email": "avialto.freight@yopmail.com",
+    "password": "Test123@",
+    "mobile": "523914826",
+    "brand": {
+      "primary": "#283618",
+      "accent": "#DDA15E",
+      "emblem": "tail"
+    },
+    "business": {
+      "commercialLicenseNumber": "DXB-CL-772174",
+      "businessTrn": "100348487807778",
+      "vatRegistrationNumber": "VAT-AE-6438182",
+      "address1": "Office 366, Gate Avenue, Deira",
+      "address2": "Near Deira City Centre",
+      "city": "Dubai",
+      "zipCode": "024326",
+      "mobileNumber": "564871018",
+      "websiteAddress": "www.avialtofreight.ae",
+      "yearsInBusiness": "20",
+      "natureOfBusiness": "Air Freight Forwarding",
+      "annualProjectedVolume": "4430000",
+      "expectedMonthlyTransVolume": "366000",
+      "averageTransVolume": "49200",
+      "maxDailyVolume": "82000",
+      "highestSingleTransactionValue": "212000",
+      "numberOfOutlets": "3",
+      "numberOfEmployees": "354"
+    },
+    "stakeholder": {
+      "name": "Rashid Nair",
+      "dateOfBirth": "1984-03-07",
+      "nationality": "Egyptian",
+      "residency": "United Arab Emirates",
+      "sharePercentage": "100",
+      "idType": "Passport",
+      "idNumber": "P4936578"
+    },
+    "signatory": {
+      "name": "Mariam Al Suwaidi",
+      "designation": "Chief Executive Officer",
+      "email": "avialto.sign@yopmail.com",
+      "dateOfBirth": "1987-11-24",
+      "nationality": "Emirati",
+      "residency": "United Arab Emirates",
+      "idType": "Emirates ID",
+      "idNumber": "784198713798548"
+    },
+    "bank": {
+      "bankMatch": "Mashreq",
+      "iban": "AE630330001009395300922",
+      "accountNumber": "1009395300922",
+      "accountName": "Avialto Freight LLC",
+      "bankBranch": "Al Garhoud Branch",
+      "bankEmirate": "Dubai",
+      "currency": "AED"
+    },
+    "admin": {
+      "adminName": "Noura Saleh",
+      "adminContactNumber": "545809258",
+      "adminEmailAddress": "avialto.admin@yopmail.com",
+      "adminCivilId": "784199336097987"
+    },
+    "invoice": {
+      "templatePdf": "38_Air_Freight_Invoice_Olive_Grid.pdf",
+      "templateDir": "invoice-template/freight-pdf",
+      "freightStyle": "Olive_Grid",
+      "date": "14-11-2026",
+      "dueDate": "14-12-2026",
+      "currency": "AED",
+      "supplierVat": 0,
+      "buyer": {
+        "name": "MILTON BUYERS",
+        "uniqueId": "PDAMB63626",
+        "email": "miltonbuyers@yopmail.com"
+      },
+      "lines": [
+        {
+          "invoiceNumber": "AVIA-INV-3801",
+          "item": "Ground Handling Fee",
+          "qty": 31,
+          "rate": 300,
+          "amount": 9300,
+          "origin": "LHR",
+          "destination": "HKG",
+          "shipper": "Al Noor Electronics",
+          "consignee": "Bluefield Distribution"
+        },
+        {
+          "invoiceNumber": "AVIA-INV-3802",
+          "item": "Customs Clearance Fee",
+          "qty": 42,
+          "rate": 625,
+          "amount": 26250,
+          "origin": "JFK",
+          "destination": "IST",
+          "shipper": "Silverline Textiles",
+          "consignee": "Summit Medical Stores"
+        },
+        {
+          "invoiceNumber": "AVIA-INV-3803",
+          "item": "Dangerous Goods Handling",
+          "qty": 13,
+          "rate": 450,
+          "amount": 5850,
+          "origin": "SIN",
+          "destination": "DOH",
+          "shipper": "Coastal Pharma Supplies",
+          "consignee": "Evergreen Markets"
+        }
+      ]
+    },
+    "compliance": "No"
+  },
+  {
+    "no": 39,
+    "id": "HF-39",
+    "shortName": "Nubira Skies",
+    "legalName": "Nubira Skies FZE",
+    "folder": "39-nubira-skies",
+    "email": "nubira.skies@yopmail.com",
+    "password": "Test123@",
+    "mobile": "543959953",
+    "brand": {
+      "primary": "#03045E",
+      "accent": "#00B4D8",
+      "emblem": "crescent"
+    },
+    "business": {
+      "commercialLicenseNumber": "DXB-CL-773547",
+      "businessTrn": "100348495118509",
+      "vatRegistrationNumber": "VAT-AE-6462871",
+      "address1": "Office 373, Terminal View Building, Dubai South Logistics District",
+      "address2": "Free Zone Unit 039",
+      "city": "Dubai",
+      "zipCode": "024703",
+      "mobileNumber": "584909729",
+      "websiteAddress": "www.nubiraskies.ae",
+      "yearsInBusiness": "23",
+      "natureOfBusiness": "Aircraft Maintenance Services",
+      "annualProjectedVolume": "4515000",
+      "expectedMonthlyTransVolume": "373000",
+      "averageTransVolume": "50100",
+      "maxDailyVolume": "83500",
+      "highestSingleTransactionValue": "216000",
+      "numberOfOutlets": "4",
+      "numberOfEmployees": "363"
+    },
+    "stakeholder": {
+      "name": "Khalid Haddad",
+      "dateOfBirth": "1987-04-10",
+      "nationality": "Pakistani",
+      "residency": "United Arab Emirates",
+      "sharePercentage": "100",
+      "idType": "Passport",
+      "idNumber": "P4939909"
+    },
+    "signatory": {
+      "name": "Noura Saleh",
+      "designation": "Finance Director",
+      "email": "nubira.sign@yopmail.com",
+      "dateOfBirth": "1992-04-04",
+      "nationality": "Emirati",
+      "residency": "United Arab Emirates",
+      "idType": "Emirates ID",
+      "idNumber": "784199213845870"
+    },
+    "bank": {
+      "bankMatch": "First Abu Dhabi",
+      "iban": "AE340350001009526308841",
+      "accountNumber": "1009526308841",
+      "accountName": "Nubira Skies FZE",
+      "bankBranch": "Sheikh Zayed Road Branch",
+      "bankEmirate": "Dubai",
+      "currency": "AED"
+    },
+    "admin": {
+      "adminName": "Yousef Al Marri",
+      "adminContactNumber": "555838449",
+      "adminEmailAddress": "nubira.admin@yopmail.com",
+      "adminCivilId": "784199436153193"
+    },
+    "invoice": {
+      "templatePdf": "39_Air_Freight_Invoice_Blue_Corporate.pdf",
+      "templateDir": "invoice-template/freight-pdf",
+      "freightStyle": "Blue_Corporate",
+      "date": "15-11-2026",
+      "dueDate": "15-12-2026",
+      "currency": "AED",
+      "supplierVat": 0,
+      "buyer": {
+        "name": "MILTON BUYERS",
+        "uniqueId": "PDAMB63626",
+        "email": "miltonbuyers@yopmail.com"
+      },
+      "lines": [
+        {
+          "invoiceNumber": "NUBI-INV-3901",
+          "item": "Fuel Surcharge",
+          "qty": 38,
+          "rate": 225,
+          "amount": 8550,
+          "origin": "SIN",
+          "destination": "JED",
+          "shipper": "Silverline Textiles",
+          "consignee": "Evergreen Markets"
+        },
+        {
+          "invoiceNumber": "NUBI-INV-3902",
+          "item": "Cold Chain Storage",
+          "qty": 9,
+          "rate": 550,
+          "amount": 4950,
+          "origin": "BOM",
+          "destination": "KHI",
+          "shipper": "Coastal Pharma Supplies",
+          "consignee": "Crescent Auto Parts"
+        },
+        {
+          "invoiceNumber": "NUBI-INV-3903",
+          "item": "Air Freight Charges",
+          "qty": 20,
+          "rate": 375,
+          "amount": 7500,
+          "origin": "FRA",
+          "destination": "CAI",
+          "shipper": "Gulf Star Trading",
+          "consignee": "Lakeside Wholesale"
+        }
+      ]
+    },
+    "compliance": "No"
+  },
+  {
+    "no": 40,
+    "id": "HF-40",
+    "shortName": "Tarmaq Air",
+    "legalName": "Tarmaq Air LLC",
+    "folder": "40-tarmaq-air",
+    "email": "tarmaq.air@yopmail.com",
+    "password": "Test123@",
+    "mobile": "553105080",
+    "brand": {
+      "primary": "#6B2737",
+      "accent": "#F7B267",
+      "emblem": "sun"
+    },
+    "business": {
+      "commercialLicenseNumber": "DXB-CL-774920",
+      "businessTrn": "100348502429240",
+      "vatRegistrationNumber": "VAT-AE-6487560",
+      "address1": "Office 380, Horizon Offices, Business Bay",
+      "address2": "Near Dubai Creek",
+      "city": "Dubai",
+      "zipCode": "025080",
+      "mobileNumber": "504948440",
+      "websiteAddress": "www.tarmaqair.ae",
+      "yearsInBusiness": "2",
+      "natureOfBusiness": "Passenger Charter Services",
+      "annualProjectedVolume": "4600000",
+      "expectedMonthlyTransVolume": "380000",
+      "averageTransVolume": "51000",
+      "maxDailyVolume": "85000",
+      "highestSingleTransactionValue": "220000",
+      "numberOfOutlets": "1",
+      "numberOfEmployees": "372"
+    },
+    "stakeholder": {
+      "name": "Yousef Al Marri",
+      "dateOfBirth": "1990-05-13",
+      "nationality": "Filipino",
+      "residency": "United Arab Emirates",
+      "sharePercentage": "100",
+      "idType": "Passport",
+      "idNumber": "P4943240"
+    },
+    "signatory": {
+      "name": "Hessa Khoury",
+      "designation": "Operations Director",
+      "email": "tarmaq.sign@yopmail.com",
+      "dateOfBirth": "1969-09-11",
+      "nationality": "Emirati",
+      "residency": "United Arab Emirates",
+      "idType": "Emirates ID",
+      "idNumber": "784196913893200"
+    },
+    "bank": {
+      "bankMatch": "Abu Dhabi Commercial",
+      "iban": "AE830300001009657316760",
+      "accountNumber": "1009657316760",
+      "accountName": "Tarmaq Air LLC",
+      "bankBranch": "Business Bay Branch",
+      "bankEmirate": "Dubai",
+      "currency": "AED"
+    },
+    "admin": {
+      "adminName": "Hessa Khoury",
+      "adminContactNumber": "565867640",
+      "adminEmailAddress": "tarmaq.admin@yopmail.com",
+      "adminCivilId": "784197536208404"
+    },
+    "invoice": {
+      "templatePdf": "40_Air_Freight_Invoice_Maroon_Frame.pdf",
+      "templateDir": "invoice-template/freight-pdf",
+      "freightStyle": "Maroon_Frame",
+      "date": "16-11-2026",
+      "dueDate": "16-12-2026",
+      "currency": "AED",
+      "supplierVat": 0,
+      "buyer": {
+        "name": "MILTON BUYERS",
+        "uniqueId": "PDAMB63626",
+        "email": "miltonbuyers@yopmail.com"
+      },
+      "lines": [
+        {
+          "invoiceNumber": "TARM-INV-4001",
+          "item": "Cargo Insurance",
+          "qty": 5,
+          "rate": 150,
+          "amount": 750,
+          "origin": "FRA",
+          "destination": "NBO",
+          "shipper": "Coastal Pharma Supplies",
+          "consignee": "Lakeside Wholesale"
+        },
+        {
+          "invoiceNumber": "TARM-INV-4002",
+          "item": "Security Screening Fee",
+          "qty": 16,
+          "rate": 475,
+          "amount": 7600,
+          "origin": "CDG",
+          "destination": "SYD",
+          "shipper": "Gulf Star Trading",
+          "consignee": "Granite Industrial Co"
+        },
+        {
+          "invoiceNumber": "TARM-INV-4003",
+          "item": "Ground Handling Fee",
+          "qty": 27,
+          "rate": 300,
+          "amount": 8100,
+          "origin": "HKG",
+          "destination": "ORD",
+          "shipper": "Desert Rose Exports",
+          "consignee": "Northwind Imports"
+        }
+      ]
+    },
+    "compliance": "No"
+  }
+]

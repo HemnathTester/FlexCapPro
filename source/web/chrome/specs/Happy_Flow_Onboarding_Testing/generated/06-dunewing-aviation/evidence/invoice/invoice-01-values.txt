@@ -1,0 +1,12 @@
+{
+  "number": "INV-HF06-MWYX7GWA",
+  "invoiceDate": "2026-11-27",
+  "dueDate": "2026-12-27",
+  "origin": "Hong Kong (HKG)",
+  "destination": "Sharjah (SHJ)",
+  "item": "Fuel surcharge",
+  "rate": "83",
+  "qty": "2",
+  "vat": "5",
+  "expectedTotal": "174.30"
+}

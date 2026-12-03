@@ -1,0 +1,4 @@
+Invoice Number,Invoice Date,Payment Due Date,Currency,Supplier Email ID,Port Of Origin,Shipper,Bank Account Number,Buyer Name,Buyer Unique ID,Buyer Email ID,Final Destination,Consignee,Item Name,Quantity,Rate Per Unit,Supplier VAT,Amount
+INVOICEE_01,08-09-2026,08-10-2026,AED,produbaiairlines@yopmail.com,UK,L&T,74589593945943985389,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,US,L&T,MOTOR,10,100,0,1000
+INVOICEE_02,08-09-2026,08-10-2026,AED,produbaiairlines@yopmail.com,UK,L&T,74589593945943985389,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,US,L&T,MOTOR,10,100,0,1000
+INVOICEE_03,08-09-2026,08-10-2026,AED,produbaiairlines@yopmail.com,UK,L&T,74589593945943985389,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,US,L&T,MOTOR,10,100,0,1000

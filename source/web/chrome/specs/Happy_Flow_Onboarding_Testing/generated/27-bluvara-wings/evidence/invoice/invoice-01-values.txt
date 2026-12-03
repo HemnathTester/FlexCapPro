@@ -1,0 +1,12 @@
+{
+  "number": "INV-HF27-MWYXFXCI",
+  "invoiceDate": "2026-11-27",
+  "dueDate": "2026-12-27",
+  "origin": "Dubai (DXB)",
+  "destination": "Singapore (SIN)",
+  "item": "Express cargo service",
+  "rate": "72",
+  "qty": "4",
+  "vat": "5",
+  "expectedTotal": "302.40"
+}

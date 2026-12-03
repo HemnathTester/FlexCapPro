@@ -48,8 +48,9 @@ if (!process.env.BASE_URL) {
 const runId = new Date().toISOString().replace(/[:.]/g, '-');
 fs.mkdirSync(path.join(root, 'executions', runId), { recursive: true });
 
-const pwArgs = ['playwright', 'test', `specs/${mod}`];
-if (args.scenario) pwArgs.push('-g', args.scenario);
+// Quoted: module folders may contain spaces (the child runs through a shell).
+const pwArgs = ['playwright', 'test', `"specs/${mod}"`];
+if (args.scenario) pwArgs.push('-g', `"${args.scenario}"`);
 
 const interactive = Boolean(process.stdin.isTTY) && args['no-ask'] !== 'true';
 const child = spawn('npx', pwArgs, {

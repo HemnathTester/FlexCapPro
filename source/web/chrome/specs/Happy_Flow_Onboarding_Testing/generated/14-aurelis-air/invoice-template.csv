@@ -1,0 +1,4 @@
+Invoice Number,Invoice Date,Payment Due Date,Currency,Supplier Email ID,Port Of Origin,Shipper,Bank Account Number,Buyer Name,Buyer Unique ID,Buyer Email ID,Final Destination,Consignee,Item Name,Quantity,Rate Per Unit,Supplier VAT,Amount
+AURE-INV-1401,14-11-2026,14-12-2026,AED,aurelis.air@yopmail.com,HKG,Al Noor Electronics,1006251110866,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,HKG,Bluefield Distribution,Ground Handling Fee,23,600,0,13800
+AURE-INV-1402,14-11-2026,14-12-2026,AED,aurelis.air@yopmail.com,IST,Silverline Textiles,1006251110866,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,IST,Summit Medical Stores,Customs Clearance Fee,34,425,0,14450
+AURE-INV-1403,14-11-2026,14-12-2026,AED,aurelis.air@yopmail.com,DOH,Coastal Pharma Supplies,1006251110866,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,DOH,Evergreen Markets,Dangerous Goods Handling,5,250,0,1250

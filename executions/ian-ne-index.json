@@ -1,0 +1,248 @@
+[
+ {
+  "id": "IAN-NE-001-ONBOARDING-SUBMITTED-NOTIFIES-REVIEW-TEAM",
+  "tc": "TC_IAN_001",
+  "title": "Completing onboarding raises a notification for the Back Office / KYC review team",
+  "reason": "Blocked: needs a Back Office / admin login, which is not in .env (only the Buyer and Supplier test accounts exist). The recipient (Back Office) is also not visible to the Buyer/Supplier test accounts. Recipient not specified by Dev (manual remark)."
+ },
+ {
+  "id": "IAN-NE-002-INVALID-ONBOARDING-RAISES-NO-NOTIFICATION",
+  "tc": "TC_IAN_002",
+  "title": "An onboarding submission that fails validation raises no notification",
+  "reason": "Blocked: the notification goes to the Back Office team, so \"no notification\" cannot be observed with the test accounts. The wizard blocking the submit is covered in the Supplier / Buyer Entity modules."
+ },
+ {
+  "id": "IAN-NE-003-KYC-APPROVED-NOTIFIES-THE-SUBMITTER",
+  "tc": "TC_IAN_003",
+  "title": "Back Office approving a KYC raises a notification for the submitting Buyer/Supplier",
+  "reason": "Blocked: needs a Back Office / admin login, which is not in .env (only the Buyer and Supplier test accounts exist)."
+ },
+ {
+  "id": "IAN-NE-004-KYC-SAVE-WITHOUT-STATUS-CHANGE-RAISES-NOTHING",
+  "tc": "TC_IAN_004",
+  "title": "Saving an approved KYC without a status change raises no duplicate notification",
+  "reason": "Blocked: needs a Back Office / admin login, which is not in .env (only the Buyer and Supplier test accounts exist)."
+ },
+ {
+  "id": "IAN-NE-005-KYC-REJECTED-NOTIFIES-THE-SUBMITTER",
+  "tc": "TC_IAN_005",
+  "title": "Back Office rejecting a KYC raises a notification for the submitter",
+  "reason": "Blocked: needs a Back Office / admin login, which is not in .env (only the Buyer and Supplier test accounts exist)."
+ },
+ {
+  "id": "IAN-NE-006-KYC-REJECTED-NOT-VISIBLE-TO-OTHER-ACCOUNTS",
+  "tc": "TC_IAN_006",
+  "title": "A KYC Rejected notification is not visible to an unrelated Buyer/Supplier",
+  "reason": "Blocked: needs a Back Office / admin login, which is not in .env (only the Buyer and Supplier test accounts exist). The isolation rule itself is checked with the existing notifications by IAN-SEG-03, IAN-SEG-04 and IAN-SEG-05."
+ },
+ {
+  "id": "IAN-NE-007-KYC-RESUBMISSION-NOTIFIES-THE-SUBMITTER",
+  "tc": "TC_IAN_007",
+  "title": "Back Office requesting KYC resubmission raises a notification for the submitter",
+  "reason": "Blocked: needs a Back Office / admin login, which is not in .env (only the Buyer and Supplier test accounts exist)."
+ },
+ {
+  "id": "IAN-NE-008-KYC-RESUBMISSION-TWICE-NO-SILENT-DUPLICATES",
+  "tc": "TC_IAN_008",
+  "title": "Requesting resubmission twice does not silently stack identical alerts",
+  "reason": "Blocked: needs a Back Office / admin login, which is not in .env (only the Buyer and Supplier test accounts exist). Expected handling not specified by Dev (manual remark)."
+ },
+ {
+  "id": "IAN-NE-009-KYC-ON-HOLD-NOTIFIES-THE-SUBMITTER",
+  "tc": "TC_IAN_009",
+  "title": "Back Office placing a KYC on hold raises a notification for the submitter",
+  "reason": "Blocked: needs a Back Office / admin login, which is not in .env (only the Buyer and Supplier test accounts exist)."
+ },
+ {
+  "id": "IAN-NE-010-NON-BACK-OFFICE-CANNOT-PLACE-KYC-ON-HOLD",
+  "tc": "TC_IAN_010",
+  "title": "A non-Back-Office role cannot place a KYC on hold and no notification is raised",
+  "reason": "Blocked: needs a Back Office / admin login, which is not in .env (only the Buyer and Supplier test accounts exist)."
+ },
+ {
+  "id": "IAN-NE-011-QUICK-STATUS-REJECTED-RAISES-THE-SAME-NOTIFICATION",
+  "tc": "TC_IAN_011",
+  "title": "The quick status endpoint set to Rejected raises the same notification as the standard flow",
+  "reason": "Blocked: needs a Back Office / admin login, which is not in .env (only the Buyer and Supplier test accounts exist). Needs the endpoint and a Back Office token."
+ },
+ {
+  "id": "IAN-NE-012-QUICK-STATUS-RESUBMISSION-RAISES-THE-SAME-NOTIFICATION",
+  "tc": "TC_IAN_012",
+  "title": "The quick status endpoint set to Resubmission raises the same notification as the standard flow",
+  "reason": "Blocked: needs a Back Office / admin login, which is not in .env (only the Buyer and Supplier test accounts exist). Needs the endpoint and a Back Office token."
+ },
+ {
+  "id": "IAN-NE-013-QUICK-STATUS-UNAUTHORISED-ROLE-IS-BLOCKED",
+  "tc": "TC_IAN_013",
+  "title": "An unauthorised role cannot use the quick status endpoint",
+  "reason": "Blocked: needs a Back Office / admin login, which is not in .env (only the Buyer and Supplier test accounts exist). The endpoint is not part of the Buyer/Supplier front end, so its path is unknown."
+ },
+ {
+  "id": "IAN-NE-014-QUICK-STATUS-UNSUPPORTED-STATUS-IS-REJECTED",
+  "tc": "TC_IAN_014",
+  "title": "The quick status endpoint rejects any status other than Rejected / Resubmission",
+  "reason": "Blocked: needs a Back Office / admin login, which is not in .env (only the Buyer and Supplier test accounts exist)."
+ },
+ {
+  "id": "IAN-NE-015-PSP-BANK-APPROVED-NOTIFIES-THE-SUPPLIER",
+  "tc": "TC_IAN_015",
+  "title": "Admin approving bank / PSP details raises a notification for the Supplier",
+  "reason": "Blocked: needs a Back Office / admin login, which is not in .env (only the Buyer and Supplier test accounts exist). No PSP notification exists in the account history either."
+ },
+ {
+  "id": "IAN-NE-016-PSP-BANK-REJECTED-NOTIFIES-THE-SUPPLIER",
+  "tc": "TC_IAN_016",
+  "title": "Admin rejecting bank / PSP details raises a notification for the Supplier",
+  "reason": "Blocked: needs a Back Office / admin login, which is not in .env (only the Buyer and Supplier test accounts exist). No PSP notification exists in the account history either."
+ },
+ {
+  "id": "IAN-NE-017-PSP-REJECTED-NOT-VISIBLE-TO-THE-BUYER",
+  "tc": "TC_IAN_017",
+  "title": "A PSP / Bank Details Rejected notification is not visible to the Buyer side",
+  "reason": "Blocked: needs a Back Office / admin login, which is not in .env (only the Buyer and Supplier test accounts exist). The Buyer/Supplier segregation is checked with the existing notifications by IAN-SEG-01 and IAN-SEG-02."
+ },
+ {
+  "id": "IAN-NE-018-FAILED-ADMIN-ACTION-RAISES-NO-NOTIFICATION",
+  "tc": "TC_IAN_018",
+  "title": "A failed admin approve / reject raises no notification",
+  "reason": "Blocked: needs a Back Office / admin login, which is not in .env (only the Buyer and Supplier test accounts exist). Needs a forced system error."
+ },
+ {
+  "id": "IAN-NE-020-INVALID-INVOICE-RAISES-NO-NOTIFICATION",
+  "tc": "TC_IAN_020",
+  "title": "An invoice that fails validation raises no notification",
+  "reason": "Not automated: the create-invoice form belongs to the Supplier Invoices module (not built yet), and a script that submits it must guard against a real invoice being raised (invoices cannot be deleted). A direct visit to the form after a page refresh also sent the session back to Sign In."
+ },
+ {
+  "id": "IAN-NE-022-NO-INVOICE-RECEIVED-BEFORE-THE-PDF-IS-READY",
+  "tc": "TC_IAN_022",
+  "title": "The Buyer gets no \"Invoice Received\" notification before the invoice PDF is generated",
+  "reason": "Blocked: needs a real UAT action (raise / pay / withdraw) that cannot be undone; not done without the owner's approval. The window is a few seconds and needs a live raise; the notification wording is checked by IAN-DATA-02."
+ },
+ {
+  "id": "IAN-NE-026-PAID-INVOICE-CANNOT-BE-WITHDRAWN",
+  "tc": "TC_IAN_026",
+  "title": "An already paid invoice cannot be withdrawn and no withdrawal notification is raised",
+  "reason": "Blocked: needs a real UAT action (raise / pay / withdraw) that cannot be undone; not done without the owner's approval. Needs the Supplier Invoices page and a paid invoice; the Supplier Invoices module is not built yet."
+ },
+ {
+  "id": "IAN-NE-028-BUYER-CANNOT-REJECT-ANOTHER-BUYERS-INVOICE",
+  "tc": "TC_IAN_028",
+  "title": "A Buyer cannot request rejection on another Buyer's invoice",
+  "reason": "Blocked: needs a second, separate user of another entity that is not a test account."
+ },
+ {
+  "id": "IAN-NE-030-DISPUTE-AFTER-FINAL-REJECTION-IS-BLOCKED",
+  "tc": "TC_IAN_030",
+  "title": "A dispute cannot be raised once the rejection is final",
+  "reason": "Blocked: needs a real UAT action (raise / pay / withdraw) that cannot be undone; not done without the owner's approval. Needs an invoice at Final Rejection."
+ },
+ {
+  "id": "IAN-NE-032-STALE-REJECTION-DOES-NOT-REFIRE-FINAL-NOTICE",
+  "tc": "TC_IAN_032",
+  "title": "A stale rejection request does not fire a second Final Rejection notification after reinstatement",
+  "reason": "Blocked: needs a real UAT action (raise / pay / withdraw) that cannot be undone; not done without the owner's approval. Also needs the reinstate action, which has no notification template on record."
+ },
+ {
+  "id": "IAN-NE-033-REINSTATE-NOTIFIES-BUYER-AND-SUPPLIER",
+  "tc": "TC_IAN_033",
+  "title": "Reinstating a withdrawn / rejected invoice notifies the Buyer and the Supplier",
+  "reason": "Blocked: no \"reinstated\" notification exists in either account's history and the Reinstate action is a Back Office / invoice action not available to the test accounts. Blocked: needs a real UAT action (raise / pay / withdraw) that cannot be undone; not done without the owner's approval."
+ },
+ {
+  "id": "IAN-NE-034-REINSTATE-ON-AN-ACTIVE-INVOICE-IS-BLOCKED",
+  "tc": "TC_IAN_034",
+  "title": "Reinstate is unavailable for an invoice that was never withdrawn or rejected",
+  "reason": "Blocked: needs a real UAT action (raise / pay / withdraw) that cannot be undone; not done without the owner's approval."
+ },
+ {
+  "id": "IAN-NE-036-INVALID-OFFLINE-PAYMENT-RAISES-NO-NOTIFICATION",
+  "tc": "TC_IAN_036",
+  "title": "An invalid offline payment entry raises no notification",
+  "reason": "Blocked: needs a Back Office / admin login, which is not in .env (only the Buyer and Supplier test accounts exist)."
+ },
+ {
+  "id": "IAN-NE-041-DOCUMENT-EXPIRY-REMINDER-AT-EACH-THRESHOLD",
+  "tc": "TC_IAN_041",
+  "title": "A document expiry reminder is raised at 3 / 7 / 10 / 15 / 20 / 30 days",
+  "reason": "Blocked: needs documents that reach each threshold on a chosen date (time travel / Back Office). Live finding: the only document reminder on record is \"pending signature for N day(s)\" raised EVERY day, not at those thresholds - see IAN-DATA-18 and OQ-IAN-1."
+ },
+ {
+  "id": "IAN-NE-042-NO-REMINDER-FOR-A-RENEWED-DOCUMENT",
+  "tc": "TC_IAN_042",
+  "title": "No further reminder is raised for a document that was renewed",
+  "reason": "Blocked: needs a renewable document and time passing; see TC_IAN_041."
+ },
+ {
+  "id": "IAN-NE-043-DEACTIVATED-ADMIN-GETS-NO-DOCUMENT-REMINDER",
+  "tc": "TC_IAN_043",
+  "title": "A deactivated administrator does not receive the document expiry reminder",
+  "reason": "Blocked: needs a Back Office / admin login, which is not in .env (only the Buyer and Supplier test accounts exist)."
+ },
+ {
+  "id": "IAN-NE-045-DUPLICATE-SUPPLIER-RAISES-NO-NEW-CLIENT-NOTIFICATION",
+  "tc": "TC_IAN_045",
+  "title": "Adding a supplier that is already mapped raises no \"supplier added\" notification",
+  "reason": "Blocked: needs a real UAT action (raise / pay / withdraw) that cannot be undone; not done without the owner's approval. Adding a supplier cannot be deleted afterwards (Add Supplier module)."
+ },
+ {
+  "id": "IAN-NE-046-RM-REASSIGNED-NOTIFIES-USER-AND-ADMINS",
+  "tc": "TC_IAN_046",
+  "title": "Reassigning the Relationship Manager notifies the registered user and all active admins",
+  "reason": "Blocked: needs a Back Office / admin login, which is not in .env (only the Buyer and Supplier test accounts exist). No RM notification exists in the account history either."
+ },
+ {
+  "id": "IAN-NE-047-DEACTIVATED-ADMIN-GETS-NO-RM-NOTIFICATION",
+  "tc": "TC_IAN_047",
+  "title": "A deactivated administrator does not receive the RM Reassignment notification",
+  "reason": "Blocked: needs a Back Office / admin login, which is not in .env (only the Buyer and Supplier test accounts exist)."
+ },
+ {
+  "id": "IAN-NE-048-INVALID-RM-REASSIGNMENT-RAISES-NO-NOTIFICATION",
+  "tc": "TC_IAN_048",
+  "title": "An invalid RM reassignment raises no notification",
+  "reason": "Blocked: needs a Back Office / admin login, which is not in .env (only the Buyer and Supplier test accounts exist)."
+ },
+ {
+  "id": "IAN-NE-049-TICKET-STATUS-CHANGE-NOTIFIES-THE-RAISER",
+  "tc": "TC_IAN_049",
+  "title": "Admin changing a support ticket status notifies the Buyer/Supplier who raised it",
+  "reason": "Blocked: needs a Back Office / admin login, which is not in .env (only the Buyer and Supplier test accounts exist). Tickets raised by the test accounts exist (Help modules) but no ticket-status notification is on record."
+ },
+ {
+  "id": "IAN-NE-050-TICKET-SAVE-WITHOUT-STATUS-CHANGE-RAISES-NOTHING",
+  "tc": "TC_IAN_050",
+  "title": "Saving a ticket without a status change raises no notification",
+  "reason": "Blocked: needs a Back Office / admin login, which is not in .env (only the Buyer and Supplier test accounts exist)."
+ },
+ {
+  "id": "IAN-NE-051-SCHEDULED-REPORT-COMPLETE-NOTIFIES-USER-AND-ADMINS",
+  "tc": "TC_IAN_051",
+  "title": "A completed scheduled report run notifies the registered user and all active admins",
+  "reason": "Blocked: needs a Back Office / admin login, which is not in .env (only the Buyer and Supplier test accounts exist). Manual remark: unclear whether this raises an in-app notification at all (OQ-IAN-2)."
+ },
+ {
+  "id": "IAN-NE-052-FAILED-SCHEDULED-REPORT-RAISES-NO-READY-NOTIFICATION",
+  "tc": "TC_IAN_052",
+  "title": "A failed scheduled report run raises no \"report ready\" notification",
+  "reason": "Blocked: needs a Back Office / admin login, which is not in .env (only the Buyer and Supplier test accounts exist)."
+ },
+ {
+  "id": "IAN-NE-058-READ-NOTIFICATIONS-KEPT-FOR-THE-RETENTION-PERIOD",
+  "tc": "TC_IAN_058",
+  "title": "Read notifications stay visible for the configured retention period",
+  "reason": "Blocked: the retention period is not specified by Dev (manual remark, OQ-IAN-3). Live finding: the oldest notification on record (4 Sep 2026) is still listed."
+ },
+ {
+  "id": "IAN-NE-063-ALL-ACTIVE-ADMINS-GET-THE-SAME-ADMIN-NOTIFICATIONS",
+  "tc": "TC_IAN_063",
+  "title": "All active administrators receive the same administrative notifications",
+  "reason": "Blocked: needs a Back Office / admin login, which is not in .env (only the Buyer and Supplier test accounts exist)."
+ },
+ {
+  "id": "IAN-NE-064-ADMIN-NOTIFICATIONS-RESPECT-REGION-SCOPE",
+  "tc": "TC_IAN_064",
+  "title": "Administrator notifications respect entity / region scoping",
+  "reason": "Blocked: needs a Back Office / admin login, which is not in .env (only the Buyer and Supplier test accounts exist). Whether \"all active administrators\" is platform wide or region scoped is not confirmed by Dev (OQ-IAN-4)."
+ }
+]

@@ -1,0 +1,4 @@
+Invoice Number,Invoice Date,Payment Due Date,Currency,Supplier Email ID,Port Of Origin,Shipper,Bank Account Number,Buyer Name,Buyer Unique ID,Buyer Email ID,Final Destination,Consignee,Item Name,Quantity,Rate Per Unit,Supplier VAT,Amount
+NUBI-INV-3901,15-11-2026,15-12-2026,AED,nubira.skies@yopmail.com,SIN,Silverline Textiles,1009526308841,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,JED,Evergreen Markets,Fuel Surcharge,38,225,0,8550
+NUBI-INV-3902,15-11-2026,15-12-2026,AED,nubira.skies@yopmail.com,BOM,Coastal Pharma Supplies,1009526308841,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,KHI,Crescent Auto Parts,Cold Chain Storage,9,550,0,4950
+NUBI-INV-3903,15-11-2026,15-12-2026,AED,nubira.skies@yopmail.com,FRA,Gulf Star Trading,1009526308841,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,CAI,Lakeside Wholesale,Air Freight Charges,20,375,0,7500

@@ -1,0 +1,2 @@
+uploaded template: invoice-template/pdf/05_Auto_Workshop_Tax_Invoice_Parts_Labour.pdf
+generated invoice: INV-HF05-MWYX72PG

@@ -1,0 +1,4 @@
+Invoice Number,Invoice Date,Payment Due Date,Currency,Supplier Email ID,Port Of Origin,Shipper,Bank Account Number,Buyer Name,Buyer Unique ID,Buyer Email ID,Final Destination,Consignee,Item Name,Quantity,Rate Per Unit,Supplier VAT,Amount
+VELO-INV-1601,16-11-2026,16-12-2026,AED,velorra.wings@yopmail.com,KHI,Coastal Pharma Supplies,1006513126704,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,NBO,Lakeside Wholesale,Cargo Insurance,37,450,0,16650
+VELO-INV-1602,16-11-2026,16-12-2026,AED,velorra.wings@yopmail.com,CAI,Gulf Star Trading,1006513126704,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,SYD,Granite Industrial Co,Security Screening Fee,8,275,0,2200
+VELO-INV-1603,16-11-2026,16-12-2026,AED,velorra.wings@yopmail.com,NBO,Desert Rose Exports,1006513126704,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,ORD,Northwind Imports,Ground Handling Fee,19,600,0,11400

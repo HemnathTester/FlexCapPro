@@ -94,5 +94,1973 @@
     "scenario": "UA-LOGIN-01",
     "exitCode": 0,
     "completed": true
+  },
+  {
+    "runId": "2026-10-09T07-05-38-673Z",
+    "product": "chrome",
+    "module": "Supplier Help and Support Page",
+    "scenario": null,
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-09T07-11-07-370Z",
+    "product": "chrome",
+    "module": "Supplier Help and Support Page",
+    "scenario": null,
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-09T07-27-10-005Z",
+    "product": "chrome",
+    "module": "Supplier Help and Support Page",
+    "scenario": null,
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-09T07-36-29-705Z",
+    "product": "chrome",
+    "module": "Supplier Help and Support Page",
+    "scenario": "SHS-RQ-UPLOAD|SHS-QS-DOWNLOAD",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-09T10-31-56-026Z",
+    "product": "chrome",
+    "module": "Supplier Help and Support Page",
+    "scenario": null,
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-09T10-43-52-821Z",
+    "product": "chrome",
+    "module": "Supplier Help and Support Page",
+    "scenario": "SHS-RQ-BOTH-COUNTERS|SHS-QS-TICKET-NUMBERS-UNIQUE|SHS-RQ-QUERY-LEADING",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-09T10-45-25-894Z",
+    "product": "chrome",
+    "module": "Supplier Help and Support Page",
+    "scenario": "SHS-RQ-UPLOAD|SHS-RQ-BOTH|SHS-QS-TICKET-NUMBERS|SHS-RQ-QUERY-LEADING|SHS-RQ-WHITESPACE|SHS-RQ-NETWORK|SHS-RQ-SERVER|INJECTION-SAFE|SHS-RQ-REFRESH",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-09T10-49-37-918Z",
+    "product": "chrome",
+    "module": "Supplier Help and Support Page",
+    "scenario": "SHS-RQ-BOTH|SHS-QS-TICKET-NUMBERS|SHS-RQ-QUERY-LEADING|SHS-RQ-NETWORK|SHS-RQ-SERVER|INJECTION-SAFE|SHS-RQ-REFRESH|SHS-RQ-UPLOAD-ACCEPTED|SHS-RQ-UPLOAD-ALWAYS|SHS-RQ-UPLOAD-CLEAN",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-09T13-01-09-381Z",
+    "product": "chrome",
+    "module": "Supplier Help and Support Page",
+    "scenario": "SHS-QS-DATES|SHS-TNC-SECTIONS-READ-ONLY|SHS-RQ-TYPE-AUTOFILLS|SHS-RQ-VALID-FORM|SHS-RQ-NEW-TICKET-APPEARS|SHS-RQ-UPLOAD-ACCEPTED",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-13T11-46-06-999Z",
+    "product": "chrome",
+    "module": "Supplier Entity",
+    "scenario": null,
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-13T11-54-52-650Z",
+    "product": "chrome",
+    "module": "Supplier Entity",
+    "scenario": null,
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-13T14-51-45-787Z",
+    "product": "chrome",
+    "module": "Supplier Entity",
+    "scenario": "SE-WIZ-BIZ-(NAME|TRADE|COUNTRY)",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-14T07-01-08-582Z",
+    "product": "chrome",
+    "module": "Supplier Entity",
+    "scenario": "SE-(ENT-(EMPTY|STATS-02|MASK|EYE|TOGGLE|API|GUARD|REFRESH|RESP|SELECT|CARD-10)|ADDENT-(OPEN-02|TYPE|NAME-0[3-7]|ADDR-0[3-5]|CITY-0[3-5]|SPEC|INJ-0[23]|SUBMIT|CLOSE-0[23]|KEY|RESP)|WIZ-(BIZ-(OUTLETS|EMPLOYEES|MCC|VOLCUR)|ADMIN-(MAIL|MCC)|BANK-(SWIFT|SEARCH|EDIT|DEL|PRIMARY|RESET)|COMP-0[4-9]|REVIEW-06|NAV))",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-14T07-26-43-536Z",
+    "product": "chrome",
+    "module": "Supplier Entity",
+    "scenario": "SE-(ADDENT-(INJ-0[23]|OPEN-02|SUBMIT-02|CITY-06)|WIZ-(ADMIN-MAIL-03|BANK-SEARCH-02|BIZ-MCC-01))",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-14T13-18-01-985Z",
+    "product": "chrome",
+    "module": "Supplier Entity",
+    "scenario": "(SE-WIZ-BIZ-NAME-05|SE-WIZ-BIZ-TRADE-05|SE-WIZ-BIZ-TRN-05|SE-WIZ-BIZ-ADDR1-05|SE-WIZ-BIZ-CITY-05|SE-WIZ-BIZ-ZIP-05|SE-WIZ-BIZ-VAT-05|SE-WIZ-BIZ-WEB-04|SE-WIZ-BIZ-NATURE-05|SE-WIZ-SH-NAME-05|SE-WIZ-AS-NAME-05|SE-WIZ-AS-DESIG-05|SE-WIZ-BANK-ACCNAME-05|SE-WIZ-BANK-BRANCH-05|SE-WIZ-BANK-EMIRATE-04|SE-WIZ-ADMIN-NAME-04|SE-WIZ-SH-NAME-06|SE-WIZ-AS-NAME-06|SE-WIZ-ADMIN-NAME-05|SE-WIZ-BANK-ACCNAME-06|SE-WIZ-BIZ-MOBILE-04|SE-WIZ-ADMIN-MOBILE-04|SE-WIZ-ADMIN-EIDNUM-05|SE-WIZ-BIZ-ZIP-06|SE-WIZ-BIZ-WEB-05|SE-WIZ-BIZ-WEB-06|SE-WIZ-BIZ-WEB-07|SE-WIZ-BIZ-YEARS-05|SE-WIZ-BIZ-EMPLOYEES-05|SE-WIZ-BIZ-OUTLETS-06|SE-WIZ-BIZ-ANNUAL-06|SE-WIZ-BIZ-MONTHVOL-06|SE-WIZ-BIZ-AVGVAL-06|SE-WIZ-BIZ-MAXDAILY-06|SE-WIZ-BIZ-HIGHTXN-06|SE-WIZ-BIZ-ANNUAL-07|SE-WIZ-BIZ-MONTHVOL-07|SE-WIZ-BIZ-AVGVAL-07|SE-WIZ-BIZ-MAXDAILY-07|SE-WIZ-BIZ-HIGHTXN-07|SE-WIZ-AS-EMAIL-04|SE-WIZ-AS-EMAIL-05|SE-WIZ-AS-EMAIL-06|SE-WIZ-ADMIN-MAIL-05|SE-WIZ-AS-DOB-05|SE-WIZ-SH-DOB-05|SE-WIZ-AS-IDTYPE-04|SE-WIZ-SH-IDTYPE-04|SE-WIZ-SH-SHARE-05|SE-WIZ-BANK-IBAN-05|SE-WIZ-INV-PDF-TEMPLATE-U02|SE-WIZ-INV-CSV-TEMPLATE-U02|SE-WIZ-INV-BOTH01|SE-WIZ-INV-PDF-TEMPLATE-U09|SE-WIZ-INV-CSV-TEMPLATE-U09|SE-WIZ-BIZ-LOGO-U07|SE-WIZ-BIZ-LOGO-U08|SE-WIZ-CLIC-U07|SE-WIZ-CLIC-U08|SE-WIZ-AOA-U07|SE-WIZ-AOA-U08|SE-WIZ-SH-IDCOPY-U07|SE-WIZ-SH-IDCOPY-U08|SE-WIZ-BANK-LETTER-U07|SE-WIZ-BANK-LETTER-U08|SE-WIZ-ADMIN-EIDCOPY-U07|SE-WIZ-ADMIN-EIDCOPY-U08|SE-WIZ-INV-PDF-TEMPLATE-U07|SE-WIZ-INV-PDF-TEMPLATE-U08|SE-WIZ-INV-CSV-TEMPLATE-U07|SE-WIZ-INV-CSV-TEMPLATE-U08|SE-WIZ-SAVE-01|SE-WIZ-SAVE-02|SE-WIZ-SAVE-03|SE-WIZ-SAVE-04|SE-WIZ-SAVE-05|SE-WIZ-UI-BIZ-01|SE-WIZ-UI-SH-01|SE-WIZ-UI-AS-01|SE-WIZ-UI-BANK-01|SE-WIZ-UI-ADMIN-01|SE-ENT-MOCK-01|SE-ENT-MOCK-02|SE-ENT-MOCK-03|SE-ENT-MOCK-04|SE-ENT-SESSION-01|SE-ENT-CHIP-01|SE-ENT-HDR-01|SE-ADDENT-NAME-08|SE-ADDENT-NAME-09|SE-ADDENT-ERR-01|SE-ADDENT-KEY-02|SE-ADDENT-UI-01|SE-ADDENT-CUR-03|SE-ADDENT-A11Y-01)-",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-14T13-58-28-444Z",
+    "product": "chrome",
+    "module": "Supplier Entity",
+    "scenario": "(SE-WIZ-ADMIN-EIDNUM-05|SE-WIZ-ADMIN-MOBILE-04|SE-WIZ-BIZ-LOGO-U08|SE-ENT-MOCK-02|SE-WIZ-BIZ-VAT-05)-",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-15T05-58-29-508Z",
+    "product": "chrome",
+    "module": "Supplier Entity",
+    "scenario": null,
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-15T06-53-05-269Z",
+    "product": "chrome",
+    "module": "Supplier Entity",
+    "scenario": "(SE-WIZ-BIZ-OUTLETS-06-|SE-WIZ-BIZ-TRADE-01-|SE-WIZ-BIZ-TRADE-02-|SE-WIZ-BIZ-TRADE-03-|SE-WIZ-BIZ-TRADE-04-|SE-WIZ-BIZ-TRADE-05-|SE-WIZ-BIZ-TRN-01-|SE-WIZ-BIZ-TRN-02-|SE-WIZ-BIZ-TRN-03-|SE-WIZ-BIZ-TRN-04-|SE-WIZ-BIZ-TRN-05-|SE-WIZ-BIZ-VAT-01-|SE-WIZ-BIZ-VAT-02-|SE-WIZ-BIZ-VAT-03-|SE-WIZ-BIZ-VAT-04-|SE-WIZ-BIZ-VAT-05-|SE-WIZ-BIZ-WEB-01-|SE-WIZ-BIZ-WEB-02-|SE-WIZ-BIZ-WEB-03-|SE-WIZ-BIZ-WEB-04-|SE-WIZ-BIZ-WEB-05-|SE-WIZ-BIZ-WEB-06-|SE-WIZ-BIZ-WEB-07-|SE-WIZ-BIZ-YEARS-01-|SE-WIZ-BIZ-YEARS-02-|SE-WIZ-BIZ-YEARS-03-|SE-WIZ-BIZ-YEARS-04-|SE-WIZ-BIZ-YEARS-05-|SE-WIZ-BIZ-ZIP-01-|SE-WIZ-BIZ-ZIP-02-|SE-WIZ-BIZ-ZIP-03-|SE-WIZ-BIZ-ZIP-04-|SE-WIZ-BIZ-ZIP-05-|SE-WIZ-BIZ-ZIP-06-|SE-WIZ-CLIC-U01-|SE-WIZ-CLIC-U02-|SE-WIZ-CLIC-U03-|SE-WIZ-CLIC-U04-|SE-WIZ-CLIC-U05-|SE-WIZ-CLIC-U06-|SE-WIZ-CLIC-U07-|SE-WIZ-CLIC-U08-|SE-WIZ-COMP-01-|SE-WIZ-COMP-02-|SE-WIZ-COMP-03-|SE-WIZ-COMP-04-|SE-WIZ-COMP-05-|SE-WIZ-COMP-06-|SE-WIZ-COMP-07-|SE-WIZ-COMP-08-|SE-WIZ-COMP-09-|SE-WIZ-DRAFT-01-|SE-WIZ-DRAFT-02-|SE-WIZ-DRAFT-03-|SE-WIZ-DRAFT-04-|SE-WIZ-DRAFT-05-|SE-WIZ-DRAFT-06-|SE-WIZ-DRAFT-07-|SE-WIZ-DRAFT-08-|SE-WIZ-INV-BOTH01-|SE-WIZ-INV-CSV-TEMPLATE-U01-|SE-WIZ-INV-CSV-TEMPLATE-U02-|SE-WIZ-INV-CSV-TEMPLATE-U03-|SE-WIZ-INV-CSV-TEMPLATE-U04-|SE-WIZ-INV-CSV-TEMPLATE-U05-|SE-WIZ-INV-CSV-TEMPLATE-U06-|SE-WIZ-INV-CSV-TEMPLATE-U07-|SE-WIZ-INV-CSV-TEMPLATE-U08-|SE-WIZ-INV-CSV-TEMPLATE-U09-|SE-WIZ-INV-PDF-TEMPLATE-U01-|SE-WIZ-INV-PDF-TEMPLATE-U02-|SE-WIZ-INV-PDF-TEMPLATE-U03-|SE-WIZ-INV-PDF-TEMPLATE-U04-|SE-WIZ-INV-PDF-TEMPLATE-U05-|SE-WIZ-INV-PDF-TEMPLATE-U06-|SE-WIZ-INV-PDF-TEMPLATE-U07-|SE-WIZ-INV-PDF-TEMPLATE-U08-|SE-WIZ-INV-PDF-TEMPLATE-U09-|SE-WIZ-INVTEMP-|SE-WIZ-NAV-01-|SE-WIZ-NAV-02-|SE-WIZ-NAV-03-|SE-WIZ-REVIEW-01-|SE-WIZ-REVIEW-02-|SE-WIZ-REVIEW-03-|SE-WIZ-REVIEW-04-|SE-WIZ-REVIEW-05-|SE-WIZ-REVIEW-06-|SE-WIZ-SAVE-01-|SE-WIZ-SAVE-02-|SE-WIZ-SAVE-03-|SE-WIZ-SAVE-04-|SE-WIZ-SAVE-05-|SE-WIZ-SH-ADD01-|SE-WIZ-SH-ADD02-|SE-WIZ-SH-DOB-01-|SE-WIZ-SH-DOB-02-|SE-WIZ-SH-DOB-03-|SE-WIZ-SH-DOB-05-|SE-WIZ-SH-IDCOPY-U01-|SE-WIZ-SH-IDCOPY-U02-|SE-WIZ-SH-IDCOPY-U03-|SE-WIZ-SH-IDCOPY-U04-|SE-WIZ-SH-IDCOPY-U05-|SE-WIZ-SH-IDCOPY-U06-|SE-WIZ-SH-IDCOPY-U07-|SE-WIZ-SH-IDCOPY-U08-|SE-WIZ-SH-IDNUM-01-|SE-WIZ-SH-IDNUM-02-|SE-WIZ-SH-IDNUM-03-|SE-WIZ-SH-IDNUM-04-|SE-WIZ-SH-IDTYPE-01-|SE-WIZ-SH-IDTYPE-02-|SE-WIZ-SH-IDTYPE-03-|SE-WIZ-SH-IDTYPE-04-|SE-WIZ-SH-MIN01-|SE-WIZ-SH-NAME-01-|SE-WIZ-SH-NAME-02-|SE-WIZ-SH-NAME-03-|SE-WIZ-SH-NAME-04-|SE-WIZ-SH-NAME-05-|SE-WIZ-SH-NAME-06-|SE-WIZ-SH-NAT-01-|SE-WIZ-SH-NAT-02-|SE-WIZ-SH-RES-01-|SE-WIZ-SH-RES-02-|SE-WIZ-SH-SHARE-01-|SE-WIZ-SH-SHARE-02-|SE-WIZ-SH-SHARE-03-|SE-WIZ-SH-SHARE-04-|SE-WIZ-SH-SHARE-05-|SE-WIZ-SH-SHARE-SUM01-|SE-WIZ-SH-SHARE-SUM02-|SE-WIZ-STEP-01-|SE-WIZ-STEP-02-|SE-WIZ-STEP-03-|SE-WIZ-STEP-04-|SE-WIZ-STEP-05-|SE-WIZ-STEP-06-|SE-WIZ-TNC-01-|SE-WIZ-TNC-02-|SE-WIZ-TNC-03-|SE-WIZ-TNC-04-|SE-WIZ-UI-ADMIN-|SE-WIZ-UI-AS-|SE-WIZ-UI-BANK-|SE-WIZ-UI-BIZ-|SE-WIZ-UI-SH-)",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-15T12-49-24-586Z",
+    "product": "chrome",
+    "module": "Supplier Entity",
+    "scenario": null,
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-16T10-55-49-100Z",
+    "product": "chrome",
+    "module": "Buyer Report Page",
+    "scenario": null,
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-16T11-43-12-366Z",
+    "product": "chrome",
+    "module": "Buyer Report Page",
+    "scenario": "(BR-ACT-04-|BR-ACT-07-|BR-API-02-|BR-SELALL-04-|BR-TIME-01-|BR-TIME-03-|BR-TIME-05-|BR-FREQ-05-|BR-SAVE-04-|BR-SAVE-05-|BR-BTN-01-|BR-BTN-02-|BR-BTN-03-|BR-RULE-03-|BR-E2E-02-)",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-16T11-52-14-821Z",
+    "product": "chrome",
+    "module": "Buyer Report Page",
+    "scenario": "(BR-FREQ-05-|BR-FREQ-06-|BR-FREQ-07-|BR-FREQ-08-)",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-16T12-11-55-537Z",
+    "product": "chrome",
+    "module": "Buyer Report Page",
+    "scenario": "(BR-MAIL-01-|BR-MAIL-02-|BR-MAIL-03-|BR-MAIL-04-|BR-MAIL-08-|BR-FMTEXT-01-|BR-FMTEXT-02-|BR-FMTEXT-03-|BR-RULE-04-|BR-RULE-05-|BR-E2E-01-)",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-16T12-41-52-476Z",
+    "product": "chrome",
+    "module": "Buyer Report Page",
+    "scenario": "(BR-MAIL-01-|BR-MAIL-02-|BR-MAIL-03-|BR-MAIL-04-|BR-MAIL-08-|BR-FMTEXT-01-|BR-FMTEXT-02-|BR-FMTEXT-03-|BR-RULE-04-|BR-RULE-05-|BR-E2E-01-)",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-17T06-53-12-919Z",
+    "product": "chrome",
+    "module": "Buyer Report Page",
+    "scenario": "(BR-IM-|BR-UI-02-)",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-17T07-26-41-502Z",
+    "product": "chrome",
+    "module": "Buyer Report Page",
+    "scenario": "BR-IM-E2E-01-",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-17T07-44-37-888Z",
+    "product": "chrome",
+    "module": "Buyer Report Page",
+    "scenario": null,
+    "exitCode": 1,
+    "completed": false
+  },
+  {
+    "runId": "2026-10-17T12-38-31-950Z",
+    "product": "chrome",
+    "module": "Buyer Report Page",
+    "scenario": "(BR-TIME-05-|BR-UI-02-|BR-ACT-09-|BR-ACT-06-|BR-TIME-04-|BR-UI-01-)",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-17T12-40-28-692Z",
+    "product": "chrome",
+    "module": "Buyer Report Page",
+    "scenario": "(BR-TIME-05-|BR-UI-02-|BR-ACT-09-|BR-ACT-06-|BR-TIME-04-|BR-UI-01-)",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-21T06-24-04-849Z",
+    "product": "chrome",
+    "module": "Add Supplier",
+    "scenario": null,
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-21T06-38-36-546Z",
+    "product": "chrome",
+    "module": "Add Supplier",
+    "scenario": "(AS-HDR-|AS-SEARCH-07-|AS-CRIT-03-|AS-GRID-1[01]-|AS-DET-1[1-7]-|AS-EDIT-15-|AS-ADD-0[789]-|AS-ADD-1[0-4]-|AS-API-|AS-RESP-|AS-E2E-|AS-VAL-09-)",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-21T06-41-47-658Z",
+    "product": "chrome",
+    "module": "Add Supplier",
+    "scenario": "(AS-EDIT-06-|AS-ADD-12-)",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-21T07-14-33-777Z",
+    "product": "chrome",
+    "module": "Buyer Dashboard",
+    "scenario": null,
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-21T07-29-37-323Z",
+    "product": "chrome",
+    "module": "Add Supplier",
+    "scenario": null,
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-21T07-34-56-268Z",
+    "product": "chrome",
+    "module": "Buyer Dashboard",
+    "scenario": null,
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-21T07-40-13-560Z",
+    "product": "chrome",
+    "module": "Buyer Report Page",
+    "scenario": null,
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-21T07-55-16-638Z",
+    "product": "chrome",
+    "module": "Supplier Entity",
+    "scenario": null,
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-21T08-54-54-686Z",
+    "product": "chrome",
+    "module": "Supplier Help and Support Page",
+    "scenario": null,
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-21T10-30-09-213Z",
+    "product": "chrome",
+    "module": "Buyer Help and Support Page",
+    "scenario": null,
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-21T10-38-07-033Z",
+    "product": "chrome",
+    "module": "Buyer Help and Support Page",
+    "scenario": "(BHS-E2E-CHECK-TICKET-STATUS|BHS-QS-DOWNLOAD-ACTION|BHS-RQ-UPLOAD-EMPTY-FILE|BHS-RQ-UPLOAD-MALWARE-EICAR-REJECTED|BHS-RQ-UPLOAD-REJECTED-FORMATS|BHS-RQ-UPLOAD-SIZE-BOUNDARY|BHS-QS-DOWNLOAD-FILENAME)",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-21T10-42-36-044Z",
+    "product": "chrome",
+    "module": "Buyer Help and Support Page",
+    "scenario": "BHS-FAQ-ANSWERS-ARE-WRITTEN-FOR-BUYERS",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-21T10-57-32-311Z",
+    "product": "chrome",
+    "module": "Buyer Help and Support Page",
+    "scenario": "(BHS-FAQ-QUESTION-OPENS-WITH-THE-ENTER-KEY|BHS-TNC-TERMS-COME-BEFORE|BHS-RQ-RAISE-QUERY-OPENS-EMPTY|BHS-RQ-SWITCHING-CATEGORY|BHS-RQ-TECHNICAL-TYPES-FILL|BHS-RQ-ACCENTS-ARABIC|BHS-RQ-LINE-BREAKS|BHS-RQ-LONG-FILE-NAME|BHS-QS-FAILING-TICKET-LIST|BHS-RESP-HELP|BHS-HDR-CURRENCY)",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-22T04-54-20-104Z",
+    "product": "chrome",
+    "module": "Buyer Entity Page",
+    "scenario": null,
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-22T05-24-18-545Z",
+    "product": "chrome",
+    "module": "Buyer Entity Page",
+    "scenario": "^(BE-ENT-CARD-01-CARD-SHOWS-ALL-SECTIONS|BE-ENT-CARD-04-VERIFICATION-STATUS-AND-CONTACTS|BE-ENT-CARD-05-STAKEHOLDERS-FIELDS-AND-SHARES|BE-ENT-CARD-06-CONNECTED-BUYERS-COUNT-AND-SEE-ALL|BE-ENT-CARD-08-UPLOADED-DOCUMENTS-LISTED-AND-OPEN|BE-ENT-DEFECT-03-STEPPER-SHOWS-ONE-CURRENT-STEP|BE-ENT-EYE-02-EVERY-MASKED-VALUE-CAN-BE-REVEALED|BE-ENT-MASK-01-SENSITIVE-VALUES-MASKED-BY-DEFAULT|BE-ENT-MOCK-04-CARD-WITHOUT-BANKS-STAKEHOLDERS-DOCUMENTS-SHOWS-CLEAN-PAGE|BE-ENT-MULTI-01-CARDS-ARE-INDEPENDENT|BE-ENT-TOGGLE-02-SEVERAL-CARDS-CAN-BE-OPEN-TOGETHER|BE-WIZ-ADMIN-EIDCOPY-U06-EMIRATES-ID-COPY-CORRUPT-FILE-REJECTED|BE-WIZ-ADMIN-MOBILE-03-INVALID-ADMIN-MOBILE-NUMBER-REJECTED|BE-WIZ-AOA-U01-ARTICLES-OF-ASSOCIATION-PROOF-CLEAN-FILE-ACCEPTED|BE-WIZ-AOA-U03-ARTICLES-OF-ASSOCIATION-PROOF-MALWARE-REJECTED|BE-WIZ-AOA-U04-ARTICLES-OF-ASSOCIATION-PROOF-UNSUPPORTED-FORMAT-REJECTED|BE-WIZ-AOA-U05-ARTICLES-OF-ASSOCIATION-PROOF-OVERSIZE-REJECTED|BE-WIZ-AOA-U06-ARTICLES-OF-ASSOCIATION-PROOF-CORRUPT-FILE-REJECTED|BE-WIZ-AS-IDNUM-03-INVALID-ID-NUMBER-REJECTED|BE-WIZ-BIZ-ADDR1-03-SCRIPT-IN-ADDRESS-LINE-1-INERT|BE-WIZ-BIZ-ADDR2-03-SCRIPT-IN-ADDRESS-LINE-2-INERT|BE-WIZ-BIZ-CITY-05-WHITESPACE-ONLY-CITY-REJECTED|BE-WIZ-BIZ-LOGO-U01-BUSINESS-LOGO-CLEAN-FILE-ACCEPTED|BE-WIZ-BIZ-LOGO-U06-BUSINESS-LOGO-CORRUPT-FILE-REJECTED|BE-WIZ-BIZ-NAME-02-EMPTY-BUSINESS-NAME-REJECTED|BE-WIZ-BIZ-NAME-03-SCRIPT-IN-BUSINESS-NAME-INERT|BE-WIZ-BIZ-TRADE-03-INVALID-COMMERCIAL-LICENSE-NUMBER-REJECTED|BE-WIZ-BIZ-TRN-03-INVALID-TRN-REJECTED|BE-WIZ-BIZ-ZIP-03-INVALID-ZIP-CODE-REJECTED|BE-WIZ-CLIC-U01-COMMERCIAL-LICENSE-PROOF-CLEAN-FILE-ACCEPTED|BE-WIZ-CLIC-U03-COMMERCIAL-LICENSE-PROOF-MALWARE-REJECTED|BE-WIZ-CLIC-U04-COMMERCIAL-LICENSE-PROOF-UNSUPPORTED-FORMAT-REJECTED|BE-WIZ-CLIC-U05-COMMERCIAL-LICENSE-PROOF-OVERSIZE-REJECTED|BE-WIZ-CLIC-U06-COMMERCIAL-LICENSE-PROOF-CORRUPT-FILE-REJECTED|BE-WIZ-COMP-02-INCOMPLETE-DECLARATIONS-BLOCKED|BE-WIZ-NAV-03-REFRESH-KEEPS-POPUP-DRAFT-VALUES|BE-WIZ-PAY-U01-PAYMENT-FILE-TEMPLATE-CLEAN-FILE-ACCEPTED|BE-WIZ-PAY-U03-PAYMENT-FILE-TEMPLATE-MALWARE-REJECTED|BE-WIZ-PAY-U04-PAYMENT-FILE-TEMPLATE-UNSUPPORTED-FORMAT-REJECTED|BE-WIZ-PAY-U05-PAYMENT-FILE-TEMPLATE-OVERSIZE-REJECTED|BE-WIZ-PAY-U06-PAYMENT-FILE-TEMPLATE-CORRUPT-FILE-REJECTED|BE-WIZ-PAY-U08-PAYMENT-FILE-TEMPLATE-CLEAR-FILE-REMOVES-IT-AND-REQUIRES-AGAIN|BE-WIZ-PAY-U09-PDF-FILE-REJECTED|BE-WIZ-REVIEW-01-REVIEW-SHOWS-ALL-DATA|BE-WIZ-REVIEW-03-EDITED-VALUE-UPDATES-REVIEW|BE-WIZ-SAVE-01-SERVER-ERROR-SHOWS-MESSAGE-AND-KEEPS-DATA|BE-WIZ-SH-ADD01-MULTIPLE-STAKEHOLDERS-LISTED|BE-WIZ-SH-ADD02-STAKEHOLDER-EDIT-AND-REMOVE|BE-WIZ-SH-IDCOPY-U06-STAKEHOLDER-ID-COPY-CORRUPT-FILE-REJECTED|BE-WIZ-SH-IDNUM-03-INVALID-ID-NUMBER-REJECTED|BE-WIZ-SH-SHARE-SUM01-SHARES-OVER-100-REJECTED|BE-WIZ-STEP-01-PERCENTAGE-INCREASES|BE-WIZ-STEP-02-ICONS-SHOW-STATES|BE-WIZ-STEP-04-PREVIOUS-KEEPS-DATA|BE-WIZ-UI-BIZ-01-BUSINESS-INFO-LABELS-MARKERS-AND-LIMITS)",
+    "exitCode": 1,
+    "completed": false
+  },
+  {
+    "runId": "2026-10-22T05-24-34-848Z",
+    "product": "chrome",
+    "module": "Buyer Entity Page",
+    "scenario": "BE-ENT-CARD-01-CARD|BE-ENT-CARD-04-VERIFICATION|BE-ENT-CARD-05-STAKEHOLDERS|BE-ENT-CARD-06-CONNECTED|BE-ENT-CARD-08-UPLOADED|BE-ENT-DEFECT-03-STEPPER|BE-ENT-EYE-02-EVERY|BE-ENT-MASK-01-SENSITIVE|BE-ENT-MOCK-04-CARD|BE-ENT-MULTI-01-CARDS|BE-ENT-TOGGLE-02-SEVERAL|BE-WIZ-ADMIN-EIDCOPY-U06|BE-WIZ-ADMIN-MOBILE-03|BE-WIZ-AOA-U01-ARTICLES|BE-WIZ-AOA-U03-ARTICLES|BE-WIZ-AOA-U04-ARTICLES|BE-WIZ-AOA-U05-ARTICLES|BE-WIZ-AOA-U06-ARTICLES|BE-WIZ-AS-IDNUM-03|BE-WIZ-BIZ-ADDR1-03|BE-WIZ-BIZ-ADDR2-03|BE-WIZ-BIZ-CITY-05|BE-WIZ-BIZ-LOGO-U01|BE-WIZ-BIZ-LOGO-U06|BE-WIZ-BIZ-NAME-02|BE-WIZ-BIZ-NAME-03|BE-WIZ-BIZ-TRADE-03|BE-WIZ-BIZ-TRN-03|BE-WIZ-BIZ-ZIP-03|BE-WIZ-CLIC-U01-COMMERCIAL|BE-WIZ-CLIC-U03-COMMERCIAL|BE-WIZ-CLIC-U04-COMMERCIAL|BE-WIZ-CLIC-U05-COMMERCIAL|BE-WIZ-CLIC-U06-COMMERCIAL|BE-WIZ-COMP-02-INCOMPLETE|BE-WIZ-NAV-03-REFRESH|BE-WIZ-PAY-U01-PAYMENT|BE-WIZ-PAY-U03-PAYMENT|BE-WIZ-PAY-U04-PAYMENT|BE-WIZ-PAY-U05-PAYMENT|BE-WIZ-PAY-U06-PAYMENT|BE-WIZ-PAY-U08-PAYMENT|BE-WIZ-PAY-U09-PDF|BE-WIZ-REVIEW-01-REVIEW|BE-WIZ-REVIEW-03-EDITED|BE-WIZ-SAVE-01-SERVER|BE-WIZ-SH-ADD01-MULTIPLE|BE-WIZ-SH-ADD02-STAKEHOLDER|BE-WIZ-SH-IDCOPY-U06|BE-WIZ-SH-IDNUM-03|BE-WIZ-SH-SHARE-SUM01|BE-WIZ-STEP-01-PERCENTAGE|BE-WIZ-STEP-02-ICONS|BE-WIZ-STEP-04-PREVIOUS|BE-WIZ-UI-BIZ-01",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-22T05-36-03-786Z",
+    "product": "chrome",
+    "module": "Buyer Entity Page",
+    "scenario": "BE-ENT-CARD-01|BE-ENT-CARD-04|BE-ENT-CARD-05|BE-ENT-CARD-06|BE-ENT-CARD-08|BE-ENT-DEFECT-03|BE-ENT-EYE-02|BE-ENT-MASK-01|BE-ENT-MOCK-04|BE-WIZ-ADMIN-MOBILE-03|BE-WIZ-BIZ-LOGO-U01|BE-WIZ-NAV-03|BE-WIZ-REVIEW-01|BE-WIZ-REVIEW-03|BE-WIZ-SAVE-01|BE-WIZ-SH-ADD02|BE-WIZ-STEP-01|BE-WIZ-STEP-02|BE-WIZ-STEP-04|BE-WIZ-UI-BIZ-01",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-22T05-38-16-613Z",
+    "product": "chrome",
+    "module": "Buyer Entity Page",
+    "scenario": "BE-WIZ-REVIEW-01|BE-WIZ-STEP-01",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-22T05-39-34-209Z",
+    "product": "chrome",
+    "module": "Buyer Entity Page",
+    "scenario": "BE-WIZ-BIZ-ABSENT-01|BE-WIZ-STEP-07|BE-WIZ-REVIEW-06",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-22T05-59-19-134Z",
+    "product": "chrome",
+    "module": "Buyer Add Card Page",
+    "scenario": null,
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-22T06-18-47-401Z",
+    "product": "chrome",
+    "module": "Buyer Add Card Page",
+    "scenario": null,
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-22T06-34-28-181Z",
+    "product": "chrome",
+    "module": "Buyer Add Card Page",
+    "scenario": "BC-S2-API|BC-S3-VAL|BC-S3-FORM-06|BC-S5-ADD-01",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-22T06-43-00-373Z",
+    "product": "chrome",
+    "module": "Buyer Add Card Page",
+    "scenario": "BC-S3-VAL-CVV-02|BC-S3-VAL-EXPIRY-02|BC-S3-VAL-EXPIRY-03|BC-S3-VAL-NAME-02|BC-S3-VAL-NUMBER-02|BC-S3-VAL-NUMBER-03|BC-S5-ADD-01",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-22T06-46-34-087Z",
+    "product": "chrome",
+    "module": "Buyer Add Card Page",
+    "scenario": "BC-S3-VAL-NUMBER-01|BC-S3-VAL-EXPIRY-01|BC-S3-VAL-CVV-01|BC-S3-VAL-NAME-01|BC-S5-ADD-01",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-22T07-04-54-124Z",
+    "product": "chrome",
+    "module": "Buyer Dashboard",
+    "scenario": "BD-AGE-0[789]|BD-PAID-06|BD-DUE-05|BD-SPD-05|BD-HOME-0[678]|BD-PAY-1[2-7]|BD-PAY-08|BD-UPL-0[268]",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-22T07-07-49-655Z",
+    "product": "chrome",
+    "module": "Buyer Dashboard",
+    "scenario": "BD-AGE|BD-API|BD-BAN|BD-CAL|BD-CHT|BD-DUE",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-22T07-10-40-351Z",
+    "product": "chrome",
+    "module": "Buyer Dashboard",
+    "scenario": "BD-E2E|BD-GUARD|BD-HOME|BD-NAV|BD-PAID|BD-PAY|BD-PND",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-22T07-19-11-697Z",
+    "product": "chrome",
+    "module": "Buyer Dashboard",
+    "scenario": "BD-E2E-01|BD-E2E-03|BD-HOME-01|BD-HOME-02",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-22T07-20-12-758Z",
+    "product": "chrome",
+    "module": "Buyer Dashboard",
+    "scenario": "BD-GUARD-01",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-22T07-33-29-572Z",
+    "product": "chrome",
+    "module": "Buyer Dashboard",
+    "scenario": "BD-REJ|BD-RESP|BD-SPD|BD-STA|BD-SUP|BD-TIL|BD-UPL|BD-X-",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-22T07-35-33-475Z",
+    "product": "chrome",
+    "module": "Buyer Dashboard",
+    "scenario": "BD-GUARD-01",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-22T07-37-29-435Z",
+    "product": "chrome",
+    "module": "Supplier Entity",
+    "scenario": "SE-WIZ-BANK-SWIFT-01|SE-WIZ-SAVE-01-SERVER|SE-WIZ-ADMIN-MOBILE-03|SE-WIZ-AOA-U01-ARTICLES|SE-WIZ-AOA-U03-ARTICLES|SE-WIZ-AOA-U04-ARTICLES|SE-WIZ-AOA-U05-ARTICLES|SE-WIZ-BANK-NAME-02|SE-WIZ-BANK-SETCUR-01|SE-WIZ-BANK-SETCUR-02|SE-WIZ-BIZ-ANNUAL-03|SE-WIZ-BIZ-AVGVAL-03|SE-WIZ-BIZ-HIGHTXN-03|SE-WIZ-BIZ-LOGO-U01|SE-WIZ-BIZ-MAXDAILY-03",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-22T10-05-05-735Z",
+    "product": "chrome",
+    "module": "Supplier Entity",
+    "scenario": "SE-WIZ-BIZ-MONTHVOL-03|SE-WIZ-BIZ-YEARS-03|SE-WIZ-CLIC-U01-COMMERCIAL|SE-WIZ-CLIC-U03-COMMERCIAL|SE-WIZ-CLIC-U04-COMMERCIAL|SE-WIZ-CLIC-U05-COMMERCIAL|SE-WIZ-COMP-01-COMPLETE|SE-WIZ-COMP-02-INCOMPLETE|SE-WIZ-COMP-03-STEPPER|SE-WIZ-REVIEW-03-EDITED|SE-WIZ-REVIEW-04-INCOMPLETE|SE-WIZ-SH-ADD01-MULTIPLE|SE-WIZ-SH-ADD02-STAKEHOLDER|SE-WIZ-SH-DOB-01|SE-WIZ-ADMIN-MOBILE-03|SE-WIZ-AOA-U03|SE-WIZ-AOA-U04|SE-WIZ-BANK-NAME-02|SE-WIZ-BIZ-ANNUAL-03|SE-WIZ-BIZ-AVGVAL-03|SE-WIZ-BIZ-HIGHTXN-03|SE-WIZ-BIZ-MAXDAILY-03",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-22T10-11-58-198Z",
+    "product": "chrome",
+    "module": "Supplier Entity",
+    "scenario": "SE-WIZ-BIZ-ANNUAL-03",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-22T10-13-51-774Z",
+    "product": "chrome",
+    "module": "Supplier Entity",
+    "scenario": "SE-WIZ-ADMIN-MOBILE-03|SE-WIZ-AOA-U04|SE-WIZ-BIZ-ANNUAL-03|SE-WIZ-BIZ-AVGVAL-03|SE-WIZ-BIZ-HIGHTXN-03|SE-WIZ-BIZ-MAXDAILY-03|SE-WIZ-BIZ-MONTHVOL-03|SE-WIZ-BIZ-YEARS-03|SE-WIZ-REVIEW-03|SE-WIZ-COMP-02",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-22T10-27-15-902Z",
+    "product": "chrome",
+    "module": "Supplier Entity",
+    "scenario": "SE-WIZ-BIZ-ANNUAL-03|SE-WIZ-BIZ-AVGVAL-03|SE-WIZ-BIZ-HIGHTXN-03|SE-WIZ-BIZ-MAXDAILY-03|SE-WIZ-BIZ-MONTHVOL-03|SE-WIZ-BIZ-YEARS-03|SE-ADDENT-SUBMIT-02|SE-ENT-TOGGLE-0|SE-WIZ-BANK-BRANCH-0[23]",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-22T10-31-29-820Z",
+    "product": "chrome",
+    "module": "Supplier Entity",
+    "scenario": "SE-WIZ-ADMIN-MOBILE-03|SE-WIZ-REVIEW-03",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-22T12-56-06-809Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": null,
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-22T12-59-28-082Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": null,
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-22T13-02-10-550Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S1-TILE-05",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-22T13-07-19-231Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S4-UPL",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-22T13-08-58-710Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S1|BP-S2",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-22T13-11-14-616Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S3|BP-S4",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-22T13-12-48-730Z",
+    "product": "chrome",
+    "module": "Buyer Dashboard",
+    "scenario": "BD-UPL-0[12567]|BD-UPL-08|BD-UPL-09",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-22T13-22-43-745Z",
+    "product": "chrome",
+    "module": "Buyer Dashboard",
+    "scenario": "BD-UPL-01|BD-UPL-02",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-23T05-26-39-736Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S1-TILE-09|BP-S1-GRID|BP-S5|BP-S2-SEL-03|BP-S2-REJ-1|BP-S2-DL-0[23]|BP-S1-SRCH|BP-S7",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-23T05-29-59-229Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S1-GRID|BP-S1-SRCH-04|BP-S5-TRK-03|BP-S7-E2E-01",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-23T06-19-38-254Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S8-3DS|BP-S8-LATE",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-23T06-25-09-991Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S8-3DS",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-23T06-36-02-555Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S8-3DS",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-23T06-39-52-752Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S8-PAY-0[1-6]",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-23T06-42-43-289Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S8-PAY-0[789]|BP-S8-PAY-1[012]",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-23T06-48-27-318Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S8-PAY-11|BP-S8-PAY-12",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-23T06-50-02-441Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S8-PAY-20|BP-S8-PAY-30",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-23T06-53-19-769Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S8-PAY-2[0-4]|BP-S8-PAY-30",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-23T06-55-46-535Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S9-REJ-01",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-23T06-56-56-554Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S9-REJ-0[2-6]",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-23T07-02-34-808Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S10-BULK-0[1-8]",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-23T07-08-29-763Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S10-BULK-0[1-8]",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-23T07-12-49-172Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S10-BULK-0[234]",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-23T07-14-35-365Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S11",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-23T07-20-02-035Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S11",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-23T07-24-00-546Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S11-SORT-0[567]",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-23T07-25-33-601Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S11-SORT-06",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-23T07-26-46-635Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S11-SORT-0[67]",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-23T07-28-04-759Z",
+    "product": "chrome",
+    "module": "Buyer Add Card Page",
+    "scenario": "BC-S3-FORM-07|BC-S5-ADD-01",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-23T07-30-35-141Z",
+    "product": "chrome",
+    "module": "Buyer Add Card Page",
+    "scenario": "BC-S5-ADD-01",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-23T07-37-45-979Z",
+    "product": "chrome",
+    "module": "Buyer Add Card Page",
+    "scenario": "BC-S5-ADD-01",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-23T07-38-58-225Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S1-|BP-S2-",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-23T07-42-50-695Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S3-|BP-S4-|BP-S5-|BP-S7-",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-23T07-45-21-305Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S11|BP-S8-PAY-2[1-4]|BP-S8-PAY-30",
+    "exitCode": 143,
+    "completed": false
+  },
+  {
+    "runId": "2026-10-23T07-54-33-947Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S8-PAY-2[1-4]|BP-S8-PAY-30",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-23T09-55-20-762Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S12-BULK-1[4-9]|BP-S12-BULK-2[0-2]",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-23T09-58-46-286Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S12-BULK-(2[3-9]|14)",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-23T10-02-02-838Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S12-BULK-(24|25|27)",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-23T10-23-47-111Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ probe",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-23T10-24-41-065Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ probe",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-23T10-25-38-276Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ probe",
+    "exitCode": 1,
+    "completed": false
+  },
+  {
+    "runId": "2026-10-23T10-25-53-996Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ probe",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-23T10-26-52-392Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ probe",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-23T10-27-43-747Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ probe",
+    "exitCode": 1,
+    "completed": false
+  },
+  {
+    "runId": "2026-10-23T10-31-28-297Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ probe",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-23T10-32-09-655Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ probe",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-23T10-33-02-938Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ probe",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-23T10-34-10-054Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ probe",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-23T10-52-10-912Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S13-PDFPAY",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-23T10-53-54-021Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S13-PDFPAY-0[234]",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-23T10-56-00-141Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S13-PDFPAY-03",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-23T10-57-06-500Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S13-PDFPAY-03",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-23T10-58-30-889Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S13-AFTERPAY",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-23T11-00-32-619Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ probe2",
+    "exitCode": 1,
+    "completed": false
+  },
+  {
+    "runId": "2026-10-23T11-03-56-999Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ probe2",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-23T11-08-17-907Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ probe2",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-23T11-09-06-787Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S13-AFTERPAY",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-24T09-47-12-816Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ probe3",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-24T09-48-49-284Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ probe3",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-26T07-32-40-496Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ observe actions",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-26T07-38-22-611Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S14-MAKEPAY-04",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-26T07-43-01-843Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ observe amount",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-26T07-44-15-976Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ observe amount",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-26T07-45-34-801Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ observe amount",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-26T07-47-46-613Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S14-MAKEPAY-04",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-26T07-49-48-678Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ inventory",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-26T07-51-46-831Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ export",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-26T07-52-34-738Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ export2",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-26T07-55-16-842Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S14-(MENU|MAKEPAY-0[123]|PARTIAL)",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-26T09-37-07-947Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S14-MENU-0[1-3]",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-26T09-39-48-679Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S14-MENU-(01|04|05|06)",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-26T09-41-04-262Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S14-(MAKEPAY-0[123]|PARTIAL)",
+    "exitCode": 143,
+    "completed": false
+  },
+  {
+    "runId": "2026-10-26T09-49-15-627Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S14-MAKEPAY-0[123]",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-26T09-51-22-169Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S14-(MAKEPAY-02|PARTIAL-01|PARTIAL-02|PARTIAL-03)",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-26T09-53-43-631Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S14-MAKEPAY-0[56]",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-26T09-56-20-161Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S14-(MAKEPAY-07|REJECT-01)",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-26T09-58-15-461Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S15-",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-26T10-06-02-241Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S15-EXP-01",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-26T10-15-01-104Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S14-MAKEPAY-08",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-26T10-16-42-532Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S14-MAKEPAY-0[89]",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-26T10-20-13-658Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S14-MAKEPAY-0[89]",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-26T10-24-16-964Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ dbg",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-26T10-25-33-439Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S14-MAKEPAY-0[89]",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-26T10-28-29-820Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S12-BULK-30",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-26T10-29-40-914Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S12-BULK-30",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-26T10-30-17-687Z",
+    "product": "chrome",
+    "module": "Buyer Add Card Page",
+    "scenario": "BC-S5-ADD-01",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-26T10-35-53-360Z",
+    "product": "chrome",
+    "module": "Buyer Add Card Page",
+    "scenario": "BC-S5-ADD-01",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-28T01-39-25-023Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S16-(LINK|INFO|UI)",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-28T01-44-08-357Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S16-(LINK-02|UI-01)",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-28T01-46-45-689Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ p",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-28T01-47-28-939Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ p",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-28T01-48-25-212Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S16-UI-01",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-28T01-49-15-851Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S16-UI-01",
+    "exitCode": 1,
+    "completed": false
+  },
+  {
+    "runId": "2026-10-28T01-54-20-722Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S16-UI-01",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-28T01-56-06-647Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ b",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-28T01-57-50-024Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S17-",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-28T01-59-43-687Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S17-FILE-01|BP-S16-PART-01",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-28T02-02-03-354Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ s",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-28T02-02-38-375Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S16-PART-0[12]",
+    "exitCode": 143,
+    "completed": false
+  },
+  {
+    "runId": "2026-10-28T02-11-50-365Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ s",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-28T02-12-18-930Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ s",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-28T02-13-28-128Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S16-PART-01",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-28T02-18-57-741Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S16-PART-0[23]",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-28T02-22-05-342Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S16-REJ",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-28T02-27-10-549Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S17-CARD-01",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-28T02-27-39-564Z",
+    "product": "chrome",
+    "module": "Buyer Add Card Page",
+    "scenario": "BC-S5-ADD-01",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-28T09-57-03-523Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ-PROBE",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-28T11-06-37-382Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ-PROBE",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-28T11-08-53-528Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ-PROBE",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-28T12-00-12-798Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ-PROBE",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-29T05-28-14-079Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ-PROBE",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-29T05-29-19-909Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ-PROBE",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-29T05-30-26-700Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ-PROBE",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-29T05-31-18-962Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ-PROBE",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-29T05-32-46-851Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ-PROBE",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-29T05-37-58-900Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ-PROBE",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-29T05-43-13-480Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ-PROBE",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-29T05-45-26-138Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ-PROBE",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-29T05-46-16-898Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ-PROBE",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-29T05-47-02-725Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ-PROBE",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-29T05-49-39-526Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S18-FX-0[2-6]",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-29T05-51-53-567Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S18-FX-01",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-29T05-53-59-831Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S18-FX-01",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-30T12-28-14-240Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ-PROBE",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-30T12-29-13-099Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ-PROBE",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-30T12-30-57-606Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ-PROBE",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-30T12-33-15-503Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S19-BEY-(0[1-9]|1[0-2])",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-30T12-37-00-366Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ-PROBE",
+    "exitCode": 1,
+    "completed": false
+  },
+  {
+    "runId": "2026-10-30T12-42-06-972Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ-PROBE",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-30T12-44-32-723Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S19-BEY",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-30T12-49-27-943Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ-PROBE",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-30T12-50-11-636Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ-PROBE",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-30T12-51-02-479Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S19-BEY-(13|15)",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-30T12-52-37-278Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S20-STAT",
+    "exitCode": 143,
+    "completed": false
+  },
+  {
+    "runId": "2026-10-30T13-02-50-172Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S20-STAT-0[14]",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-31T03-41-44-502Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S20-STAT-0[56]",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-31T03-43-38-615Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S20-STAT-0[689]",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-31T03-45-01-787Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S21-NAV",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-31T03-47-08-061Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S21-NAV-04",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-31T03-48-36-223Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S20-STAT-0[237]",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-31T03-54-41-420Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ-PROBE",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-31T03-58-13-308Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ-PROBE",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-31T03-58-57-154Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ-PROBE",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-31T04-00-02-372Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ-PROBE",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-31T04-01-38-158Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ-PROBE",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-31T04-03-16-255Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S14-MAKEPAY-07|BP-S14-MENU-04|BP-S19-BEY-18",
+    "exitCode": 1,
+    "completed": false
+  },
+  {
+    "runId": "2026-10-31T04-10-53-238Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S14-(MAKEPAY-07|MENU-04)",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-31T04-13-49-056Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S14-MENU-04|BP-S19-BEY-18",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-31T04-20-58-726Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S22-BATCH-01",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-31T04-22-24-672Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S22-BATCH-02",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-31T04-24-02-631Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ-PROBE",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-31T04-24-55-595Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ-PROBE",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-31T05-26-28-521Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ-PROBE",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-31T05-28-15-266Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S23-(NAV-0[123]|COL-01)",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-31T05-30-39-713Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S23-(NAV-03|NAV-05|COL-01)",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-31T05-32-04-472Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S23-(SEC-01|FAULT|DBL-01)",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-31T05-35-00-860Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S23-RESP",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-31T05-42-38-300Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S23-RESP-01",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-10-31T05-43-21-528Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S23-NAV-04",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-11-03T06-48-35-140Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S6-010",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-11-03T06-50-12-766Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S6-010",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-11-03T06-51-00-790Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S6-010",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-11-03T06-52-35-971Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S6-010",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-11-03T06-53-47-246Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S6-010",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-11-03T07-15-11-401Z",
+    "product": "chrome",
+    "module": "Buyer Dashboard",
+    "scenario": "BD-.*01",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-11-03T07-17-35-763Z",
+    "product": "chrome",
+    "module": "Buyer Dashboard",
+    "scenario": "BD-AGE-01",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-11-03T07-18-37-716Z",
+    "product": "chrome",
+    "module": "Buyer Entity Page",
+    "scenario": "BE-ENT-SELECT-01",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-11-03T07-19-25-100Z",
+    "product": "chrome",
+    "module": "Add Supplier",
+    "scenario": "AS-ADD-01",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-11-03T07-20-06-519Z",
+    "product": "chrome",
+    "module": "Buyer Dashboard",
+    "scenario": "BD-AGE-01",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-11-03T07-21-13-078Z",
+    "product": "chrome",
+    "module": "Buyer Add Card Page",
+    "scenario": "BC-S2-INFO-01",
+    "exitCode": 1,
+    "completed": false
+  },
+  {
+    "runId": "2026-11-03T07-23-43-972Z",
+    "product": "chrome",
+    "module": "Buyer Help and Support Page",
+    "scenario": "BHS-E2E-FIND-ANSWER",
+    "exitCode": 1,
+    "completed": false
+  },
+  {
+    "runId": "2026-11-03T11-53-19-037Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ-PROBE",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-11-03T11-54-41-746Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "ZZ-PROBE2",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-11-03T11-55-24-682Z",
+    "product": "chrome",
+    "module": "Buyer Payable Page",
+    "scenario": "BP-S12-BULK-14",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-11-03T11-56-54-188Z",
+    "product": "chrome",
+    "module": "Buyer Add Card Page",
+    "scenario": "BC-S2-INFO-01",
+    "exitCode": 0,
+    "completed": true
+  },
+  {
+    "runId": "2026-11-03T11-57-24-430Z",
+    "product": "chrome",
+    "module": "Buyer Help and Support Page",
+    "scenario": "BHS-E2E-FIND-ANSWER",
+    "exitCode": 1,
+    "completed": false
+  },
+  {
+    "runId": "2026-11-03T12-00-14-838Z",
+    "product": "chrome",
+    "module": "Buyer Report Page",
+    "scenario": "BR-ACT-02",
+    "exitCode": 1,
+    "completed": false
+  },
+  {
+    "runId": "2026-11-04T11-02-41-437Z",
+    "product": "chrome",
+    "module": "In-App Notification",
+    "scenario": "IAN-(DATA|SEG|E2E|NE)",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-11-04T11-04-49-615Z",
+    "product": "chrome",
+    "module": "In-App Notification",
+    "scenario": "IAN-(BELL|BADGE|PANEL|ENT|MOB)",
+    "exitCode": 1,
+    "completed": true
+  },
+  {
+    "runId": "2026-11-04T11-07-58-597Z",
+    "product": "chrome",
+    "module": "In-App Notification",
+    "scenario": "IAN-(READ|POLL|PAGE)",
+    "exitCode": 1,
+    "completed": true
   }
 ]

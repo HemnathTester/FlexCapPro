@@ -1,0 +1,2 @@
+uploaded template: invoice-template/pdf/08_Proforma_Invoice.pdf
+generated invoice: INV-HF16-MWYXBWHO

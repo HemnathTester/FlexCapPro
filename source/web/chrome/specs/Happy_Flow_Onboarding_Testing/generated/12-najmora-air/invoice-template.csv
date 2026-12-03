@@ -1,0 +1,4 @@
+Invoice Number,Invoice Date,Payment Due Date,Currency,Supplier Email ID,Port Of Origin,Shipper,Bank Account Number,Buyer Name,Buyer Unique ID,Buyer Email ID,Final Destination,Consignee,Item Name,Quantity,Rate Per Unit,Supplier VAT,Amount
+NAJM-INV-1201,12-11-2026,12-12-2026,AED,najmora.air@yopmail.com,SIN,Creek Side Industries,1005989095028,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,LHR,Lakeside Wholesale,Dangerous Goods Handling,9,250,0,2250
+NAJM-INV-1202,12-11-2026,12-12-2026,AED,najmora.air@yopmail.com,BOM,Oasis Fresh Foods,1005989095028,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,JFK,Granite Industrial Co,Terminal Handling Charges,20,575,0,11500
+NAJM-INV-1203,12-11-2026,12-12-2026,AED,najmora.air@yopmail.com,FRA,Al Noor Electronics,1005989095028,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,SIN,Northwind Imports,Airway Bill Fee,31,400,0,12400

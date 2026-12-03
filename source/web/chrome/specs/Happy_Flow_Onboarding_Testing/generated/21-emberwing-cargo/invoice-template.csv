@@ -1,0 +1,4 @@
+Invoice Number,Invoice Date,Payment Due Date,Currency,Supplier Email ID,Port Of Origin,Shipper,Bank Account Number,Buyer Name,Buyer Unique ID,Buyer Email ID,Final Destination,Consignee,Item Name,Quantity,Rate Per Unit,Supplier VAT,Amount
+EMBE-INV-2101,21-11-2026,21-12-2026,AED,emberwing.cargo@yopmail.com,SIN,Oasis Fresh Foods,1007168166299,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,JED,Northwind Imports,Security Screening Fee,32,575,0,18400
+EMBE-INV-2102,21-11-2026,21-12-2026,AED,emberwing.cargo@yopmail.com,BOM,Al Noor Electronics,1007168166299,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,KHI,Harbor Point Retail,Ground Handling Fee,43,400,0,17200
+EMBE-INV-2103,21-11-2026,21-12-2026,AED,emberwing.cargo@yopmail.com,FRA,Silverline Textiles,1007168166299,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,CAI,Bluefield Distribution,Customs Clearance Fee,14,225,0,3150

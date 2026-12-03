@@ -1,0 +1,144 @@
+Log out
+Hi Nimbara Jet Fze!
+Welcome to AmpliFi! Let's get started.
+
+To help you get started quickly, we've prepared a simple onboarding guide.
+Let’s walk you through the key steps to set up your account and start invoicing
+your buyers
+
+Business Details
+Stakeholder Details
+Authorized Signatory Details
+Bank Account Details
+Account Admin
+Invoice File
+Compliance
+100%
+Review & Submit
+Review & Submit Your Onboarding
+Business Information
+✎ Edit
+BUSINESS LEGAL NAME
+Nimbara Jet FZE
+COMMERCIAL LICENSE NUMBER
+DXB-CL-726865
+TRN NUMBER
+100348246553655
+ADDRESS LINE 1
+Office 135, Falcon Business Centre, Dubai CommerCity
+ADDRESS LINE 2
+Free Zone Unit 005
+CITY
+Dubai
+ZIP CODE
+011885
+COUNTRY
+United Arab Emirates
+MOBILE NUMBER
++971 524393555
+BUSINESS LOGO
+logo.png
+VAT REGISTRATION
+VAT-AE-5623445
+WEBSITE ADDRESS
+www.nimbarajet.ae
+ESTABLISHMENT TYPE
+FZE
+YEARS IN BUSINESS
+17
+NATURE OF BUSINESS
+Aviation Fuel Logistics
+ANNUAL VOL
+1625000 AED
+EXPECTED TRANSACTIONS
+135000
+AVERAGE TRANS VOLUME
+19500
+MAX DAILY VOLUME
+32500
+HIGHEST SINGLE TRANS VALUE
+80000
+NUMBER OF OUTLETS
+2
+NUMBER OF EMPLOYEES
+57
+Commercial License
+✎ Edit
+PDF
+Commercial_License_Proof.pdf
+ID: DXB-CL-726865
+Articles of Association
+✎ Edit
+PDF
+Articles_of_Association.pdf
+Articles Document
+Stakeholder Details
+✎ Edit
+NAME	DOB	NATIONALITY	RESIDENCY	SHARE %	ID DOCUMENT	ACTIONS
+Faisal Petrova	1985-06-16	Jordanian	United Arab Emirates	100%	
+Passport: P4826655
+Emirates_ID.pdf
+	
+Bank Account Details
+✎ Edit
+Nimbara Jet FZE - 1005072039595
+IBAN: AE800240001005072039595 | DUBAI ISLAMIC BANK (DUIBAEAD)
+Branch: Al Barsha Branch, Dubai
+Currency: AED | Settlement: AED
+PRIMARY
+Bank Letter
+Authorized Signatory
+✎ Edit
+SIGNATORY NAME
+Aisha Al Falasi
+DESIGNATION
+Operations Director
+EMAIL ADDRESS
+nimbara.sign@yopmail.com
+DATE OF BIRTH
+1990-02-09
+NATIONALITY
+Emirati
+RESIDENCY
+United Arab Emirates
+ID TYPE
+Emirates ID
+ID NUMBER
+784199012236651
+Account Admin
+✎ Edit
+ADMIN NAME
+Faisal Bin Sulayem
+CONTACT NUMBER
++971 585445955
+EMAIL ADDRESS
+nimbara.jet@yopmail.com
+EMIRATES ID NUMBER
+784198034276059
+EMIRATES ID COPY
+Emirates_ID.pdf
+Invoice Templates
+✎ Edit
+PDF
+05_Auto_Workshop_Tax_Invoice_Parts_Labour.pdf
+PDF Invoice Template
+CSV
+invoice-template.csv
+CSV Invoice Template
+Terms & Conditions
+
+Please review our Terms & Conditions and Privacy Policy before submitting.
+
+I confirm that I have read and accept the Terms & Conditions and Privacy Policy
+
+Compliance Declarations
+✎ Edit
+Politically Exposed Person (PEP)?
+No
+Dealings with Sanctioned Country?
+No
+Owned by resident of Sanctioned Country?
+No
+By clicking "Submit Onboarding", you confirm that all provided information is accurate and you agree to our platform's operating procedures.
+Submit Onboarding
+Previous Step

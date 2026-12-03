@@ -1,0 +1,26 @@
+Dashboard
+Buyers
+Add Buyer
+Invoice
+Reports
+Admin
+Help
+Entity
+
+Change Entity
+
+Falaqra Air LLC Dubai
+Falaqra Air LLC
+Buyers
+AED(درهم)
+Total Buyers
+0
+Healthy Buyers
+0
+Need Attention
+0
+Critical Issues
+0
+Click here to know the Status Criteria Reference
+You haven’t added or mapped any buyers yet.
+Add Buyer

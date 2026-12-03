@@ -1,0 +1,145 @@
+Log out
+Hi Cirrion Air Fze!
+Welcome to AmpliFi! Let's get started.
+
+To help you get started quickly, we've prepared a simple onboarding guide.
+Let’s walk you through the key steps to set up your account and start invoicing
+your buyers
+
+Business Details
+Stakeholder Details
+Authorized Signatory Details
+Bank Account Details
+Account Admin
+Invoice File
+Compliance
+100%
+Review & Submit
+Review & Submit Your Onboarding
+Business Information
+✎ Edit
+BUSINESS LEGAL NAME
+Cirrion Air FZE
+COMMERCIAL LICENSE NUMBER
+DXB-CL-730984
+TRN NUMBER
+100348268485848
+ADDRESS LINE 1
+Office 156, Horizon Offices, Jebel Ali Free Zone
+ADDRESS LINE 2
+Free Zone Unit 008
+CITY
+Dubai
+ZIP CODE
+013016
+COUNTRY
+United Arab Emirates
+MOBILE NUMBER
++971 564509688
+BUSINESS LOGO
+logo.png
+VAT REGISTRATION
+VAT-AE-5697512
+WEBSITE ADDRESS
+www.cirrionair.ae
+ESTABLISHMENT TYPE
+FZE
+YEARS IN BUSINESS
+2
+NATURE OF BUSINESS
+Passenger Charter Services
+ANNUAL VOL
+1880000 AED
+EXPECTED TRANSACTIONS
+156000
+AVERAGE TRANS VOLUME
+22200
+MAX DAILY VOLUME
+37000
+HIGHEST SINGLE TRANS VALUE
+92000
+NUMBER OF OUTLETS
+1
+NUMBER OF EMPLOYEES
+84
+Commercial License
+✎ Edit
+PDF
+Commercial_License_Proof.pdf
+ID: DXB-CL-730984
+Articles of Association
+✎ Edit
+PDF
+Articles_of_Association.pdf
+Articles Document
+Stakeholder Details
+✎ Edit
+NAME	DOB	NATIONALITY	RESIDENCY	SHARE %	ID DOCUMENT	ACTIONS
+Saeed Nair	1994-09-25	Filipino	United Arab Emirates	100%	
+Passport: P4836648
+Emirates_ID.pdf
+	
+Bank Account Details
+✎ Edit
+Cirrion Air FZE - 1005465063352
+IBAN: AE150330001005465063352 | MASHREQ BANK (BOMLAEAD)
+Branch: Al Garhoud Branch, Dubai
+Currency: AED | Settlement: AED
+PRIMARY
+Bank Letter
+Authorized Signatory
+✎ Edit
+SIGNATORY NAME
+Amna Al Suwaidi
+DESIGNATION
+Chief Executive Officer
+EMAIL ADDRESS
+cirrion.sign@yopmail.com
+DATE OF BIRTH
+1977-05-03
+NATIONALITY
+Emirati
+RESIDENCY
+United Arab Emirates
+ID TYPE
+Emirates ID
+ID NUMBER
+784197712378641
+Account Admin
+✎ Edit
+ADMIN NAME
+Salma Al Zaabi
+CONTACT NUMBER
++971 545533528
+EMAIL ADDRESS
+cirrion.air@yopmail.com
+EMIRATES ID NUMBER
+784198334441684
+EMIRATES ID COPY
+Emirates_ID.pdf
+Invoice Templates
+✎ Edit
+PDF
+08_Facility_Management_AMC_Tax_Invoice.pdf
+PDF Invoice Template
+CSV
+invoice-template.csv
+CSV Invoice Template
+Terms & Conditions
+
+Please review our Terms & Conditions and Privacy Policy before submitting.
+
+I confirm that I have read and accept the Terms & Conditions and Privacy Policy
+
+Compliance Declarations
+✎ Edit
+Politically Exposed Person (PEP)?
+No
+Dealings with Sanctioned Country?
+No
+Owned by resident of Sanctioned Country?
+No
+By clicking "Submit Onboarding", you confirm that all provided information is accurate and you agree to our platform's operating procedures.
+Submit Onboarding
+Previous Step
+Loading...

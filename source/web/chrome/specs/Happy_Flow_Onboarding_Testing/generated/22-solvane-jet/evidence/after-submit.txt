@@ -1,0 +1,10 @@
+https://uat.freightpay.flexcappro.com/airlines/dashboard
+HTTP 201 {"code":200,"status":"SUCCESS","message":"Onboarding request saved successfully","data":{"businessId":1287}}
+
+Logout
+
+Activation Status : Pending...
+
+Pending verification...
+
+Your onboarding request has been submitted and is currently being processed. The process includes KYC verification, Finance review, DocuSign execution, and other required validation activities. You will be notified once all steps have been completed.

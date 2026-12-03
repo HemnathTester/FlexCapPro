@@ -1,0 +1,144 @@
+Log out
+Hi Solvane Jet Llc!
+Welcome to AmpliFi! Let's get started.
+
+To help you get started quickly, we've prepared a simple onboarding guide.
+Let’s walk you through the key steps to set up your account and start invoicing
+your buyers
+
+Business Details
+Stakeholder Details
+Authorized Signatory Details
+Bank Account Details
+Account Admin
+Invoice File
+Compliance
+100%
+Review & Submit
+Review & Submit Your Onboarding
+Business Information
+✎ Edit
+BUSINESS LEGAL NAME
+Solvane Jet LLC
+COMMERCIAL LICENSE NUMBER
+DXB-CL-750206
+TRN NUMBER
+100348370836082
+ADDRESS LINE 1
+Office 254, Gate Avenue, Oud Metha
+ADDRESS LINE 2
+Near Al Garhoud Bridge
+CITY
+Dubai
+ZIP CODE
+018294
+COUNTRY
+United Arab Emirates
+MOBILE NUMBER
++971 504251642
+BUSINESS LOGO
+logo.png
+VAT REGISTRATION
+VAT-AE-6043158
+WEBSITE ADDRESS
+www.solvanejet.ae
+ESTABLISHMENT TYPE
+LLC
+YEARS IN BUSINESS
+20
+NATURE OF BUSINESS
+Air Freight Forwarding
+ANNUAL VOL
+3070000 AED
+EXPECTED TRANSACTIONS
+254000
+AVERAGE TRANS VOLUME
+34800
+MAX DAILY VOLUME
+58000
+HIGHEST SINGLE TRANS VALUE
+148000
+NUMBER OF OUTLETS
+3
+NUMBER OF EMPLOYEES
+210
+Commercial License
+✎ Edit
+PDF
+Commercial_License_Proof.pdf
+ID: DXB-CL-750206
+Articles of Association
+✎ Edit
+PDF
+Articles_of_Association.pdf
+Articles Document
+Stakeholder Details
+✎ Edit
+NAME	DOB	NATIONALITY	RESIDENCY	SHARE %	ID DOCUMENT	ACTIONS
+Yousef Rahman	1986-11-13	Egyptian	United Arab Emirates	100%	
+Passport: P4883282
+Emirates_ID.pdf
+	
+Bank Account Details
+✎ Edit
+Solvane Jet LLC - 1007299174218
+IBAN: AE930300001007299174218 | ABU DHABI COMMERCIAL BANK (ADCBAEAA)
+Branch: Business Bay Branch, Dubai
+Currency: AED | Settlement: AED
+PRIMARY
+Bank Letter
+Authorized Signatory
+✎ Edit
+SIGNATORY NAME
+Hessa Al Shamsi
+DESIGNATION
+General Manager
+EMAIL ADDRESS
+solvane.sign@yopmail.com
+DATE OF BIRTH
+1991-03-20
+NATIONALITY
+Emirati
+RESIDENCY
+United Arab Emirates
+ID TYPE
+Emirates ID
+ID NUMBER
+784199113041265
+Account Admin
+✎ Edit
+ADMIN NAME
+Zara Al Hashimi
+CONTACT NUMBER
++971 565342202
+EMAIL ADDRESS
+solvane.jet@yopmail.com
+EMIRATES ID NUMBER
+784197735214625
+EMIRATES ID COPY
+Emirates_ID.pdf
+Invoice Templates
+✎ Edit
+PDF
+02_Tax_Invoice_Plain_Grid.pdf
+PDF Invoice Template
+CSV
+invoice-template.csv
+CSV Invoice Template
+Terms & Conditions
+
+Please review our Terms & Conditions and Privacy Policy before submitting.
+
+I confirm that I have read and accept the Terms & Conditions and Privacy Policy
+
+Compliance Declarations
+✎ Edit
+Politically Exposed Person (PEP)?
+No
+Dealings with Sanctioned Country?
+No
+Owned by resident of Sanctioned Country?
+No
+By clicking "Submit Onboarding", you confirm that all provided information is accurate and you agree to our platform's operating procedures.
+Submit Onboarding
+Previous Step

@@ -1,0 +1,120 @@
+https://uat.freightpay.flexcappro.com/airlines/clients
+
+--- controls
+BUTTON | button |  |  |  |  | AED(درهم) | 
+INPUT | text |  |  |  | Search Buyers |  | 
+BUTTON | submit |  |  |  |  | Add Buyer | 
+BUTTON | submit |  |  |  |  |  | 
+INPUT | text |  |  | businessName | Business Name* |  | 
+INPUT | text |  |  | buyerCommercialLicenseNumber | Buyer Commercial License Number* |  | 
+INPUT | text |  |  | trnNumber | Buyer TRN Number* |  | 
+INPUT | text |  |  | uniqueId | Buyer Unique ID* |  | 
+INPUT | email |  |  | eMail | Buyer Email* |  | 
+INPUT | text |  |  | address | Address Line 1* |  | 
+INPUT | text |  |  | addressLine | Address Line 2 |  | 
+INPUT | text |  |  | city | City* |  | 
+INPUT | text |  |  | countryName | Country* |  | 
+SELECT | select-one |  |  | countryCode |  | +973 +968 +974 +377 +971 +966 +965 +1 +33 +32 +41 +31 +353 | 
+INPUT | text |  |  | mobileNumber | Mobile Number* |  | 
+INPUT | text |  |  | agreedPayDays | Agreed Paydays |  | 
+BUTTON | button |  |  |  |  | Save and Proceed | 
+
+--- aria
+- complementary:
+  - img "logo"
+  - navigation:
+    - list:
+      - listitem:
+        - link "Dashboard Dashboard":
+          - /url: /airlines/dashboard
+          - img "Dashboard"
+          - text: Dashboard
+      - listitem:
+        - link "Buyers Buyers":
+          - /url: /airlines/clients
+          - img "Buyers"
+          - text: Buyers
+        - list:
+          - listitem:
+            - link "Add Buyer":
+              - /url: /airlines/clients#addBuyer
+      - listitem:
+        - link "Invoice Invoice":
+          - /url: /airlines/invoice
+          - img "Invoice"
+          - text: Invoice
+      - listitem:
+        - link "Reports Reports":
+          - /url: /airlines/analytics
+          - img "Reports"
+          - text: Reports
+      - listitem:
+        - link "Admin Admin":
+          - /url: /airlines/admin
+          - img "Admin"
+          - text: Admin
+      - listitem:
+        - link "Help Help":
+          - /url: /help
+          - img "Help"
+          - text: Help
+      - listitem:
+        - link "Entity Entity":
+          - /url: /entity
+          - img "Entity"
+          - text: Entity
+  - img "Entity"
+  - paragraph: Change Entity
+  - text: Aerolune Cargo FZE Dubai
+  - img "User"
+  - text: Aerolune Cargo FZE
+  - img "logo"
+- navigation:
+  - img "Toggle Sidebar"
+  - text: Buyers
+  - button "AED(درهم)":
+    - img
+    - text: AED(درهم)
+  - img "notification"
+- text: Total Buyers
+- img
+- text: 0 Healthy Buyers
+- img
+- text: 0 Need Attention
+- img
+- text: 0 Critical Issues
+- img
+- text: 0 
+- textbox "Search Buyers"
+- text:  Click here to know the Status Criteria Reference You haven’t added or mapped any buyers yet.
+- button "Add Buyer "
+- dialog:
+  - heading "Add New Buyer" [level=2]
+  - button ""
+  - textbox "Business Name*"
+  - textbox "Buyer Commercial License Number*"
+  - textbox "Buyer TRN Number*"
+  - textbox "Buyer Unique ID*"
+  - textbox "Buyer Email*"
+  - textbox "Address Line 1*"
+  - textbox "Address Line 2"
+  - textbox "City*"
+  - textbox "Country*"
+  - combobox:
+    - option "+973"
+    - option "+968"
+    - option "+974"
+    - option "+377"
+    - option "+971" [selected]
+    - option "+966"
+    - option "+965"
+    - option "+1"
+    - option "+33"
+    - option "+32"
+    - option "+41"
+    - option "+31"
+    - option "+353"
+  - textbox "Mobile Number*"
+  - textbox "Agreed Paydays"
+  - button "Save and Proceed "
+  - text: 1 2

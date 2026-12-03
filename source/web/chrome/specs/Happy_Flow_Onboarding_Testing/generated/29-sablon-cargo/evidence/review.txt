@@ -1,0 +1,144 @@
+Log out
+Hi Sablon Cargo Fze!
+Welcome to AmpliFi! Let's get started.
+
+To help you get started quickly, we've prepared a simple onboarding guide.
+Let’s walk you through the key steps to set up your account and start invoicing
+your buyers
+
+Business Details
+Stakeholder Details
+Authorized Signatory Details
+Bank Account Details
+Account Admin
+Invoice File
+Compliance
+100%
+Review & Submit
+Review & Submit Your Onboarding
+Business Information
+✎ Edit
+BUSINESS LEGAL NAME
+Sablon Cargo FZE
+COMMERCIAL LICENSE NUMBER
+DXB-CL-759817
+TRN NUMBER
+100348422011199
+ADDRESS LINE 1
+Office 303, Falcon Business Centre, Dubai CommerCity
+ADDRESS LINE 2
+Free Zone Unit 029
+CITY
+Dubai
+ZIP CODE
+020933
+COUNTRY
+United Arab Emirates
+MOBILE NUMBER
++971 524522619
+BUSINESS LOGO
+logo.png
+VAT REGISTRATION
+VAT-AE-6215981
+WEBSITE ADDRESS
+www.sabloncargo.ae
+ESTABLISHMENT TYPE
+FZE
+YEARS IN BUSINESS
+17
+NATURE OF BUSINESS
+Aviation Fuel Logistics
+ANNUAL VOL
+3665000 AED
+EXPECTED TRANSACTIONS
+303000
+AVERAGE TRANS VOLUME
+41100
+MAX DAILY VOLUME
+68500
+HIGHEST SINGLE TRANS VALUE
+176000
+NUMBER OF OUTLETS
+2
+NUMBER OF EMPLOYEES
+273
+Commercial License
+✎ Edit
+PDF
+Commercial_License_Proof.pdf
+ID: DXB-CL-759817
+Articles of Association
+✎ Edit
+PDF
+Articles_of_Association.pdf
+Articles Document
+Stakeholder Details
+✎ Edit
+NAME	DOB	NATIONALITY	RESIDENCY	SHARE %	ID DOCUMENT	ACTIONS
+Arjun Haddad	1982-06-07	Jordanian	United Arab Emirates	100%	
+Passport: P4906599
+Emirates_ID.pdf
+	
+Bank Account Details
+✎ Edit
+Sablon Cargo FZE - 1008216229651
+IBAN: AE020240001008216229651 | DUBAI ISLAMIC BANK (DUIBAEAD)
+Branch: Al Barsha Branch, Dubai
+Currency: AED | Settlement: AED
+PRIMARY
+Bank Letter
+Authorized Signatory
+✎ Edit
+SIGNATORY NAME
+Priya Saleh
+DESIGNATION
+Finance Director
+EMAIL ADDRESS
+sablon.sign@yopmail.com
+DATE OF BIRTH
+1970-02-15
+NATIONALITY
+Emirati
+RESIDENCY
+United Arab Emirates
+ID TYPE
+Emirates ID
+ID NUMBER
+784197013372574
+Account Admin
+✎ Edit
+ADMIN NAME
+Rami Petrova
+CONTACT NUMBER
++971 585546539
+EMAIL ADDRESS
+sablon.cargo@yopmail.com
+EMIRATES ID NUMBER
+784198435601095
+EMIRATES ID COPY
+Emirates_ID.pdf
+Invoice Templates
+✎ Edit
+PDF
+09_Rent_Invoice_Property.pdf
+PDF Invoice Template
+CSV
+invoice-template.csv
+CSV Invoice Template
+Terms & Conditions
+
+Please review our Terms & Conditions and Privacy Policy before submitting.
+
+I confirm that I have read and accept the Terms & Conditions and Privacy Policy
+
+Compliance Declarations
+✎ Edit
+Politically Exposed Person (PEP)?
+No
+Dealings with Sanctioned Country?
+No
+Owned by resident of Sanctioned Country?
+No
+By clicking "Submit Onboarding", you confirm that all provided information is accurate and you agree to our platform's operating procedures.
+Submit Onboarding
+Previous Step

@@ -1,0 +1,14 @@
+{
+  "businessName": "Vergo Logistics",
+  "license": "CML-TEST-2027",
+  "trn": "TRNTEST2027",
+  "email": "vergo@yopmail.com",
+  "address": "Office 510, Mussafah, Abu Dhabiss",
+  "city": "Dubai",
+  "country": "UAE",
+  "mobile": "861091142",
+  "payDays": "10",
+  "rmName": "vergo rm",
+  "rmEmail": "vergo.rm@yopmail.com",
+  "uniqueId": "VERGO-HF03-MWYPPQUL"
+}

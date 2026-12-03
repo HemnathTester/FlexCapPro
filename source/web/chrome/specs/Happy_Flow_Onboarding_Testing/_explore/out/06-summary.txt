@@ -1,0 +1,265 @@
+https://uat.freightpay-admin.flexcappro.com/onboardingManagement
+
+--- controls
+BUTTON | submit |  |  |  |  | Mark all read | 
+BUTTON | submit |  |  |  |  | More Details | 
+BUTTON | button |  |  |  |  |  | 
+INPUT | text |  |  |  | Select Expiry Date |  | 
+SELECT | select-one |  |  |  |  | Select Status
+APPROVED
+REJECTED
+RESUBMIS | 
+SELECT | select-one |  |  |  |  | Select Status
+APPROVED
+REJECTED
+RESUBMIS | 
+SELECT | select-one |  |  |  |  | Select Status
+APPROVED
+REJECTED
+RESUBMIS | 
+INPUT | number |  |  |  | Days |  | 
+BUTTON | submit |  |  |  |  | Add Account | 
+INPUT | text |  |  |  | Select Expiry Date |  | 
+SELECT | select-one |  |  |  |  | Select Status
+APPROVED
+REJECTED
+RESUBMIS | 
+INPUT | text |  |  |  | Select Expiry Date |  | 
+SELECT | select-one |  |  |  |  | Select Status
+APPROVED
+REJECTED
+RESUBMIS | 
+TEXTAREA | textarea |  |  | remarks | Write your remarks here |  | 
+INPUT | text | salesPerson |  | salesPerson | Search Manager |  | 
+BUTTON | button |  |  |  |  | Assign Manager | disabled
+INPUT | checkbox |  |  |  |  |  | 
+INPUT | checkbox |  |  |  |  |  | 
+INPUT | checkbox |  |  |  |  |  | 
+INPUT | checkbox |  |  |  |  |  | 
+BUTTON | submit |  |  |  |  | Proceed | disabled
+BUTTON | submit |  |  |  |  | Resubmission | disabled
+BUTTON | submit |  |  |  |  | Reject | disabled
+BUTTON | button |  |  |  |  |  | 
+
+--- aria
+- img "FlexCapPro"
+- text: Home Onboarding Management Onboarding Summary Supplier Management Buyer Management Admin management Recon & Settlement Template Mapper
+- img "Profile"
+- text: BO Super Admin super admin 
+- banner:
+  - text: 
+  - navigation "breadcrumb":
+    - list:
+      - listitem:
+        - link " Home":
+          - /url: javascript:void(0)
+      - listitem:
+        - text: 
+        - link "Onboarding Management":
+          - /url: javascript:void(0)
+      - listitem:
+        - text: 
+        - link "Onboarding Summary":
+          - /url: javascript:void(0)
+      - listitem:  Aerolune Cargo FZE
+  - img "Notifications"
+  - text: 99+
+- main:
+  - heading "Supplier Details" [level=5]
+  - text: 
+  - separator
+  - heading "KYC Verification" [level=5]
+  - text: Pending
+  - paragraph
+  - heading "Finance Verification" [level=5]
+  - text: Not-started
+  - paragraph
+  - heading "PSP Verification" [level=5]
+  - text: Not-started
+  - paragraph
+  - heading "Supplier Creation" [level=5]
+  - text: Not-started
+  - paragraph
+  - button "More Details"
+  - text: Business Details 
+  - img "Business Logo"
+  - text: Business Name Aerolune Cargo FZE City Dubai Commercial License Number ****2746 Country United Arab Emirates TRN Number ****1462
+  - button ""
+  - text: Mobile Number ****7422
+  - button ""
+  - text: Address Line 1 Office 114, Runway Plaza, Jebel Ali Free Zone Address Line 2 Free Zone Unit 002 ZIP Code 010754 VAT Registration Number ****9378
+  - button ""
+  - text: Website Address www.aerolunecargo.ae Establishment Type FZE Nature of Business Charter Flight Operations Years in Business 8 Volume Currency N/A Annual Projected Volume 1370000 Expected Monthly Transaction Volume 114000 Average Transaction Value 16800 Maximum Daily Volume 28000 Highest Single Transaction Value 68000 Number of Entities 3 Number of Employees 30 Commercial License Expiry Date *
+  - textbox "Select Expiry Date"
+  - text:  Commercial License Status
+  - combobox:
+    - option "Select Status"
+    - option "APPROVED"
+    - option "REJECTED"
+    - option "RESUBMISSION"
+  - text: Articles of Association Status
+  - combobox:
+    - option "Select Status"
+    - option "APPROVED"
+    - option "REJECTED"
+    - option "RESUBMISSION"
+  - text: Bank Letter Status (AED)
+  - combobox:
+    - option "Select Status"
+    - option "APPROVED"
+    - option "REJECTED"
+    - option "RESUBMISSION"
+  - text: Threshold Days *
+  - spinbutton "Days"
+  - text: Uploaded Documents  Articles of Association  Commercial License Proof  Invoice PDF Template  Invoice CSV Template  Account Details 
+  - table:
+    - rowgroup:
+      - row "Account Number  Account Name  Bank Name  Swift Code  IBAN Number  Account Currency  Primary Account  Bank Letter  Merchant ID  PSP Status  Comments ":
+        - columnheader "Account Number "
+        - columnheader "Account Name "
+        - columnheader "Bank Name "
+        - columnheader "Swift Code "
+        - columnheader "IBAN Number "
+        - columnheader "Account Currency "
+        - columnheader "Primary Account "
+        - columnheader "Bank Letter "
+        - columnheader "Merchant ID "
+        - columnheader "PSP Status "
+        - columnheader "Comments "
+    - rowgroup:
+      - row "****5838  A*** C*** F*** MASHREQ BANK N/A AE83****5838  AED Yes  N/A NOT_STARTED N/A":
+        - cell "****5838 ":
+          - text: "****5838"
+          - button ""
+        - cell "A*** C*** F***"
+        - cell "MASHREQ BANK"
+        - cell "N/A"
+        - cell "AE83****5838 ":
+          - text: AE83****5838
+          - button ""
+        - cell "AED"
+        - cell "Yes"
+        - cell ""
+        - cell "N/A"
+        - cell "NOT_STARTED"
+        - cell "N/A"
+  - button "Add Account"
+  - text: Stake Holders 
+  - table:
+    - rowgroup:
+      - row "Name Date of Birth Nationality Residency Share Percentage ID Type ID Number Expiry Date * ID Copy Verification Status":
+        - columnheader "Name"
+        - columnheader "Date of Birth"
+        - columnheader "Nationality"
+        - columnheader "Residency"
+        - columnheader "Share Percentage"
+        - columnheader "ID Type"
+        - columnheader "ID Number"
+        - columnheader "Expiry Date *"
+        - columnheader "ID Copy"
+        - columnheader "Verification Status"
+    - rowgroup:
+      - row "Rashid Rahman ****-**-07  Indian United Arab Emirates 100% Passport ****6662    Select Status":
+        - cell "Rashid Rahman"
+        - cell "****-**-07 ":
+          - text: "****-**-07"
+          - button ""
+        - cell "Indian"
+        - cell "United Arab Emirates"
+        - cell "100%"
+        - cell "Passport"
+        - cell "****6662 ":
+          - text: "****6662"
+          - button ""
+        - cell "":
+          - textbox "Select Expiry Date"
+          - text: 
+        - cell ""
+        - cell "Select Status":
+          - combobox:
+            - option "Select Status"
+            - option "APPROVED"
+            - option "REJECTED"
+            - option "RESUBMISSION"
+  - text: Authorized Signatory Details 
+  - table:
+    - rowgroup:
+      - row "Name Designation Email DOB Nationality Residency ID Type ID Number":
+        - columnheader "Name"
+        - columnheader "Designation"
+        - columnheader "Email"
+        - columnheader "DOB"
+        - columnheader "Nationality"
+        - columnheader "Residency"
+        - columnheader "ID Type"
+        - columnheader "ID Number"
+    - rowgroup:
+      - row "Mariam Al Shamsi General Manager a***@yopmail.com  ****-**-15  Emirati United Arab Emirates 9 ****4661 ":
+        - cell "Mariam Al Shamsi"
+        - cell "General Manager"
+        - cell "a***@yopmail.com ":
+          - text: a***@yopmail.com
+          - button ""
+        - cell "****-**-15 ":
+          - text: "****-**-15"
+          - button ""
+        - cell "Emirati"
+        - cell "United Arab Emirates"
+        - cell "9"
+        - cell "****4661 ":
+          - text: "****4661"
+          - button ""
+  - text: Account Admin Details 
+  - table:
+    - rowgroup:
+      - row "Admin Name Contact Number Email Address Emirates ID Number Emirates ID Copy Emirates ID Expiry Date * Verification Status":
+        - columnheader "Admin Name"
+        - columnheader "Contact Number"
+        - columnheader "Email Address"
+        - columnheader "Emirates ID Number"
+        - columnheader "Emirates ID Copy"
+        - columnheader "Emirates ID Expiry Date *"
+        - columnheader "Verification Status"
+    - rowgroup:
+      - row "Noura Al Hashimi 545358382 aerolune.cargo@yopmail.com ****0428   Select Status":
+        - cell "Noura Al Hashimi"
+        - cell "545358382"
+        - cell "aerolune.cargo@yopmail.com"
+        - cell "****0428"
+        - cell ""
+        - cell "":
+          - textbox "Select Expiry Date"
+          - text: 
+        - cell "Select Status":
+          - combobox:
+            - option "Select Status" [selected]
+            - option "APPROVED"
+            - option "REJECTED"
+            - option "RESUBMISSION"
+  - heading "Remarks " [level=6]
+  - textbox "Write your remarks here"
+  - heading "Assign Relationship Manager  *" [level=6]
+  - textbox "Search Manager"
+  - text: 
+  - heading "Available Relationship Managers:" [level=6]
+  - text: Please search to add Relationship Manager
+  - button "Assign Manager " [disabled]
+  - text: Compliance 
+  - paragraph: Are any of the beneficial owners Politically Exposed Persons (PEP)?
+  - text: No Sanctions Declaration  A.
+  - paragraph: "Is the entity, any of its subsidiaries, any of its directors, or officers, or any of its beneficial owners: (A) a person that is the target or subject of any Sanctions; (B) located, organized, or resident in a country or territory that is the target or subject of any Sanctions?"
+  - text: No B.
+  - paragraph: Is the entity, any of its subsidiaries, any of its directors or officers, or any of its beneficial owners, involved in any business or activity with any person or in any country or territory that is the target or subject of any Sanctions?
+  - text: "No"
+  - heading "Check List " [level=6]
+  - checkbox "Commercial License Expiry Date"
+  - text: Commercial License Expiry Date
+  - checkbox "Stakeholder ID Expiry Date"
+  - text: Stakeholder ID Expiry Date
+  - checkbox "Emirates ID Expiry Date"
+  - text: Emirates ID Expiry Date
+  - checkbox "Assign Relationship Manager"
+  - text: Assign Relationship Manager  Please assign a Relationship Manager, enter Threshold Days, select Commercial License Expiry Date, select Emirates ID Expiry Date, select Stakeholder ID Expiry Date, check all items in the KYC checklist to enable Proceed.
+  - button "Proceed" [disabled]
+  - button "Resubmission" [disabled]
+  - button "Reject" [disabled]

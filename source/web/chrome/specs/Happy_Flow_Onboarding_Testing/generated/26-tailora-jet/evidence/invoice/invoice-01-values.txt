@@ -1,0 +1,12 @@
+{
+  "number": "INV-HF26-MWYXFK6U",
+  "invoiceDate": "2026-11-27",
+  "dueDate": "2026-12-27",
+  "origin": "Dubai (DXB)",
+  "destination": "London (LHR)",
+  "item": "Cold chain cargo service",
+  "rate": "123",
+  "qty": "3",
+  "vat": "5",
+  "expectedTotal": "387.45"
+}

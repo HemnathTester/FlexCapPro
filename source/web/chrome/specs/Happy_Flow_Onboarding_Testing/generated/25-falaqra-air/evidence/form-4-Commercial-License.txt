@@ -1,0 +1,3 @@
+button type=submit "Log out"
+input type=file accept=.pdf,.jpg,.jpeg,.png,.doc,.docx
+button type=button "Save and Proceed"

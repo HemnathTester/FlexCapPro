@@ -1,0 +1,2 @@
+uploaded template: invoice-template/pdf/06_Fee_Invoice_School.pdf
+generated invoice: INV-HF14-MWYXAMJR

@@ -1,0 +1,541 @@
+[
+ {
+  "id": "IAN-BELL-01-BUYER-BELL-IS-SHOWN-ON-THE-DASHBOARD",
+  "title": "The notification bell is shown in the header of the Buyer dashboard",
+  "manual": "TC_IAN_053 (precondition)",
+  "kind": "B",
+  "known": null
+ },
+ {
+  "id": "IAN-BELL-02-SUPPLIER-BELL-IS-SHOWN-ON-THE-DASHBOARD",
+  "title": "The notification bell is shown in the header of the Supplier dashboard",
+  "manual": "TC_IAN_053 (precondition)",
+  "kind": "S",
+  "known": null
+ },
+ {
+  "id": "IAN-BELL-03-NO-BELL-ON-THE-SIGN-IN-PAGE",
+  "title": "The sign-in page (signed out) has no notification bell",
+  "manual": "extra",
+  "kind": "P",
+  "known": null
+ },
+ {
+  "id": "IAN-BELL-04-PANEL-OPENS-WITH-HEADING-AND-FILTERS",
+  "title": "Clicking the bell opens a panel titled Notifications with the All and Unread filters, All active",
+  "manual": "TC_IAN_054",
+  "kind": "B",
+  "known": null
+ },
+ {
+  "id": "IAN-BELL-05-PANEL-CLOSES-ON-OUTSIDE-CLICK",
+  "title": "The panel closes when the user clicks outside it",
+  "manual": "extra",
+  "kind": "B",
+  "known": null
+ },
+ {
+  "id": "IAN-BELL-06-BELL-CLICK-TOGGLES-THE-PANEL",
+  "title": "Clicking the bell a second time closes the open panel",
+  "manual": "extra",
+  "kind": "B",
+  "known": null
+ },
+ {
+  "id": "IAN-BADGE-01-BUYER-BADGE-MATCHES-THE-UNREAD-COUNT",
+  "title": "The Buyer badge shows the unread count from the server (99+ above 99)",
+  "manual": "TC_IAN_053",
+  "kind": "B",
+  "known": null
+ },
+ {
+  "id": "IAN-BADGE-02-SUPPLIER-BADGE-MATCHES-THE-UNREAD-COUNT",
+  "title": "The Supplier badge shows the unread count from the server (99+ above 99)",
+  "manual": "TC_IAN_053",
+  "kind": "S",
+  "known": null
+ },
+ {
+  "id": "IAN-BADGE-03-NO-BADGE-WHEN-EVERYTHING-IS-READ",
+  "title": "No badge number is shown when all notifications are read",
+  "manual": "extra",
+  "kind": "B",
+  "known": null
+ },
+ {
+  "id": "IAN-BADGE-04-BADGE-SHOWS-ONE",
+  "title": "One unread notification shows the number 1",
+  "manual": "TC_IAN_053",
+  "kind": "B",
+  "known": null
+ },
+ {
+  "id": "IAN-BADGE-05-BADGE-SHOWS-99-AS-IS",
+  "title": "Exactly 99 unread shows 99 (the upper limit of the plain number)",
+  "manual": "extra",
+  "kind": "B",
+  "known": null
+ },
+ {
+  "id": "IAN-BADGE-06-BADGE-SHOWS-99-PLUS-AT-100",
+  "title": "100 unread shows 99+",
+  "manual": "extra",
+  "kind": "B",
+  "known": null
+ },
+ {
+  "id": "IAN-BADGE-07-BADGE-COUNTS-ONLY-UNREAD",
+  "title": "10 notifications of which 4 are read show 6",
+  "manual": "extra",
+  "kind": "B",
+  "known": null
+ },
+ {
+  "id": "IAN-BADGE-08-BADGE-INCREMENTS-WHEN-A-NEW-NOTIFICATION-ARRIVES",
+  "title": "The badge goes from 3 to 4 when a new notification arrives, without a page refresh",
+  "manual": "TC_IAN_053, TC_IAN_059",
+  "kind": "B",
+  "known": null
+ },
+ {
+  "id": "IAN-BADGE-09-ZERO-LIST-ZERO-COUNT-HAS-NO-BADGE",
+  "title": "A Supplier with no notifications has no badge",
+  "manual": "extra",
+  "kind": "S",
+  "known": null
+ },
+ {
+  "id": "IAN-PANEL-01-EMPTY-STATE-SAYS-NO-NOTIFICATIONS-FOUND",
+  "title": "With no notifications the panel says \"No Notifications Found\"",
+  "manual": "extra",
+  "kind": "B",
+  "known": null
+ },
+ {
+  "id": "IAN-PANEL-02-BUYER-LIST-IS-NEWEST-FIRST",
+  "title": "The Buyer notification centre lists the notifications newest first (same order as the server)",
+  "manual": "TC_IAN_054",
+  "kind": "B",
+  "known": null
+ },
+ {
+  "id": "IAN-PANEL-03-SUPPLIER-LIST-IS-NEWEST-FIRST",
+  "title": "The Supplier notification centre lists the notifications newest first (same order as the server)",
+  "manual": "TC_IAN_054",
+  "kind": "S",
+  "known": null
+ },
+ {
+  "id": "IAN-PANEL-04-UNREAD-ITEMS-HAVE-A-DOT-AND-READ-ITEMS-DO-NOT",
+  "title": "Unread notifications are highlighted with a dot, read ones are not",
+  "manual": "TC_IAN_055",
+  "kind": "B",
+  "known": null
+ },
+ {
+  "id": "IAN-PANEL-05-LONG-MESSAGE-WRAPS-INSIDE-THE-PANEL",
+  "title": "A very long message wraps and does not push the panel wider",
+  "manual": "extra",
+  "kind": "B",
+  "known": null
+ },
+ {
+  "id": "IAN-PANEL-06-HTML-IN-A-MESSAGE-IS-SHOWN-AS-TEXT",
+  "title": "HTML inside a notification message is shown as plain text and never runs",
+  "manual": "extra",
+  "kind": "B",
+  "known": null
+ },
+ {
+  "id": "IAN-PANEL-07-ARABIC-ACCENTS-AND-EMOJI-ARE-SHOWN-AS-SENT",
+  "title": "Arabic, accented letters and emoji in a message are shown exactly as sent",
+  "manual": "extra",
+  "kind": "B",
+  "known": null
+ },
+ {
+  "id": "IAN-PANEL-08-MANY-NOTIFICATIONS-SCROLL-INSIDE-THE-PANEL",
+  "title": "With many notifications the panel keeps a fixed height and scrolls; every item can be reached",
+  "manual": "extra",
+  "kind": "B",
+  "known": null
+ },
+ {
+  "id": "IAN-PANEL-09-REPEATED-POLLS-DO-NOT-DUPLICATE-ITEMS",
+  "title": "The same list coming back on every poll does not add duplicates",
+  "manual": "extra",
+  "kind": "B",
+  "known": null
+ },
+ {
+  "id": "IAN-PANEL-10-BUYER-NO-UNDEFINED-NAN-NULL",
+  "title": "No Buyer notification shows undefined, NaN or null",
+  "manual": "TC_IAN_062",
+  "kind": "B",
+  "known": null
+ },
+ {
+  "id": "IAN-PANEL-11-SUPPLIER-NO-UNDEFINED-NAN-NULL",
+  "title": "No Supplier notification shows undefined, NaN or null",
+  "manual": "TC_IAN_062",
+  "kind": "S",
+  "known": null
+ },
+ {
+  "id": "IAN-PANEL-12-A-MESSAGE-WITHOUT-TEXT-IS-NOT-SHOWN-AS-NULL",
+  "title": "A notification whose message is missing does not display null or undefined",
+  "manual": "TC_IAN_062",
+  "kind": "B",
+  "known": null
+ },
+ {
+  "id": "IAN-PANEL-13-LOAD-MORE-IS-HIDDEN-WHEN-THERE-IS-ONE-PAGE",
+  "title": "Load More is not shown when the server returns everything in one page",
+  "manual": "extra",
+  "kind": "B",
+  "known": null
+ },
+ {
+  "id": "IAN-PANEL-14-LOAD-MORE-ASKS-FOR-THE-NEXT-PAGE",
+  "title": "Load More requests the next page and adds its notifications to the list",
+  "manual": "extra",
+  "kind": "B",
+  "known": null
+ },
+ {
+  "id": "IAN-PANEL-15-LOAD-MORE-DISAPPEARS-ON-THE-LAST-PAGE",
+  "title": "Load More disappears once the last page has been loaded",
+  "manual": "extra",
+  "kind": "B",
+  "known": "KI-IAN-003"
+ },
+ {
+  "id": "IAN-PANEL-16-DARK-THEME-PANEL-IS-DARK",
+  "title": "In the dark theme the notification panel uses the dark background",
+  "manual": "extra",
+  "kind": "B",
+  "known": null
+ },
+ {
+  "id": "IAN-READ-01-CLICK-MARKS-READ-AND-LOWERS-THE-BADGE",
+  "title": "Clicking an unread notification marks it read and the badge drops by one",
+  "manual": "TC_IAN_055",
+  "kind": "B",
+  "known": null
+ },
+ {
+  "id": "IAN-READ-02-CLICKING-A-READ-ITEM-KEEPS-THE-BADGE",
+  "title": "Clicking an already read notification does not change the badge",
+  "manual": "TC_IAN_055",
+  "kind": "B",
+  "known": null
+ },
+ {
+  "id": "IAN-READ-03-MARK-ALL-AS-READ-CLEARS-THE-BADGE",
+  "title": "Mark All as Read marks every notification read and clears the badge",
+  "manual": "TC_IAN_057",
+  "kind": "B",
+  "known": null
+ },
+ {
+  "id": "IAN-READ-04-MARK-ALL-LINK-APPEARS-ON-HOVER-OF-THE-MENU-ICON",
+  "title": "Mark All as Read is only shown when the three-dot icon is hovered",
+  "manual": "TC_IAN_057",
+  "kind": "B",
+  "known": null
+ },
+ {
+  "id": "IAN-READ-05-MARK-ALL-TWICE-STAYS-AT-ZERO",
+  "title": "Using Mark All as Read a second time keeps the badge empty and shows no error",
+  "manual": "TC_IAN_057",
+  "kind": "B",
+  "known": null
+ },
+ {
+  "id": "IAN-READ-06-SERVER-ERROR-KEEPS-THE-NOTIFICATION-UNREAD",
+  "title": "If marking as read fails on the server the notification stays unread and the badge does not drop",
+  "manual": "TC_IAN_055",
+  "kind": "B",
+  "known": null
+ },
+ {
+  "id": "IAN-READ-07-DOUBLE-CLICK-LOWERS-THE-BADGE-ONCE",
+  "title": "Double-clicking one notification lowers the badge by one, not two",
+  "manual": "TC_IAN_055",
+  "kind": "B",
+  "known": null
+ },
+ {
+  "id": "IAN-READ-08-UNREAD-FILTER-SHOWS-ONLY-UNREAD",
+  "title": "The Unread filter lists only the unread notifications",
+  "manual": "extra",
+  "kind": "B",
+  "known": null
+ },
+ {
+  "id": "IAN-READ-09-ALL-FILTER-BRINGS-THE-READ-ONES-BACK",
+  "title": "Switching from Unread back to All lists the read notifications again",
+  "manual": "extra",
+  "kind": "B",
+  "known": null
+ },
+ {
+  "id": "IAN-READ-10-UNREAD-FILTER-SURVIVES-THE-NEXT-POLL",
+  "title": "The Unread filter stays applied when the page refreshes the list in the background",
+  "manual": "extra",
+  "kind": "B",
+  "known": "KI-IAN-004"
+ },
+ {
+  "id": "IAN-READ-11-READ-STATE-IS-KEPT-AFTER-A-REFRESH",
+  "title": "A notification marked read stays read after the page is reloaded",
+  "manual": "TC_IAN_055",
+  "kind": "B",
+  "known": null
+ },
+ {
+  "id": "IAN-READ-12-MARK-ALL-IS-KEPT-AFTER-A-REFRESH",
+  "title": "Mark All as Read is still in effect after the page is reloaded",
+  "manual": "TC_IAN_057",
+  "kind": "B",
+  "known": null
+ },
+ {
+  "id": "IAN-READ-13-CLICKING-A-NOTIFICATION-OPENS-ITS-RECORD",
+  "title": "Clicking a notification takes the user to the record it is about (deep link)",
+  "manual": "TC_IAN_056",
+  "kind": "B",
+  "known": "KI-IAN-002"
+ },
+ {
+  "id": "IAN-READ-14-CLICK-KEEPS-THE-PANEL-OPEN",
+  "title": "Clicking a notification keeps the panel open so several can be read in a row",
+  "manual": "TC_IAN_055",
+  "kind": "B",
+  "known": null
+ },
+ {
+  "id": "IAN-READ-15-REAL-BUYER-CLICK-NEVER-CHANGES-UAT-DATA",
+  "title": "Guard: a click on a real notification only sends the mark-as-read call to the local answer",
+  "manual": "extra",
+  "kind": "B",
+  "known": null
+ },
+ {
+  "id": "IAN-ENT-01-CHANGING-ENTITY-SHOWS-THAT-ENTITYS-NOTIFICATIONS",
+  "title": "After switching to another entity the bell shows that entity's own notifications (none for Sydney)",
+  "manual": "TC_IAN_061",
+  "kind": "B",
+  "known": null
+ },
+ {
+  "id": "IAN-ENT-02-LIST-IS-REQUESTED-FOR-THE-SIGNED-IN-ENTITY-ONLY",
+  "title": "Every notification request carries the id of the signed-in entity and no other",
+  "manual": "TC_IAN_061",
+  "kind": "B",
+  "known": "KI-IAN-005"
+ },
+ {
+  "id": "IAN-ENT-03-SUPPLIER-LIST-IS-REQUESTED-FOR-THE-SIGNED-IN-ENTITY-ONLY",
+  "title": "Every Supplier notification request carries the id of the signed-in entity and no other",
+  "manual": "TC_IAN_061",
+  "kind": "S",
+  "known": "KI-IAN-005"
+ },
+ {
+  "id": "IAN-PAGE-B01-BUYER-PAY-INVOICES",
+  "title": "On the Buyer \"Pay invoices\" page the bell shows the same badge and opens the same list",
+  "manual": "page-wise",
+  "kind": "B",
+  "known": null
+ },
+ {
+  "id": "IAN-PAGE-B02-BUYER-SUPPLIERS",
+  "title": "On the Buyer \"Suppliers\" page the bell shows the same badge and opens the same list",
+  "manual": "page-wise",
+  "kind": "B",
+  "known": null
+ },
+ {
+  "id": "IAN-PAGE-B03-BUYER-REPORTS",
+  "title": "On the Buyer \"Reports\" page the bell shows the same badge and opens the same list",
+  "manual": "page-wise",
+  "kind": "B",
+  "known": null
+ },
+ {
+  "id": "IAN-PAGE-B04-BUYER-ADMIN",
+  "title": "On the Buyer \"Admin\" page the bell shows the same badge and opens the same list",
+  "manual": "page-wise",
+  "kind": "B",
+  "known": null
+ },
+ {
+  "id": "IAN-PAGE-B05-BUYER-HELP",
+  "title": "On the Buyer \"Help\" page the bell shows the same badge and opens the same list",
+  "manual": "page-wise",
+  "kind": "B",
+  "known": null
+ },
+ {
+  "id": "IAN-PAGE-B06-BUYER-ENTITY",
+  "title": "On the Buyer \"Entity\" page the bell shows the same badge and opens the same list",
+  "manual": "page-wise",
+  "kind": "B",
+  "known": null
+ },
+ {
+  "id": "IAN-PAGE-S01-SUPPLIER-BUYERS",
+  "title": "On the Supplier \"Buyers\" page the bell shows the same badge and opens the same list",
+  "manual": "page-wise",
+  "kind": "S",
+  "known": null
+ },
+ {
+  "id": "IAN-PAGE-S02-SUPPLIER-INVOICE",
+  "title": "On the Supplier \"Invoice\" page the bell shows the same badge and opens the same list",
+  "manual": "page-wise",
+  "kind": "S",
+  "known": null
+ },
+ {
+  "id": "IAN-PAGE-S03-SUPPLIER-REPORTS",
+  "title": "On the Supplier \"Reports\" page the bell shows the same badge and opens the same list",
+  "manual": "page-wise",
+  "kind": "S",
+  "known": null
+ },
+ {
+  "id": "IAN-PAGE-S04-SUPPLIER-ADMIN",
+  "title": "On the Supplier \"Admin\" page the bell shows the same badge and opens the same list",
+  "manual": "page-wise",
+  "kind": "S",
+  "known": null
+ },
+ {
+  "id": "IAN-PAGE-S05-SUPPLIER-HELP",
+  "title": "On the Supplier \"Help\" page the bell shows the same badge and opens the same list",
+  "manual": "page-wise",
+  "kind": "S",
+  "known": null
+ },
+ {
+  "id": "IAN-PAGE-S06-SUPPLIER-ENTITY",
+  "title": "On the Supplier \"Entity\" page the bell shows the same badge and opens the same list",
+  "manual": "page-wise",
+  "kind": "S",
+  "known": null
+ },
+ {
+  "id": "IAN-PAGE-B07-BUYER-REFRESH-ON-PAY-INVOICES-KEEPS-THE-BELL",
+  "title": "The Buyer bell is still there after the \"Pay invoices\" page is refreshed",
+  "manual": "page-wise",
+  "kind": "B",
+  "known": "KI-IAN-001"
+ },
+ {
+  "id": "IAN-PAGE-B08-BUYER-REFRESH-ON-HELP-KEEPS-THE-BELL",
+  "title": "The Buyer bell is still there after the \"Help\" page is refreshed",
+  "manual": "page-wise",
+  "kind": "B",
+  "known": "KI-IAN-001"
+ },
+ {
+  "id": "IAN-PAGE-S07-SUPPLIER-REFRESH-ON-INVOICE-KEEPS-THE-BELL",
+  "title": "The Supplier bell is still there after the \"Invoice\" page is refreshed",
+  "manual": "page-wise",
+  "kind": "S",
+  "known": "KI-IAN-001"
+ },
+ {
+  "id": "IAN-PAGE-S08-SUPPLIER-REFRESH-ON-ENTITY-KEEPS-THE-BELL",
+  "title": "The Supplier bell is still there after the \"Entity\" page is refreshed",
+  "manual": "page-wise",
+  "kind": "S",
+  "known": "KI-IAN-001"
+ },
+ {
+  "id": "IAN-PAGE-B09-BUYER-REFRESH-ON-DASHBOARD-KEEPS-THE-BELL",
+  "title": "The Buyer bell is still there after the Dashboard is refreshed",
+  "manual": "page-wise",
+  "kind": "B",
+  "known": null
+ },
+ {
+  "id": "IAN-PAGE-B10-BUYER-BACK-BUTTON-KEEPS-THE-BELL",
+  "title": "The bell is still there after going to another page and pressing Back",
+  "manual": "page-wise",
+  "kind": "B",
+  "known": null
+ },
+ {
+  "id": "IAN-PAGE-B11-BUYER-POLLING-CONTINUES-ON-OTHER-PAGES",
+  "title": "The list keeps being refreshed while the user is on another page",
+  "manual": "TC_IAN_059",
+  "kind": "B",
+  "known": null
+ },
+ {
+  "id": "IAN-PAGE-B12-BUYER-NEW-NOTIFICATION-ARRIVES-ON-ANOTHER-PAGE",
+  "title": "A notification that arrives while the user is on another page raises the badge there",
+  "manual": "TC_IAN_059",
+  "kind": "B",
+  "known": null
+ },
+ {
+  "id": "IAN-MOB-01-BELL-IS-SHOWN-ON-A-PHONE-SCREEN",
+  "title": "On a phone-size screen the bell is still shown with its badge",
+  "manual": "page-wise",
+  "kind": "B",
+  "known": null
+ },
+ {
+  "id": "IAN-MOB-02-PANEL-FITS-A-PHONE-SCREEN",
+  "title": "On a phone-size screen the notification panel fits inside the screen",
+  "manual": "page-wise",
+  "kind": "B",
+  "known": null
+ },
+ {
+  "id": "IAN-POLL-01-LIST-IS-REFRESHED-EVERY-ABOUT-12-SECONDS",
+  "title": "The notification list is refreshed in the background about every 12 seconds",
+  "manual": "TC_IAN_059",
+  "kind": "B",
+  "known": null
+ },
+ {
+  "id": "IAN-POLL-02-NEW-NOTIFICATION-APPEARS-IN-THE-OPEN-PANEL",
+  "title": "A new notification shows up at the top of the open panel without a page refresh",
+  "manual": "TC_IAN_059",
+  "kind": "B",
+  "known": "KI-IAN-006"
+ },
+ {
+  "id": "IAN-POLL-03-LIST-ERROR-DOES-NOT-BREAK-THE-PAGE",
+  "title": "If the notification list fails (HTTP 500) the page keeps working and shows no badge",
+  "manual": "extra",
+  "kind": "B",
+  "known": null
+ },
+ {
+  "id": "IAN-POLL-04-LIST-RECOVERS-AFTER-AN-ERROR",
+  "title": "After two failed list calls the next good answer fills the badge",
+  "manual": "extra",
+  "kind": "B",
+  "known": null
+ },
+ {
+  "id": "IAN-POLL-05-SLOW-LIST-DOES-NOT-BLOCK-THE-PAGE",
+  "title": "A slow list (6 seconds) does not block the bell or the menu",
+  "manual": "extra",
+  "kind": "B",
+  "known": null
+ },
+ {
+  "id": "IAN-POLL-06-COUNT-FROM-THE-SERVER-IS-SHOWN-AS-IS",
+  "title": "The badge follows the unread count the server sends",
+  "manual": "extra",
+  "kind": "B",
+  "known": null
+ }
+]

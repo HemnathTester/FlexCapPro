@@ -1,0 +1,118 @@
+https://uat.freightpay-admin.flexcappro.com/onboardingManagement
+
+--- controls
+BUTTON | submit |  |  |  |  | Mark all read | 
+BUTTON | submit |  |  |  |  | Supplier | 
+BUTTON | submit |  |  |  |  | Buyer | 
+INPUT | text |  |  | businessName | Enter Business Name |  | 
+SELECT | select-one |  |  | pspStatus |  | PSP Status
+IN PROGRESS
+NOT STARTED
+REJEC | 
+SELECT | select-one |  |  | backOfficeStatus |  | Back Office Status
+KYC Verified
+KYC Pend | 
+INPUT | text |  |  | commercialNumber | Enter Commercial License Number |  | 
+BUTTON | submit |  |  |  |  | Search | 
+BUTTON | button |  |  |  |  | Reset | 
+SELECT | select-one |  |  |  |  | 5
+10 | 
+
+--- aria
+- img "FlexCapPro"
+- text: Home Onboarding Management Onboarding Summary Supplier Management Buyer Management Admin management Recon & Settlement Template Mapper
+- img "Profile"
+- text: BO Super Admin super admin 
+- banner:
+  - text: 
+  - navigation "breadcrumb":
+    - list:
+      - listitem:
+        - link " Home":
+          - /url: javascript:void(0)
+      - listitem:
+        - text: 
+        - link "Onboarding Management":
+          - /url: javascript:void(0)
+      - listitem:  Onboarding Summary
+  - img "Notifications"
+- main:
+  - heading "Onboarding Supplier List " [level=5]
+  - button "Supplier"
+  - button "Buyer"
+  - textbox "Enter Business Name"
+  - combobox:
+    - option "PSP Status" [disabled] [selected]
+    - option "IN PROGRESS"
+    - option "NOT STARTED"
+    - option "REJECTED"
+    - option "RESUBMISSION"
+  - combobox:
+    - option "Back Office Status" [disabled] [selected]
+    - option "KYC Verified"
+    - option "KYC Pending"
+    - option "KYC Rejected"
+    - option "KYC Resubmission"
+    - option "Finance Verified"
+    - option "Finance Rejected"
+    - option "Finance On Hold"
+  - textbox "Enter Commercial License Number"
+  - button "Search"
+  - button "Reset"
+  - table:
+    - rowgroup:
+      - row "Business Legal Name Commercial License Number Admin Name Back Office Verification Status PSP Status BPSP DocuSign Verified Next Step Action":
+        - columnheader "Business Legal Name"
+        - columnheader "Commercial License Number"
+        - columnheader "Admin Name"
+        - columnheader "Back Office Verification Status"
+        - columnheader "PSP Status"
+        - columnheader "BPSP"
+        - columnheader "DocuSign Verified"
+        - columnheader "Next Step"
+        - columnheader "Action"
+    - rowgroup:
+      - row "abi airlines ****3341 vigneshwaran KYC REJECTED NOT STARTED No No KYC Pending  ":
+        - cell "abi airlines"
+        - cell "****3341"
+        - cell "vigneshwaran"
+        - cell "KYC REJECTED"
+        - cell "NOT STARTED"
+        - cell "No"
+        - cell "No"
+        - cell "KYC Pending"
+        - cell " "
+      - row "Aerolune Cargo FZE ****2746 Noura Al Hashimi FINANCE APPROVED NOT STARTED No Yes PSP Verification ":
+        - cell "Aerolune Cargo FZE"
+        - cell "****2746"
+        - cell "Noura Al Hashimi"
+        - cell "FINANCE APPROVED"
+        - cell "NOT STARTED"
+        - cell "No"
+        - cell "Yes"
+        - cell "PSP Verification"
+        - cell ""
+      - row "AFTERWHITE AIRLINES ****ST50 AFTERWHITE AIRLINES FINANCE APPROVED NOT STARTED No No PSP Verification ":
+        - cell "AFTERWHITE AIRLINES"
+        - cell "****ST50"
+        - cell "AFTERWHITE AIRLINES"
+        - cell "FINANCE APPROVED"
+        - cell "NOT STARTED"
+        - cell "No"
+        - cell "No"
+        - cell "PSP Verification"
+        - cell ""
+      - row "Altaris Wings LLC ****2357 Tariq Petrova FINANCE APPROVED NOT STARTED No Yes PSP Verification ":
+        - cell "Altaris Wings LLC"
+        - cell "****2357"
+        - cell "Tariq Petrova"
+        - cell "FINANCE APPROVED"
+        - cell "NOT STARTED"
+        - cell "No"
+        - cell "Yes"
+        - cell "PSP Verification"
+        - cell ""
+  - combobox:
+    - option "5" [selected]
+    - option "10"
+  - text: Showing 1 to 4 of 109 entries   1 2 3 4 5  

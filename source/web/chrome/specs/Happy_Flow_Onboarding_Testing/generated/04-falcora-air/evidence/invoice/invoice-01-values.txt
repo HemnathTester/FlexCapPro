@@ -1,0 +1,12 @@
+{
+  "number": "INV-HF04-MWYX6PRJ",
+  "invoiceDate": "2026-11-27",
+  "dueDate": "2026-12-27",
+  "origin": "Nairobi (NBO)",
+  "destination": "Karachi (KHI)",
+  "item": "Cargo handling charges",
+  "rate": "87",
+  "qty": "1",
+  "vat": "5",
+  "expectedTotal": "91.35"
+}

@@ -1,0 +1,12 @@
+{
+  "number": "INV-HF25-MWYXF6I2",
+  "invoiceDate": "2026-11-27",
+  "dueDate": "2026-12-27",
+  "origin": "Istanbul (IST)",
+  "destination": "Singapore (SIN)",
+  "item": "Cold chain cargo service",
+  "rate": "131",
+  "qty": "3",
+  "vat": "5",
+  "expectedTotal": "412.65"
+}

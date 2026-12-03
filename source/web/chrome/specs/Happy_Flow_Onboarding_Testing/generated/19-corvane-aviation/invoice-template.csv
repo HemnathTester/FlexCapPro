@@ -1,0 +1,4 @@
+Invoice Number,Invoice Date,Payment Due Date,Currency,Supplier Email ID,Port Of Origin,Shipper,Bank Account Number,Buyer Name,Buyer Unique ID,Buyer Email ID,Final Destination,Consignee,Item Name,Quantity,Rate Per Unit,Supplier VAT,Amount
+CORV-INV-1901,19-11-2026,19-12-2026,AED,corvane.aviation@yopmail.com,DXB,Marina Global Goods,1006906150461,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,BOM,Evergreen Markets,Customs Clearance Fee,18,225,0,4050
+CORV-INV-1902,19-11-2026,19-12-2026,AED,corvane.aviation@yopmail.com,DWC,Creek Side Industries,1006906150461,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,FRA,Crescent Auto Parts,Dangerous Goods Handling,29,550,0,15950
+CORV-INV-1903,19-11-2026,19-12-2026,AED,corvane.aviation@yopmail.com,LHR,Oasis Fresh Foods,1006906150461,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,CDG,Lakeside Wholesale,Terminal Handling Charges,40,375,0,15000

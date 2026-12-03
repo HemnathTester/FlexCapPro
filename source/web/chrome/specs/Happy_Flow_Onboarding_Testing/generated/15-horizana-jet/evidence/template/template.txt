@@ -1,0 +1,2 @@
+uploaded template: invoice-template/pdf/07_Rental_Invoice_Vehicle.pdf
+generated invoice: INV-HF15-MWYXAZZG

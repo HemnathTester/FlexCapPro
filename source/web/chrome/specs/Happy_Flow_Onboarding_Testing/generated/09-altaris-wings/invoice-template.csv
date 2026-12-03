@@ -1,0 +1,4 @@
+Invoice Number,Invoice Date,Payment Due Date,Currency,Supplier Email ID,Port Of Origin,Shipper,Bank Account Number,Buyer Name,Buyer Unique ID,Buyer Email ID,Final Destination,Consignee,Item Name,Quantity,Rate Per Unit,Supplier VAT,Amount
+ALTA-INV-0901,09-11-2026,09-12-2026,AED,altaris.wings@yopmail.com,ORD,Gulf Star Trading,1005596071271,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,JED,Northwind Imports,Security Screening Fee,28,475,0,13300
+ALTA-INV-0902,09-11-2026,09-12-2026,AED,altaris.wings@yopmail.com,AMS,Desert Rose Exports,1005596071271,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,KHI,Harbor Point Retail,Ground Handling Fee,39,300,0,11700
+ALTA-INV-0903,09-11-2026,09-12-2026,AED,altaris.wings@yopmail.com,DXB,Marina Global Goods,1005596071271,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,CAI,Bluefield Distribution,Customs Clearance Fee,10,625,0,6250

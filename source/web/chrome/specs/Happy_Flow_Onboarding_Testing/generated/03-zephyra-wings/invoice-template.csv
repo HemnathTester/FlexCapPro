@@ -1,0 +1,4 @@
+Invoice Number,Invoice Date,Payment Due Date,Currency,Supplier Email ID,Port Of Origin,Shipper,Bank Account Number,Buyer Name,Buyer Unique ID,Buyer Email ID,Final Destination,Consignee,Item Name,Quantity,Rate Per Unit,Supplier VAT,Amount
+ZEPH-INV-0301,03-11-2026,03-12-2026,AED,zephyra.wings@yopmail.com,SIN,Marina Global Goods,1004810023757,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,JED,Evergreen Markets,Fuel Surcharge,26,425,0,11050
+ZEPH-INV-0302,03-11-2026,03-12-2026,AED,zephyra.wings@yopmail.com,BOM,Creek Side Industries,1004810023757,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,KHI,Crescent Auto Parts,Cold Chain Storage,37,250,0,9250
+ZEPH-INV-0303,03-11-2026,03-12-2026,AED,zephyra.wings@yopmail.com,FRA,Oasis Fresh Foods,1004810023757,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,CAI,Lakeside Wholesale,Air Freight Charges,8,575,0,4600

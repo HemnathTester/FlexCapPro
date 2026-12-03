@@ -1,0 +1,12 @@
+{
+  "number": "INV-HF17-MWYXCA4K",
+  "invoiceDate": "2026-11-27",
+  "dueDate": "2026-12-27",
+  "origin": "Nairobi (NBO)",
+  "destination": "Mumbai (BOM)",
+  "item": "Cargo handling charges",
+  "rate": "118",
+  "qty": "2",
+  "vat": "5",
+  "expectedTotal": "247.80"
+}

@@ -1,0 +1,12 @@
+{
+  "number": "INV-HF30-MWYXH0XC",
+  "invoiceDate": "2026-11-27",
+  "dueDate": "2026-12-27",
+  "origin": "Sharjah (SHJ)",
+  "destination": "Singapore (SIN)",
+  "item": "Ground handling fee",
+  "rate": "121",
+  "qty": "4",
+  "vat": "5",
+  "expectedTotal": "508.20"
+}

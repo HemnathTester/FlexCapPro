@@ -1,0 +1,144 @@
+Log out
+Hi Airmira Cargo Fze!
+Welcome to AmpliFi! Let's get started.
+
+To help you get started quickly, we've prepared a simple onboarding guide.
+Let’s walk you through the key steps to set up your account and start invoicing
+your buyers
+
+Business Details
+Stakeholder Details
+Authorized Signatory Details
+Bank Account Details
+Account Admin
+Invoice File
+Compliance
+100%
+Review & Submit
+Review & Submit Your Onboarding
+Business Information
+✎ Edit
+BUSINESS LEGAL NAME
+Airmira Cargo FZE
+COMMERCIAL LICENSE NUMBER
+DXB-CL-766682
+TRN NUMBER
+100348458564854
+ADDRESS LINE 1
+Office 338, Runway Plaza, Dubai Silicon Oasis
+ADDRESS LINE 2
+Free Zone Unit 034
+CITY
+Dubai
+ZIP CODE
+022818
+COUNTRY
+United Arab Emirates
+MOBILE NUMBER
++971 504716174
+BUSINESS LOGO
+logo.png
+VAT REGISTRATION
+VAT-AE-6339426
+WEBSITE ADDRESS
+www.airmiracargo.ae
+ESTABLISHMENT TYPE
+FZE
+YEARS IN BUSINESS
+8
+NATURE OF BUSINESS
+Charter Flight Operations
+ANNUAL VOL
+4090000 AED
+EXPECTED TRANSACTIONS
+338000
+AVERAGE TRANS VOLUME
+45600
+MAX DAILY VOLUME
+76000
+HIGHEST SINGLE TRANS VALUE
+196000
+NUMBER OF OUTLETS
+3
+NUMBER OF EMPLOYEES
+318
+Commercial License
+✎ Edit
+PDF
+Commercial_License_Proof.pdf
+ID: DXB-CL-766682
+Articles of Association
+✎ Edit
+PDF
+Articles_of_Association.pdf
+Articles Document
+Stakeholder Details
+✎ Edit
+NAME	DOB	NATIONALITY	RESIDENCY	SHARE %	ID DOCUMENT	ACTIONS
+Adel Al Nuaimi	1972-11-22	Indian	United Arab Emirates	100%	
+Passport: P4923254
+Emirates_ID.pdf
+	
+Bank Account Details
+✎ Edit
+Airmira Cargo FZE - 1008871269246
+IBAN: AE540300001008871269246 | ABU DHABI COMMERCIAL BANK (ADCBAEAA)
+Branch: Business Bay Branch, Dubai
+Currency: AED | Settlement: AED
+PRIMARY
+Bank Letter
+Authorized Signatory
+✎ Edit
+SIGNATORY NAME
+Lina Al Zaabi
+DESIGNATION
+Finance Director
+EMAIL ADDRESS
+airmira.sign@yopmail.com
+DATE OF BIRTH
+1967-03-23
+NATIONALITY
+Emirati
+RESIDENCY
+United Arab Emirates
+ID TYPE
+Emirates ID
+ID NUMBER
+784196713609228
+Account Admin
+✎ Edit
+ADMIN NAME
+Layla Fernandes
+CONTACT NUMBER
++971 565692494
+EMAIL ADDRESS
+airmira.cargo@yopmail.com
+EMIRATES ID NUMBER
+784198935877146
+EMIRATES ID COPY
+Emirates_ID.pdf
+Invoice Templates
+✎ Edit
+PDF
+34_Air_Freight_Invoice_Purple_Boxed.pdf
+PDF Invoice Template
+CSV
+invoice-template.csv
+CSV Invoice Template
+Terms & Conditions
+
+Please review our Terms & Conditions and Privacy Policy before submitting.
+
+I confirm that I have read and accept the Terms & Conditions and Privacy Policy
+
+Compliance Declarations
+✎ Edit
+Politically Exposed Person (PEP)?
+No
+Dealings with Sanctioned Country?
+No
+Owned by resident of Sanctioned Country?
+No
+By clicking "Submit Onboarding", you confirm that all provided information is accurate and you agree to our platform's operating procedures.
+Submit Onboarding
+Previous Step

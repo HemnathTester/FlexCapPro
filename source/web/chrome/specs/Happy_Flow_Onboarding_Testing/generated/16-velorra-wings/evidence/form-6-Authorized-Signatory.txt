@@ -1,0 +1,10 @@
+button type=submit "Log out"
+input fcn=name type=text ph="Name *"
+input fcn=designation type=text ph="Designation *"
+input fcn=email type=email ph="Email ID *"
+input fcn=dateOfBirth type=text ph="Date of Birth *"
+input fcn=nationality type=text ph="Nationality *"
+input fcn=residency type=text ph="Residency *"
+select fcn=idType type=select-one
+input fcn=idNumber type=text ph="ID Number *"
+button type=button "Save and Proceed"

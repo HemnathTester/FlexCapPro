@@ -1,0 +1,144 @@
+Log out
+Hi Aurelis Air Llc!
+Welcome to AmpliFi! Let's get started.
+
+To help you get started quickly, we've prepared a simple onboarding guide.
+Let’s walk you through the key steps to set up your account and start invoicing
+your buyers
+
+Business Details
+Stakeholder Details
+Authorized Signatory Details
+Bank Account Details
+Account Admin
+Invoice File
+Compliance
+100%
+Review & Submit
+Review & Submit Your Onboarding
+Business Information
+✎ Edit
+BUSINESS LEGAL NAME
+Aurelis Air LLC
+COMMERCIAL LICENSE NUMBER
+DXB-CL-739222
+TRN NUMBER
+100348312350234
+ADDRESS LINE 1
+Office 198, Gate Avenue, Deira
+ADDRESS LINE 2
+Near Mall of the Emirates
+CITY
+Dubai
+ZIP CODE
+015278
+COUNTRY
+United Arab Emirates
+MOBILE NUMBER
++971 564741954
+BUSINESS LOGO
+logo.png
+VAT REGISTRATION
+VAT-AE-5845646
+WEBSITE ADDRESS
+www.aurelisair.ae
+ESTABLISHMENT TYPE
+LLC
+YEARS IN BUSINESS
+20
+NATURE OF BUSINESS
+Air Freight Forwarding
+ANNUAL VOL
+2390000 AED
+EXPECTED TRANSACTIONS
+198000
+AVERAGE TRANS VOLUME
+27600
+MAX DAILY VOLUME
+46000
+HIGHEST SINGLE TRANS VALUE
+116000
+NUMBER OF OUTLETS
+3
+NUMBER OF EMPLOYEES
+138
+Commercial License
+✎ Edit
+PDF
+Commercial_License_Proof.pdf
+ID: DXB-CL-739222
+Articles of Association
+✎ Edit
+PDF
+Articles_of_Association.pdf
+Articles Document
+Stakeholder Details
+✎ Edit
+NAME	DOB	NATIONALITY	RESIDENCY	SHARE %	ID DOCUMENT	ACTIONS
+Victor Al Nuaimi	1987-03-16	Egyptian	United Arab Emirates	100%	
+Passport: P4856634
+Emirates_ID.pdf
+	
+Bank Account Details
+✎ Edit
+Aurelis Air LLC - 1006251110866
+IBAN: AE440330001006251110866 | MASHREQ BANK (BOMLAEAD)
+Branch: Al Garhoud Branch, Dubai
+Currency: AED | Settlement: AED
+PRIMARY
+Bank Letter
+Authorized Signatory
+✎ Edit
+SIGNATORY NAME
+Elena Al Zaabi
+DESIGNATION
+Finance Director
+EMAIL ADDRESS
+aurelis.sign@yopmail.com
+DATE OF BIRTH
+1979-11-18
+NATIONALITY
+Emirati
+RESIDENCY
+United Arab Emirates
+ID TYPE
+Emirates ID
+ID NUMBER
+784197912662620
+Account Admin
+✎ Edit
+ADMIN NAME
+Fatma Fernandes
+CONTACT NUMBER
++971 545708674
+EMAIL ADDRESS
+aurelis.air@yopmail.com
+EMIRATES ID NUMBER
+784198934772942
+EMIRATES ID COPY
+Emirates_ID.pdf
+Invoice Templates
+✎ Edit
+PDF
+06_Fee_Invoice_School.pdf
+PDF Invoice Template
+CSV
+invoice-template.csv
+CSV Invoice Template
+Terms & Conditions
+
+Please review our Terms & Conditions and Privacy Policy before submitting.
+
+I confirm that I have read and accept the Terms & Conditions and Privacy Policy
+
+Compliance Declarations
+✎ Edit
+Politically Exposed Person (PEP)?
+No
+Dealings with Sanctioned Country?
+No
+Owned by resident of Sanctioned Country?
+No
+By clicking "Submit Onboarding", you confirm that all provided information is accurate and you agree to our platform's operating procedures.
+Submit Onboarding
+Previous Step

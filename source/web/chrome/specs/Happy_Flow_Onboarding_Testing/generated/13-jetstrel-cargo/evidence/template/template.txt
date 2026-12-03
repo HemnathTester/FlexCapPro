@@ -1,0 +1,2 @@
+uploaded template: invoice-template/pdf/05_Patient_Invoice_Clinic.pdf
+generated invoice: INV-HF13-MWYXA9LK

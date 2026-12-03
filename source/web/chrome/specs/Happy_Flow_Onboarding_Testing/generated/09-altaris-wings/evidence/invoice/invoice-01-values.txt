@@ -1,0 +1,12 @@
+{
+  "number": "INV-HF09-MWYX8OU3",
+  "invoiceDate": "2026-11-27",
+  "dueDate": "2026-12-27",
+  "origin": "Istanbul (IST)",
+  "destination": "Dubai (DXB)",
+  "item": "Cold chain cargo service",
+  "rate": "165",
+  "qty": "1",
+  "vat": "5",
+  "expectedTotal": "173.25"
+}

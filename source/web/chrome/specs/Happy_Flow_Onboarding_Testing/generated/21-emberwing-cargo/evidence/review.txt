@@ -1,0 +1,144 @@
+Log out
+Hi Emberwing Cargo Fze!
+Welcome to AmpliFi! Let's get started.
+
+To help you get started quickly, we've prepared a simple onboarding guide.
+Let’s walk you through the key steps to set up your account and start invoicing
+your buyers
+
+Business Details
+Stakeholder Details
+Authorized Signatory Details
+Bank Account Details
+Account Admin
+Invoice File
+Compliance
+100%
+Review & Submit
+Review & Submit Your Onboarding
+Business Information
+✎ Edit
+BUSINESS LEGAL NAME
+Emberwing Cargo FZE
+COMMERCIAL LICENSE NUMBER
+DXB-CL-748833
+TRN NUMBER
+100348363525351
+ADDRESS LINE 1
+Office 247, Falcon Business Centre, Dubai South Logistics District
+ADDRESS LINE 2
+Free Zone Unit 021
+CITY
+Dubai
+ZIP CODE
+017917
+COUNTRY
+United Arab Emirates
+MOBILE NUMBER
++971 584212931
+BUSINESS LOGO
+logo.png
+VAT REGISTRATION
+VAT-AE-6018469
+WEBSITE ADDRESS
+www.emberwingcargo.ae
+ESTABLISHMENT TYPE
+FZE
+YEARS IN BUSINESS
+17
+NATURE OF BUSINESS
+Aviation Fuel Logistics
+ANNUAL VOL
+2985000 AED
+EXPECTED TRANSACTIONS
+247000
+AVERAGE TRANS VOLUME
+33900
+MAX DAILY VOLUME
+56500
+HIGHEST SINGLE TRANS VALUE
+144000
+NUMBER OF OUTLETS
+2
+NUMBER OF EMPLOYEES
+201
+Commercial License
+✎ Edit
+PDF
+Commercial_License_Proof.pdf
+ID: DXB-CL-748833
+Articles of Association
+✎ Edit
+PDF
+Articles_of_Association.pdf
+Articles Document
+Stakeholder Details
+✎ Edit
+NAME	DOB	NATIONALITY	RESIDENCY	SHARE %	ID DOCUMENT	ACTIONS
+Khalid Al Mansoori	1983-10-10	Jordanian	United Arab Emirates	100%	
+Passport: P4879951
+Emirates_ID.pdf
+	
+Bank Account Details
+✎ Edit
+Emberwing Cargo FZE - 1007168166299
+IBAN: AE440350001007168166299 | ARAB AFRICAN INTERNATIONAL (ARAIAEAD)
+Branch: Sheikh Zayed Road Branch, Dubai
+Currency: AED | Settlement: AED
+PRIMARY
+Bank Letter
+Authorized Signatory
+✎ Edit
+SIGNATORY NAME
+Noura Al Hashimi
+DESIGNATION
+Managing Director
+EMAIL ADDRESS
+emberwing.sign@yopmail.com
+DATE OF BIRTH
+1986-10-13
+NATIONALITY
+Emirati
+RESIDENCY
+United Arab Emirates
+ID TYPE
+Emirates ID
+ID NUMBER
+784198612993935
+Account Admin
+✎ Edit
+ADMIN NAME
+Imran Al Mansoori
+CONTACT NUMBER
++971 555313011
+EMAIL ADDRESS
+emberwing.cargo@yopmail.com
+EMIRATES ID NUMBER
+784197635159417
+EMIRATES ID COPY
+Emirates_ID.pdf
+Invoice Templates
+✎ Edit
+PDF
+02_Commercial_Invoice_Export.pdf
+PDF Invoice Template
+CSV
+invoice-template.csv
+CSV Invoice Template
+Terms & Conditions
+
+Please review our Terms & Conditions and Privacy Policy before submitting.
+
+I confirm that I have read and accept the Terms & Conditions and Privacy Policy
+
+Compliance Declarations
+✎ Edit
+Politically Exposed Person (PEP)?
+No
+Dealings with Sanctioned Country?
+No
+Owned by resident of Sanctioned Country?
+No
+By clicking "Submit Onboarding", you confirm that all provided information is accurate and you agree to our platform's operating procedures.
+Submit Onboarding
+Previous Step

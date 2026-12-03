@@ -1,0 +1,4 @@
+Invoice Number,Invoice Date,Payment Due Date,Currency,Supplier Email ID,Port Of Origin,Shipper,Bank Account Number,Buyer Name,Buyer Unique ID,Buyer Email ID,Final Destination,Consignee,Item Name,Quantity,Rate Per Unit,Supplier VAT,Amount
+BLUV-INV-2701,03-11-2026,03-12-2026,AED,bluvara.wings@yopmail.com,ORD,Marina Global Goods,1007954213813,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,JED,Evergreen Markets,Fuel Surcharge,34,625,0,21250
+BLUV-INV-2702,03-11-2026,03-12-2026,AED,bluvara.wings@yopmail.com,AMS,Creek Side Industries,1007954213813,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,KHI,Crescent Auto Parts,Cold Chain Storage,5,450,0,2250
+BLUV-INV-2703,03-11-2026,03-12-2026,AED,bluvara.wings@yopmail.com,DXB,Oasis Fresh Foods,1007954213813,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,CAI,Lakeside Wholesale,Air Freight Charges,16,275,0,4400

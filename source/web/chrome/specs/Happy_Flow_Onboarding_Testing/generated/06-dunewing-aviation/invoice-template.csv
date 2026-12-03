@@ -1,0 +1,4 @@
+Invoice Number,Invoice Date,Payment Due Date,Currency,Supplier Email ID,Port Of Origin,Shipper,Bank Account Number,Buyer Name,Buyer Unique ID,Buyer Email ID,Final Destination,Consignee,Item Name,Quantity,Rate Per Unit,Supplier VAT,Amount
+DUNE-INV-0601,06-11-2026,06-12-2026,AED,dunewing.aviation@yopmail.com,DOH,Al Noor Electronics,1005203047514,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,LHR,Bluefield Distribution,Aircraft Charter Fee,7,200,0,1400
+DUNE-INV-0602,06-11-2026,06-12-2026,AED,dunewing.aviation@yopmail.com,JED,Silverline Textiles,1005203047514,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,JFK,Summit Medical Stores,Pallet Build-up Charges,18,525,0,9450
+DUNE-INV-0603,06-11-2026,06-12-2026,AED,dunewing.aviation@yopmail.com,KHI,Coastal Pharma Supplies,1005203047514,MILTON BUYERS,PDAMB63626,miltonbuyers@yopmail.com,SIN,Evergreen Markets,Cargo Insurance,29,350,0,10150
